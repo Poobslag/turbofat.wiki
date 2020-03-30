@@ -1,6 +1,6 @@
 This road map describes the big pieces I'd like to implement so this starts feeling more and more like a complete game. This doesn't include other improvements like animations, sound effects, music, joystick support, performance and framework upgrades. These other improvements can be done at any point during development so they're not a part of the road map. But, they're also very important, and we'll handle them gradually with an attempt to front-load the ones which pose the greatest risk.
 
-**Block Dropping Vertical Slice:** Vertical slice of the block-dropping portion of the game. Players can move/rotate pieces, clear lines, form boxes and score points. Players can experience and understand the mechanics of the game, and get a glimpse of the style we're going for.
+✅ **Block Dropping Vertical Slice:** Vertical slice of the block-dropping portion of the game. Players can move/rotate pieces, clear lines, form boxes and score points. Players can experience and understand the mechanics of the game, and get a glimpse of the style we're going for.
 
 **Overworld Vertical Slice:** Vertical slice of the overworld portion of the game. Players can walk around in an overworld environment and talk to people. Players can launch 3 different scenarios by talking to different customers and answering a "yes/no" type prompt. Completing scenarios earns money. Players can experience and understand the overall progression of the game.
 
