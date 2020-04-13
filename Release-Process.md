@@ -1,0 +1,35 @@
+It would be nice to automate some of this. But, we don't want to waste time automating a process while it's still in flux.
+
+# Version Number
+
+Before releasing, make sure the version number is up to date. Versions follow the convention 0.MMdd, where MM is the 2-digit month and dd is the 2-digit year.
+
+Update the version number in the following locations:
+  * Project settings -> Application -> Config -> Version
+  * Export Presets -> Windows Desktop (Runnable) -> Options -> File Version
+  * Export Presets -> Windows Desktop (Runnable) -> Options -> Product Version
+  * Export Presets -> Mac OSX (Runnable) -> Options -> Short Version
+  * Export Presets -> Mac OSX (Runnable) -> Options -> Version
+
+# Building the artifacts
+
+In the Export Presets Dialog select Export All -> Release
+
+Zip the **Windows release **(the .exe and .pck file; do not include the .gitkeep) into a file called turbofat-win-v0.????.zip, using the appropriate version number.
+
+Zip the **Linux release **(the .x86_64 and .pck file; do not include the .gitkeep) into a file called turbofat-linux-v0.????.zip, using the appropriate version number.
+
+Rename the **Mac OSX release **zip file to turbofat-ios-v0.????.zip, using the appropriate version number.
+
+# Upload the files to GitHub
+
+Set the fields appropriately:
+
+| Field | Value |
+| - | - |
+| Tag Version | v?.???? |
+| Target | master |
+| Release title | ?.???? |
+| Description | A few paragraphs about what changed in this release |
+
+Upload the Windows, Linux and Mac/OSX releases.
