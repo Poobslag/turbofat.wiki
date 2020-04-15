@@ -1,5 +1,3 @@
-# Refactoring Week
-
 Refactoring week occurs the week after a major milestone release. Milestone releases introduce a lot of major features and it's good for code to have time to rest, where we can clean up technical debt.
 
 # Refactoring Backlog
@@ -26,3 +24,4 @@ Significant refactorings get issues assigned to them (e.g [#110](https://github.
 * replace "cornermap" with a more traditional autotiled spritesheet
 * Resolve logged warnings/errors
 * Use Vector.move_toward to control character movement, instead of manually adding/clamping vectors
+* 'CoyoteTimer' is redundant with the mechanics for the player slipping from a ledge. We either need to give them leniency for jumping while slipping, or eliminate the CoyoteTimer.
