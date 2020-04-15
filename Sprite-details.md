@@ -18,7 +18,9 @@ When edge artifacts are a consideration, sprites are exported with "extrude" ena
 
 The number of columns is fixed. For customer animations, the number of columns is fixed at 8. For block textures, the number of columns is fixed to sort the blocks into sensible rows.
 
-Some overworld sprites can be drawn facing forwards or backwards. When this is a consideration, frame [0] in the sprite sheet should be empty, frame [1] should be forward, and frame [2] should be backward. This allows animations or code to be written more consistently.
+Most customer sprites can be drawn facing forwards or backwards. When this is a consideration, frame [0] in the sprite sheet should be empty, frame [1] should be forward, and frame [2] should be backward. This allows animations or code to be written more consistently.
+
+Customer sprites are drawn in four colors: black, red, green and blue. Black corresponds to an outline, red corresponds to the character's primary color. Green and blue correspond to other colors, such as the color of their horns or eyes. These colors are recolored during the game using a special shader.
 
 ## Importing Sprites
 
