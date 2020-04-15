@@ -1,26 +1,24 @@
-## How to play
-
 Press the directional keys to control the piece, and the rotate keys (Z, X) to rotate the piece. Arrange your pieces into complete rows to clear lines and score points. Arrange your pieces into 3x3, 3x4 or 3x5 squares to form boxes, which award you additional points for line clears.
 
-### Playing faster
+# Playing faster
 
-#### Piece movement and rotation
+## Piece movement and rotation
 
 Holding a direction lets you move the piece quickly to one side of the playfield.
 
 Rotated pieces will try to reposition themselves to avoid obstructions. For quadrominos (4-size pieces), traditional rotation rules apply which allows for shenanigans such as T-spin triples.
 
-#### Soft dropping
+## Soft dropping
 
 Pressing the soft-drop button (down) will lower a piece more rapidly. You can hold a diagonal direction to slide the piece into a nook underneath another piece, even if it's two spaces over.
 
 Holding the soft-drop button will attempt to pass a piece through obstructions in the playfield. This only work if at least one block in the current piece has a clear path to its new location. You can also tap the soft-drop button when the piece is obstructed to do the same thing.
 
-#### Hard dropping
+### Hard dropping
 
 Pressing the hard-drop button (up) will plummet the piece to the bottom of the playfield and lock it into place. However, you can cancel it from locking or squish the piece further down by tapping the soft-drop button. To facilitate this, hard-drop is bound to both up and shift. For example. you can press shift to hard-drop a piece, down to unlock it, and right to slide it over.
 
-#### Buffering moves
+### Buffering moves
 
 Holding a left or right when a piece spawns will immediately spawn the piece on the left or right side of the playfield. The piece doesn't even move there, it just *appears* there, so you can do this if you're about to die or if there are blocks in the way.
 
@@ -28,9 +26,9 @@ Holding a rotate button when a piece spawns will immediately rotate the piece in
 
 Holding the hard-drop button when a piece spawns will immediately hard-drop the piece. This can be combined with other buffered moves. For example, you might hold hard-drop, both rotate buttons, and left in order to spawn the piece flipped on the left side of the playfield.
 
-### Scoring more points
+# Scoring more points
 
-#### Combos
+## Combos
 
 Clearing two or more lines sequentially forms a combo which scores you bonus points:
 
@@ -51,7 +49,7 @@ Making a box prevents your combo from being interrupted. Dropping two blocks con
 
 There are no special bonus points for clearing multiple lines at once, but each line counts towards your combo and awards bonus points in that way. For example, clearing 2 lines simultaneously and then 3 lines simultaneously earns you 20 bonus points, which is the same which you earn from clearing 5 lines sequentially (+0, +0, +5, +5, +10).
 
-#### Boxes
+## Boxes
 
 Arranging pieces into rectangles turns them into a box. Each line cleared with a box awards bonus points:
 
@@ -69,7 +67,7 @@ Rectangles must include fully intact pieces, if a piece is involved in a line cl
 
 Making a box prevents your combo from being interrupted. It is possible for a skilled player to continue a combo indefinitely by stacking up pieces while making boxes.
 
-## How am I being graded?
+# How am I being graded?
 
 After you finish the game, you're graded in a few categories:
 
@@ -79,4 +77,3 @@ After you finish the game, you're graded in a few categories:
   * **Combos:** How many bonus points you obtained per line from combos. Keeping your combo up by clearing lines and making boxes gets you a better grade.
   * **Time:** Ultra mode grades you on your overall time, faster is better. Your other grades do not affect this overall grade.
   * **Score:** Sprint and Marathon modes grade you on your overall score, higher is better. Your other grades do not affect this overall grade.
-
