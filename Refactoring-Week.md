@@ -1,0 +1,25 @@
+# Refactoring Week
+
+Refactoring week occurs the week after a major milestone release. Milestone releases introduce a lot of major features and it's good for code to have time to rest, where we can clean up technical debt.
+
+# Refactoring Backlog
+
+Significant refactorings get issues assigned to them (e.g [#110](https://github.com/Poobslag/turbofat/issues/110), [#60](https://github.com/Poobslag/turbofat/issues/60)) but smaller refactorings are important too. We don't generate issues for smaller refactorings but we collect them here where they can be reviewed during refactoring week. While the order isn't very important, especially fun/interesting/impactful refactorings should be at the top so they're worked first.
+
+* move all materials into /assets? they're current separated in /src and /assets
+* customer tweaks:
+  * split 'restaurant stuff' off of customer? chime sounds? Move customer out of 'restaurant' as well.
+  * change "Customer" name to something more generic, as it applies to turbo as well
+  * customer_left/customer_arrived signal names should be more generic?
+* seat should be given a customer; shouldn't "own" a customer
+* should we be trimming sprite sheets? or have trimmed/untrimmed versions? they're very big (8,000x2,000) but could be very small (500x500)
+* "KidsCanCode: You shouldn't need an extra area to detect collisions. Kinematic bodies report collisions". Is this true in 3D? Can we remove our collision objects?
+* there shouldn't be a customer 0; customer 0 should be a marker for, "the feature is absent", like it is for horns
+* redo customer outline-drawing logic to occur at the viewport level
+* Theme buttons/font with a UI theme, instead of individual fonts
+* head bob animation can be applied with an animationplayer to avoid some code
+* push code out of Customer into child objects (mouth animation player, eye animation player)
+  * mouthAnimationPlayer should react to facing signal to adjust animation
+  * eyeAnimationPlayer should react to facing signal to adjust animation
+  * bodySprite should react to 'property change' signal to update
+* southwest/northeast frame convention should be followed by mouths as well, to simplify parts of customer.gd. So instead of (1, 2, 3, 4, 5, 6) corresponding to forward, and (7, 8, 9, 10, 11, 12) corresponding to backwards, the forward mouths would be something like (1, 3, 4, 5, 6, 7) just so that a backward-facing mouth can go in slot 2.
