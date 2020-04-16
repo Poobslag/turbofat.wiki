@@ -16,6 +16,8 @@ Aseprite generates the sprite sheets and inserts padding and extrusion.
 
 When edge artifacts are a consideration, sprites are exported with "extrude" enabled and a spacing of "1". They include 1 pixel of empty padding and one pixel of 'extrusion' where the outermost pixels are duplicated to prevent seaming in tilemaps.
 
+Some seaming is still often visible when large textures do not conform to even powers of 2. For example, a background with a size of 1748x250 had a visible seam along its bottom edge, even though its bottom edge had an alpha component of '0'. Changing its size to 1748x256 removed the seam.
+
 The number of columns is fixed. For customer animations, the number of columns is fixed at 8. For block textures, the number of columns is fixed to sort the blocks into sensible rows.
 
 Most customer sprites can be drawn facing forwards or backwards. When this is a consideration, frame [0] in the sprite sheet should be empty, frame [1] should be forward, and frame [2] should be backward. This allows animations or code to be written more consistently.
