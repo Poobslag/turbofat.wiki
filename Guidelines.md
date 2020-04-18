@@ -1,12 +1,39 @@
 # Code style
 
-Code follows the [GDQuest best practices](https://www.gdquest.com/docs/guidelines/best-practices/godot-gdscript/).
+Code follows the [GDScript style guide](https://docs.godotengine.org/en/latest/getting_started/scripting/gdscript/gdscript_styleguide.html) and [GDQuest best practices](https://www.gdquest.com/docs/guidelines/best-practices/godot-gdscript/).
+
+## Standard guidelines
+
+### Code order
+
+```
+01. tool
+02. class_name
+03. extends
+04. # docstring
+```
+```
+05. signals
+06. enums
+07. constants
+08. exported variables
+09. public variables
+10. private variables
+11. onready variables
+```
+```
+12. optional built-in virtual _init method
+13. built-in virtual _ready method
+14. remaining built-in virtual methods
+15. public methods
+16. private methods
+```
+
+## Project-specific guidelines
 
 Comments and code should wrap at 120 lines.
 
-## Method comments
-
-Method comments should follow this style:
+## Comments
 
 ```
 """
@@ -22,9 +49,9 @@ Parameters:
 """
 ```
 
-It's not necessary to document methods, parameters or return values if their value is obvious.
+All public classes, fields and functions with a non-trivial description should be documented. A 'trivial description' is one which can be discerned from the field's name or context. For example, a `Score.add_score(score_delta: int)` function would not warrant a comment.
 
-## Glossary
+# Glossary
 
 Here's a glossary of terms used within the code. When editing code, try to use consistent terms like "arrange two pieces into a box" instead of "arrange two blocks into a food item", or "whenever the player sees" instead of "whenever you see"
 
