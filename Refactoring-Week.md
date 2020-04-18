@@ -9,6 +9,7 @@ Significant refactorings get issues assigned to them (e.g [#110](https://github.
   * split 'restaurant stuff' off of customer? chime sounds? Move customer out of 'restaurant' as well.
   * change "Customer" name to something more generic, as it applies to turbo as well
   * customer_left/customer_arrived signal names should be more generic?
+* 'Premult Alpha' seems to give us better visual quality than 'fix alpha border', we should be using this everywhere.
 * seat should be given a customer; shouldn't "own" a customer
 * should we be trimming sprite sheets? or have trimmed/untrimmed versions? they're very big (8,000x2,000) but could be very small (500x500)
 * "KidsCanCode: You shouldn't need an extra area to detect collisions. Kinematic bodies report collisions". Is this true in 3D? Can we remove our collision objects?
