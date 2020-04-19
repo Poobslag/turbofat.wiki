@@ -27,3 +27,4 @@ Significant refactorings get issues assigned to them (e.g [#110](https://github.
 * Use Vector.move_toward to control character movement, instead of manually adding/clamping vectors
 * ChatUi has a 'ChatAppearance' which is populated using a 'accent_def', these terms should be more homogenous. Maybe something like 'ChatTheme' and 'chat_theme_def'.
 * Reorganize assets/source into more granular directories. There are a lot of chat assets in /src/ui and /assets/ui, which could have their own subfolders.
+* Turbo is slightly hunched forward when facing away from the camera; pull his head back.
