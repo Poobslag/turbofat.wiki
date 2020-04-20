@@ -15,9 +15,9 @@ Update the version number in the following locations:
 
 In the Export Presets Dialog select Export All -> Release
 
-Zip the **Windows release **(the .exe and .pck file; do not include the .gitkeep) into a file called `turbofat-win-v0.????.zip`, using the appropriate version number.
+Zip the **Windows release** (the .exe and .pck file; do not include the .gitkeep) into a file called `turbofat-win-v0.????.zip`, using the appropriate version number.
 
-Zip the **Linux release **(the .x86_64 and .pck file; do not include the .gitkeep) into a file called `turbofat-linux-v0.????.zip`, using the appropriate version number.
+Zip the **Linux release** (the .x86_64 and .pck file; do not include the .gitkeep) into a file called `turbofat-linux-v0.????.zip`, using the appropriate version number.
 
 Rename the **Mac OSX release** zip file to `turbofat-ios-v0.????.zip`, using the appropriate version number.
 
