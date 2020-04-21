@@ -30,3 +30,4 @@ Significant refactorings get issues assigned to them (e.g [#110](https://github.
 * Turbo is slightly hunched forward when facing away from the camera; pull her head back? Or alternatively, maybe just don't let her face away from the camera unless she's moving?
 * Move $Turbo/Label into OverworldUi? Maybe just have a framework for toggleable labels?
 * We use 'chat_started' and 'chat_ended' in some places, and 'pop_out_completed' in other places. This language should be consistent.
+* Can we use scene singletons so that we don't have to pass things like $OverworldUi and $Turbo around?
