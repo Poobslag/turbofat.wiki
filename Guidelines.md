@@ -27,6 +27,7 @@ Code follows the [GDScript style guide](https://docs.godotengine.org/en/latest/g
 14. remaining built-in virtual methods
 15. public methods
 16. private methods
+17. private signal receiver methods
 ```
 
 ## Project-specific guidelines
