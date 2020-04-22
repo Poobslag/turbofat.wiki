@@ -12,7 +12,6 @@ Significant refactorings get issues assigned to them (e.g [#110](https://github.
 * 'Premult Alpha' seems to give us better visual quality than 'fix alpha border', we should be using this everywhere.
 * seat should be given a customer; shouldn't "own" a customer
 * should we be trimming sprite sheets? or have trimmed/untrimmed versions? they're very big (8,000x2,000) but could be very small (500x500)
-* "KidsCanCode: You shouldn't need an extra area to detect collisions. Kinematic bodies report collisions". Is this true in 3D? Can we remove our collision objects?
 * there shouldn't be a customer 0; customer 0 should be a marker for, "the feature is absent", like it is for horns
 * redo customer outline-drawing logic to occur at the viewport level
 * Theme buttons/font with a UI theme, instead of individual fonts
