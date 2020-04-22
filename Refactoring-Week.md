@@ -32,3 +32,4 @@ Significant refactorings get issues assigned to them (e.g [#110](https://github.
 * Can we use scene singletons so that we don't have to pass things like $OverworldUi and $Turbo around?
 * Ensure our code uses consistent language for the idea of a sequence of chats versus a single chat line. maybe "dialog/chat_line", or "chat_sequence/chat_line", or "dialog_tree/dialog_item", something like that
 * chat_json and customer_definition have similar concepts; looking up something for a specific person. They should share an underlying mechanism or pattern
+* Refactor demos; you learned some things about key events from EmotionDemo, your older demos will double-trigger events if people press multiple keys.
