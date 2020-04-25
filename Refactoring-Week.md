@@ -17,7 +17,6 @@ Significant refactorings get issues assigned to them (e.g [#110](https://github.
 * there shouldn't be a customer 0; customer 0 should be a marker for, "the feature is absent", like it is for horns
 * redo customer outline-drawing logic to occur at the viewport level
 * Theme buttons/font with a UI theme, instead of individual fonts
-* head bob animation can be applied with an animationplayer to avoid some code
 * push code out of Customer into child objects (mouth animation player, eye animation player)
   * mouthAnimationPlayer should react to facing signal to adjust animation
   * eyeAnimationPlayer should react to facing signal to adjust animation
