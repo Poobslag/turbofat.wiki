@@ -11,7 +11,9 @@ Significant refactorings get issues assigned to them (e.g [#110](https://github.
   * customer_left/customer_arrived signal names should be more generic?
 * 'Premult Alpha' seems to give us better visual quality than 'fix alpha border', we should be using this everywhere.
 * seat should be given a customer; shouldn't "own" a customer
-* should we be trimming sprite sheets? or have trimmed/untrimmed versions? they're very big (8,000x2,000) but could be very small (500x500)
+* Sprite sheets
+  * should we be trimming sprite sheets? or have trimmed/untrimmed versions? they're very big (8,000x2,000) but could be very small (500x500).
+  * Should sprite sheets be powers of two? If we avoid padding them, they could be 1024x2048 instead of weird numbers like 1026 x 2053. This [increases compatibility with older graphics cards](https://gamedev.stackexchange.com/questions/26187/why-are-textures-always-square-powers-of-two-what-if-they-arent) and may have performance benefits.
 * there shouldn't be a customer 0; customer 0 should be a marker for, "the feature is absent", like it is for horns
 * redo customer outline-drawing logic to occur at the viewport level
 * Theme buttons/font with a UI theme, instead of individual fonts
