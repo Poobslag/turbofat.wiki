@@ -35,3 +35,6 @@ Significant refactorings get issues assigned to them (e.g [#110](https://github.
 * Ensure our code uses consistent language for the idea of a sequence of chats versus a single chat line. maybe "dialog/chat_line", or "chat_sequence/chat_line", or "dialog_tree/dialog_item", something like that
 * chat_json and customer_definition have similar concepts; looking up something for a specific person. They should share an underlying mechanism or pattern
 * Refactor demos; you learned some things about key events from EmotionDemo, your older demos will double-trigger events if people press multiple keys.
+* EmoteAnims's transition tree seems a lot like an AnimationTree. Should it use one?
+* When transitioning from an 'eye anim mood' to another 'eye anim mood', maybe it shouldn't worry about tweening the eyes. If we do this change, we might be able to get rid of the other custom transitions.
+* AnimationPlayer reuses AudioPlayback players with different streams. Maybe we should follow this same pattern in other places, such as munch/combo sounds, or other places where we have 5 or more AudioStreamPlayers to avoid having so many.
