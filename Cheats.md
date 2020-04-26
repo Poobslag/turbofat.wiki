@@ -9,4 +9,4 @@
 
 | Cheat  | Effect        |
 | ------ | ------------- |
-| FRAMES | Show/hide frame data for pieces: line clear delay, prespawn, etc... |
+| DELAYS | Show/hide frame data for pieces: line clear delay, prespawn, etc... |
