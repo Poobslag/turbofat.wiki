@@ -4,6 +4,7 @@ Refactoring week occurs the week after a major milestone release. Milestone rele
 
 Significant refactorings get issues assigned to them (e.g [#110](https://github.com/Poobslag/turbofat/issues/110), [#60](https://github.com/Poobslag/turbofat/issues/60)) but smaller refactorings are important too. We don't generate issues for smaller refactorings but we collect them here where they can be reviewed during refactoring week. While the order isn't very important, especially fun/interesting/impactful refactorings should be at the top so they're worked first.
 
+* 'sentence_label.gd' uses a crappy design with 5 different sized labels which alternate between visible/invisible. 'chat_choice.gd' uses a cool design with a label which changes its font dynamically. Change SentenceLabel to use a similar design to ChatChoice, with a single label.
 * move all materials into /assets or /src? they're current split into both folders. [GDQuest suggests](https://www.gdquest.com/docs/guidelines/best-practices/godot-gdscript/) /assets should have shared files like images, sounds, music, text produced outside Godot. /src should have all scenes and GDScript files which are all part of the source.
 * customer tweaks:
   * split 'restaurant stuff' off of customer? chime sounds? Move customer out of 'restaurant' as well.
@@ -16,6 +17,7 @@ Significant refactorings get issues assigned to them (e.g [#110](https://github.
   * Should sprite sheets be powers of two? If we avoid padding them, they could be 1024x2048 instead of weird numbers like 1026 x 2053. This [increases compatibility with older graphics cards](https://gamedev.stackexchange.com/questions/26187/why-are-textures-always-square-powers-of-two-what-if-they-arent) and may have performance benefits.
 * there shouldn't be a customer 0; customer 0 should be a marker for, "the feature is absent", like it is for horns
 * Theme buttons/font with a UI theme, instead of individual fonts
+* PieceManager shouldn't use is_action_pressed in physics_process, as this circumvents the 'input event' mechanism. It should override _unhandled_input and process events there.
 * push code out of Customer into child objects (mouth animation player, eye animation player)
   * mouthAnimationPlayer should react to facing signal to adjust animation
   * eyeAnimationPlayer should react to facing signal to adjust animation
