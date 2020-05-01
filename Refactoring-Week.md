@@ -6,6 +6,10 @@ Significant refactorings get issues assigned to them (e.g [#110](https://github.
 
 * 'sentence_label.gd' uses a crappy design with 5 different sized labels which alternate between visible/invisible. 'chat_choice.gd' uses a cool design with a label which changes its font dynamically. Change SentenceLabel to use a similar design to ChatChoice, with a single label.
 * move all materials into /assets or /src? they're current split into both folders. [GDQuest suggests](https://www.gdquest.com/docs/guidelines/best-practices/godot-gdscript/) /assets should have shared files like images, sounds, music, text produced outside Godot. /src should have all scenes and GDScript files which are all part of the source.
+  * /src/main/... should have main code
+  * /assets/main/... should have main assets
+  * /assets/demo/... should have some stuff. you have demo assets now
+  * these folders should be symmetric
 * customer tweaks:
   * split 'restaurant stuff' off of customer? chime sounds? Move customer out of 'restaurant' as well.
   * change "Customer" name to something more generic, as it applies to turbo as well
