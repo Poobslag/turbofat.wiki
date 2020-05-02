@@ -15,21 +15,22 @@ A [delinter shell script](https://github.com/Poobslag/turbofat/blob/master/src/d
 04. # docstring
 ```
 ```
-05. signals
-06. enums
-07. constants
-08. exported variables
-09. public variables
-10. private variables
-11. onready variables
+05. inner classes
+06. signals
+07. enums
+08. constants
+09. exported variables
+10. public variables
+11. private variables
+12. onready variables
 ```
 ```
-12. optional built-in virtual _init method
-13. built-in virtual _ready method
-14. remaining built-in virtual methods
-15. public methods
-16. private methods
-17. private signal receiver methods
+13. optional built-in virtual _init method
+14. built-in virtual _ready method
+15. remaining built-in virtual methods
+16. public methods
+17. private methods
+18. private signal receiver methods
 ```
 
 ## Project-specific guidelines
