@@ -36,6 +36,7 @@ Significant refactorings get issues assigned to them (e.g [#110](https://github.
 * Can we use scene singletons so that we don't have to pass things like $OverworldUi and $Turbo around?
 * Ensure our code uses consistent language for the idea of a sequence of chats versus a single chat line. maybe "dialog/chat_line", or "chat_sequence/chat_line", or "dialog_tree/dialog_item", something like that
 * chat_json and customer_definition have similar concepts; looking up something for a specific person. They should share an underlying mechanism or pattern
+* Customer.play_door_chime can throw errors if you enter/exit a puzzle too quickly. We could resolve this by using something like an AnimationPlayer to kick off these two timed events.
 * EmoteAnims's transition tree seems a lot like an AnimationTree. Should it use one?
 * When transitioning from an 'eye anim mood' to another 'eye anim mood', maybe it shouldn't worry about tweening the eyes. If we do this change, we might be able to get rid of the other custom transitions.
 * AnimationPlayer reuses AudioPlayback players with different streams. Maybe we should follow this same pattern in other places, such as munch/combo sounds, or other places where we have 5 or more AudioStreamPlayers to avoid having so many.
