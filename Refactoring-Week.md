@@ -34,6 +34,8 @@ Significant refactorings get issues assigned to them (e.g [#110](https://github.
 * Move $Turbo/Label into OverworldUi? Maybe just have a framework for toggleable labels?
 * We use 'chat_started' and 'chat_ended' in some places, and 'pop_out_completed' in other places. This language should be consistent. We also alternate between 'chatter' and 'interactable' which are conceptually the same thing, maybe 'chatter' and 'chattable'?
 * Can we use scene singletons so that we don't have to pass things like $OverworldUi and $Turbo around?
+* 'line_cleared' signal should be 'lines_cleared'
+* 'playfield' and 'score' should have a better relationship. There should probably be something like a 'ScoreDisplay' scene which displays the contents of a global score property which it listens to.
 * Ensure our code uses consistent language for the idea of a sequence of chats versus a single chat line. maybe "dialog/chat_line", or "chat_sequence/chat_line", or "dialog_tree/dialog_item", something like that
 * chat_json and customer_definition have similar concepts; looking up something for a specific person. They should share an underlying mechanism or pattern
 * Customer.play_door_chime can throw errors if you enter/exit a puzzle too quickly. We could resolve this by using something like an AnimationPlayer to kick off these two timed events.
