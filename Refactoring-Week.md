@@ -16,6 +16,7 @@ Significant refactorings get issues assigned to them (e.g [#110](https://github.
     * change "Customer" name to something more generic, as it applies to turbo as well
     * customer_left/customer_arrived signal names should be more generic?
   * Reorganize assets/source into more granular directories. There are a lot of chat assets in /src/ui and /assets/ui, which could have their own subfolders.
+* Multi-line arrays, dictionaries should have trailing comma. This makes it easier to append items.
 * turbo's physics should respect the global gravity variable instead of using an arbitrary constant
 * seat should be given a customer; shouldn't "own" a customer
 * there shouldn't be a customer 0; customer 0 should be a marker for, "the feature is absent", like it is for horns
