@@ -10,7 +10,7 @@ Export the 3D model in **glTF 2.0 (.gltf)** format with the following options:
 
 |Option|Value|
 |---|---|
-|Format|glTF embedded|
+|Format|glTF Embedded (.gltf)|
 |Include|Selected objects|
 |Animation|No animation, no shape keys, no skinning|
 |Transform|+Y up|
