@@ -63,16 +63,20 @@ Here's a glossary of terms used within the code. When editing code, try to use c
 
 **block:** a solid element occupying one cell of the playfield.
 
-**cake box:** a 4x3 or 5x3 rectangle built from either three pentominos or three quadrominos. Also 'rainbow cake' or 'rainbow box'.
+**cake box:** a 4x3 or 5x3 rectangle built from either three pentominos or three quadrominos. Also 'rainbow cake'.
 
 **cell:** a unit square within the playfield.
 
+**customer:** an inhabitant of the world (including Turbo, at the moment.)
+
 **line:** a horizontal row of blocks.
+
+**overworld:** the 3D part of the game where the player picks which levels to play.
 
 **piece:** a set of blocks that moves as a unit. 
 
 **player:** the person playing the game.
 
-**playfield:** the grid of cells into which pieces are placed. 
+**playfield:** the grid of cells into which pieces are placed.
 
 **snack box:** a 3x3 square built from a pentomino and a quadromino.
