@@ -18,6 +18,7 @@ Significant refactorings get issues assigned to them (e.g [#110](https://github.
   * Reorganize assets/source into more granular directories. There are a lot of chat assets in /src/ui and /assets/ui, which could have their own subfolders.
 * Multi-line arrays, dictionaries should have trailing comma. This makes it easier to append items.
 * turbo's physics should respect the global gravity variable instead of using an arbitrary constant
+* chat_choice has a text area with no contents for layout reasons...? It should just use a panel
 * seat should be given a customer; shouldn't "own" a customer
 * there shouldn't be a customer 0; customer 0 should be a marker for, "the feature is absent", like it is for horns
 * Theme buttons/font with a UI theme, instead of individual fonts
