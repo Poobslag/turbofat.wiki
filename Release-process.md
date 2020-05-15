@@ -1,6 +1,6 @@
 It would be nice to automate some of this. But, we don't want to waste time automating a process while it's still in flux.
 
-# Version Number
+# Version number
 
 Before releasing, make sure the version number is up to date. Versions follow the convention `0.MMdd` where `MM` is the 2-digit month and `dd` is the 2-digit year. For alpha/beta releases, add +0.2 or +0.4 to the release number respectively.
 
