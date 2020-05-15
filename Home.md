@@ -2,21 +2,21 @@ Welcome to the turbofat wiki!
 
 # For everyone
 
-  * [Milestones](https://github.com/Poobslag/turbofat/wiki/Milestones)
+  * [Milestones](https://github.com/Poobslag/turbofat/wiki/milestones)
   * [Social media links](https://github.com/Poobslag/turbofat/wiki/social-media-links)
 
 # For players and testers
 
-  * [Cheats](https://github.com/Poobslag/turbofat/wiki/Cheats)
-  * [How to play](https://github.com/Poobslag/turbofat/wiki/How-to-play)
+  * [Cheats](https://github.com/Poobslag/turbofat/wiki/cheats)
+  * [How to play](https://github.com/Poobslag/turbofat/wiki/how-to-play)
 
 # For developers
 
-  * [3D Model Details](https://github.com/Poobslag/turbofat/wiki/3D-Model-Details)
-  * [Guidelines](https://github.com/Poobslag/turbofat/wiki/Guidelines)
-  * [Refactoring Week](https://github.com/Poobslag/turbofat/wiki/Refactoring-Week)
-  * [Sprite details](https://github.com/Poobslag/turbofat/wiki/Sprite-details)
+  * [3D model details](https://github.com/Poobslag/turbofat/wiki/3d-model-details)
+  * [Guidelines](https://github.com/Poobslag/turbofat/wiki/guidelines)
+  * [Refactoring Week](https://github.com/Poobslag/turbofat/wiki/refactoring-week)
+  * [Sprite details](https://github.com/Poobslag/turbofat/wiki/sprite-details)
 
 # For managers
 
-  * [Release process](https://github.com/Poobslag/turbofat/wiki/Release-Process)
+  * [Release process](https://github.com/Poobslag/turbofat/wiki/release-process)
