@@ -1,6 +1,8 @@
 # Wiki style
 
-Titles and section headings should use sentence case. Capitalize it like you would capitalize a sentence, do not capitalize each letter.
+Titles and section headings should use `Sentence case`. Capitalize headings like you would capitalize a sentence. Do not capitalize each letter, do not include ending punctuation.
+
+Wiki URLs should use `kebab-case`. All lower case, hyphens instead of spaces.
 
 New wiki pages should be linked in [Home](https://github.com/Poobslag/turbofat/wiki) or a child of Home. If Home grows to have more than 20 links, it should be reorganized into a hierarchical structure.
 
