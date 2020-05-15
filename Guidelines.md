@@ -1,3 +1,9 @@
+# Wiki style
+
+Titles and section headings should use sentence case. Capitalize it like you would capitalize a sentence, do not capitalize each letter.
+
+New wiki pages should be linked in [Home](https://github.com/Poobslag/turbofat/wiki) or a child of Home. If Home grows to have more than 20 links, it should be reorganized into a hierarchical structure.
+
 # Code style
 
 Code follows the [GDScript style guide](https://docs.godotengine.org/en/latest/getting_started/scripting/gdscript/gdscript_styleguide.html) and [GDQuest best practices](https://www.gdquest.com/docs/guidelines/best-practices/godot-gdscript/).
