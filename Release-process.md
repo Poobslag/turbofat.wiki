@@ -32,4 +32,4 @@ Set the fields appropriately:
 | Release title | ?.???? |
 | Description | A few paragraphs about what changed in this release |
 
-Upload the Windows, Linux and Mac/OSX releases.
+Upload the Windows, Linux and Mac/OSX releases to GitHub.
