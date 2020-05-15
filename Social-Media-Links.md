@@ -1,4 +1,9 @@
+# Community
+
   * [Discord](https://discord.gg/yU6aurT)
-  * Email: aaron.pieper@gmail.com
   * [Reddit](https://www.reddit.com/r/turbofat/) (currently private)
+
+# Personal
+
+  * Email: aaron.pieper@gmail.com
   * [Twitter](https://twitter.com/poobslag)
