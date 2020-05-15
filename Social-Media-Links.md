@@ -1,7 +1,7 @@
 # Community
 
   * [Discord](https://discord.gg/yU6aurT)
-  * [Reddit](https://www.reddit.com/r/turbofat/) (currently private)
+  * [Reddit](https://www.reddit.com/r/turbofat/)
 
 # Personal
 
