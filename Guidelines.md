@@ -63,6 +63,27 @@ Parameters:
 
 All public classes, fields and functions with a non-trivial description should be documented. A 'trivial description' is one which can be discerned from the field's name or context. For example, a `Score.add_score(score_delta: int)` function would not warrant a comment.
 
+### get_class() and is_class()
+
+In Godot 3.2.1, get_class() and is_class() do not return the class_name. Inject the following boilerplate as a workaround:
+
+```
+"""
+Workaround for Godot #21789 to make get_class return class_name
+"""
+func get_class() -> String:
+	return "ExampleClass"
+
+
+"""
+Workaround for Godot #21789 to make is_class match class_name
+"""
+func is_class(name: String) -> bool:
+	return name == "ExampleClass" or .is_class(name)
+```
+
+This boilerplate should only be used for classes which are known to require get_class() and is_class() to return class_name, do not apply it globally. Be sure to include the comment so that if #21789 is addressed in a future Godot release, we can find and delete all of the relevant workaround code.
+
 # Glossary
 
 Here's a glossary of terms used within the code. When editing code, try to use consistent terms like "arrange two pieces into a box" instead of "arrange two blocks into a food item", or "whenever the player sees" instead of "whenever you see"
