@@ -4,6 +4,7 @@ Refactoring week occurs the week after a major milestone release. Milestone rele
 
 Significant refactorings get issues assigned to them (e.g [#110](https://github.com/Poobslag/turbofat/issues/110), [#60](https://github.com/Poobslag/turbofat/issues/60)) but smaller refactorings are important too. We don't generate issues for smaller refactorings but we collect them here where they can be reviewed during refactoring week. While the order isn't very important, especially fun/interesting/impactful refactorings should be at the top so they're worked first.
 
+* `fps-label.gd`, `FpsLabel.tscn` exist in the project root. They shouldn't be there.
 * 'sentence_label.gd' uses a crappy design with 5 different sized labels which alternate between visible/invisible. 'chat_choice.gd' uses a cool design with a label which changes its font dynamically. Change SentenceLabel to use a similar design to ChatChoice, with a single label.
 * reorganize assets/src
   * move all materials into /assets or /src? they're current split into both folders. [GDQuest suggests](https://www.gdquest.com/docs/guidelines/best-practices/godot-gdscript/) /assets should have shared files like images, sounds, music, text produced outside Godot. /src should have all scenes and GDScript files which are all part of the source.
