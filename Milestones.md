@@ -45,7 +45,7 @@ After the character framework is complete, and characters can have meaningful co
 1. Open up Subreddit
 1. Open up Discord
 1. Post message to fan communities, 'An open-source game needs an open-source universe, so I've released an editor where you can design and write your own monsters. They'll go in my game Turbo Fat when it gets released. Send me your cool creations!' (Discord, Twitter)
-  * (Link to the discord)
+    * (Link to the discord)
 1. If the editor is too limiting, let me know what you wanted to make. Maybe I can add it! And if you want to show off your creations, join the Turbo Fat subreddit or the Turbo Fat discord! (Discord, Twitter)
 
 You probably be cautious about sharing this message with the general gaming public, because 1: your game won't be ready for casual play yet and 2: to skeptics it looks like you're trying to get other people to make your game for you. (Which you kind of are.) You don't want to poison the well.
