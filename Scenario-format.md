@@ -7,6 +7,7 @@ This wiki page documents the JSON format.
   * **win-condition:** How the player wins. When the player wins, there's a big fanfare and celebration, it should be used for accomplishments such as surviving 10 minutes or getting 1,000 points.
     * **win-condition.type:** `customers`, `lines`, `pieces`, `score`, `time`
     * **win-condition.value:** `5`, `60`, `1000`
+    * **win-condition.lenient-value:** A marathon mode might end when the player clears 1,000 lines, but we only grade the player with the expectation of them getting 150 lines. That '150 lines' is the lenient value. `100`, `200`, `500`
   * **start-level:** The speed level the player starts on. `0`, `A5`, `FA`
   * **level-ups:** Conditions where the speed level changes. For example, a level might require the player to get 200 lines, but after clearing 50 lines it gets much faster.
     * **level-ups.type:** `customers`, `lines`, `pieces`, `score`, `time`
