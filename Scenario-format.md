@@ -19,6 +19,7 @@ This wiki page documents the JSON format.
   * **finish-condition:** How the player finishes. When the player finishes, they can't play anymore, and the level just ends. It should be used for limits such as serving 5 customers or clearing 10 lines.
     * **finish-condition.type:** `customers`, `lines`, `pieces`, `score`, `time`
     * **finish-condition.value:** `5`, `60`, `1000`
+    * **finish-condition.lenient-value:** A marathon mode might end when the player clears 1,000 lines, but we only grade the player with the expectation of them getting 150 lines. That '150 lines' is the lenient value. `100`, `200`, `500`
   * **lose-condition:** How the player loses. For some scenarios, the player might lose in the middle of a level if they don't make enough blocks, or don't play quickly enough. `block-grade-50`, `combo-grade-70`, `speed-grade-80`
   * **blocks-start:** Any blocks/boxes which begin on the playfield. `first-two-boxes`
   * **blocks-during:** Any blocks/boxes which appear while the game is going on. `fill-columns-sss000sss`, `fill-columns-000sss000`, `dig-rows-8`
