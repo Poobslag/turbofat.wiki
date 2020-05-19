@@ -1,6 +1,8 @@
+
 It would be nice to automate some of this. But, we don't want to waste time automating a process while it's still in flux.
 
-# Version number
+# Weekly Releases
+## Version number
 
 Before releasing, make sure the version number is up to date. Versions follow the convention `0.MMdd` where `MM` is the 2-digit month and `dd` is the 2-digit year. For alpha/beta releases, add +0.2 or +0.4 to the release number respectively.
 
@@ -11,7 +13,7 @@ Update the version number in the following locations:
   * Export Presets -> Mac OSX (Runnable) -> Options -> Short Version
   * Export Presets -> Mac OSX (Runnable) -> Options -> Version
 
-# Building the artifacts
+## Building the artifacts
 
 In the Export Presets Dialog select Export All -> Release
 
@@ -21,7 +23,7 @@ Zip the **Linux release** (the .x86_64 and .pck file; do not include the .gitkee
 
 Rename the **Mac OSX release** zip file to `turbofat-ios-v0.????.zip`, using the appropriate version number.
 
-# Upload the files to GitHub
+## Upload the files to GitHub
 
 Set the fields appropriately:
 
@@ -33,3 +35,11 @@ Set the fields appropriately:
 | Description | A few paragraphs about what changed in this release |
 
 Upload the Windows, Linux and Mac/OSX releases to GitHub.
+
+# Milestone Releases
+
+Milestone releases are less frequent and involve some extra steps.
+
+  * Back up code to google drive.
+  * Back up code to thumb drive.
+  * Spend the following week [refactoring](https://github.com/Poobslag/turbofat/wiki/Refactoring-Week).
