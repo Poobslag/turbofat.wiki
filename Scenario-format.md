@@ -21,7 +21,7 @@ This wiki page documents the JSON format.
     * **finish-condition.value:** `5`, `60`, `1000`
   * **lose-condition:** How the player loses. For some scenarios, the player might lose in the middle of a level if they don't make enough blocks, or don't play quickly enough. `block-grade-50`, `combo-grade-70`, `speed-grade-80`, `top-out-1`
   * **blocks-start:** Any blocks/boxes which begin on the playfield. `first-two-boxes`
-  * **blocks-during:** Any blocks/boxes which appear while the game is going on. `fill-columns-sss000sss`, `fill-columns-000sss000`, `dig-rows-8`
+  * **blocks-during:** Any blocks/boxes which appear or disappear while the game is going on. `fill-columns-sss000sss`, `fill-columns-000sss000`, `dig-rows-8`, `clear-on-combo-break`
   * **piece-types:** The selection of pieces provided to the player.
     * Normal Turbo Fat pieces, `piece-j`, `piece-l`, `piece-o`, `piece-p`, `piece-q`, `piece-s`, `piece-t`, `piece-u`
     * Other quadrominos, `piece-i`, `piece-s`, `piece-z`
