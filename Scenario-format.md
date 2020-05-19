@@ -28,6 +28,6 @@ This wiki page documents the JSON format.
     * Vegetable pieces, `veg-j`, `veg-o`, `veg-p`
     * Tiny pieces, `tri-i`, `tri-l`, `di-i`
   * **next-queue:** Behavior of the next queue. `untrust-10`, `untrust-50`, `double-l`, `nice-pair-80`
-  * **combo-break:** How combos are broken. `veg-row`, `snack-row`, `cake-row`, `pieces-1`, `pieces-0`, `pieces-999999`
+  * **combo-break:** How combos are broken. `veg-row`, `snack-row`, `cake-row`, `pieces-1`, `pieces-0`, `pieces-999999`, `seconds-60`
   * **score:** Rules for scoring points. `veg-row-5`, `veg-row-15`, `snack-all-0`, `snack-all-1`, `cake-all-2`, `cake-jlo-50`
   * **other:** Rules which are unique enough that it doesn't make sense to put them in their own groups. `combo-start-10`, `blocks-visible-after-making-box`, `zwee-rotate-only`
