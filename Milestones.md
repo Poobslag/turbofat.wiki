@@ -58,3 +58,4 @@ You probably be cautious about sharing this message with the general gaming publ
   * Facebook
   * Twitter
   * Discord
+  * Trailer (post on youtube, elsewhere? hire video editor from fiverr.com?)
