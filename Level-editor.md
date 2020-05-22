@@ -34,8 +34,6 @@ The exit button is in the bottom-right corner. Make sure to save your changes fi
 
 Scenarios are stored in json files which define things how you win, how you lose, what types of pieces you're given, special scoring criteria and other obstacles.
 
-This wiki page documents the JSON format.
-
 ## Current implementation
 
   * **blocks-start:** Blocks/boxes which begin on the playfield. `tiles`
