@@ -32,6 +32,7 @@ Significant refactorings get issues assigned to them (e.g [#110](https://github.
 * southwest/northeast frame convention should be followed by mouths as well, to simplify parts of customer.gd. So instead of (1, 2, 3, 4, 5, 6) corresponding to forward, and (7, 8, 9, 10, 11, 12) corresponding to backwards, the forward mouths would be something like (1, 3, 4, 5, 6, 7) just so that a backward-facing mouth can go in slot 2.
 * replace "cornermap" with a more traditional autotiled spritesheet
 * PlayfieldFx uses 7 colored lights for its rainbow lights. It could just use 12 colored lights for all of the food items and rainbow lights, then it wouldn't need to modulate.
+* Can you leverage 'node groups' anywhere? You've never used them.
 * score, lines, time, etc could be pushed out of Scenario into 'goal type' objects. There could be a class whose entire responsibility is checking whether the player's met a goal. This would be similar in design to the new ComboTracker class.
 * Use Vector.move_toward to control character movement, instead of manually adding/clamping vectors
 * ChatUi has a 'ChatAppearance' which is populated using a 'accent_def', these terms should be more homogenous. Maybe something like 'ChatTheme' and 'chat_theme_def'.
