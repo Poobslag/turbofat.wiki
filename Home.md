@@ -9,13 +9,13 @@ Welcome to the turbofat wiki!
 
   * [Cheats](https://github.com/Poobslag/turbofat/wiki/cheats)
   * [How to play](https://github.com/Poobslag/turbofat/wiki/how-to-play)
+  * [Level editor](https://github.com/Poobslag/turbofat/wiki/level-editor)
 
 # For developers
 
   * [3D model details](https://github.com/Poobslag/turbofat/wiki/3d-model-details)
   * [Guidelines](https://github.com/Poobslag/turbofat/wiki/guidelines)
   * [Refactoring Week](https://github.com/Poobslag/turbofat/wiki/refactoring-week)
-  * [Scenario format](https://github.com/Poobslag/turbofat/wiki/scenario-format)
   * [Sprite details](https://github.com/Poobslag/turbofat/wiki/sprite-details)
 
 # For managers
