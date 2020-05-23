@@ -19,6 +19,7 @@ Significant refactorings get issues assigned to them (e.g [#110](https://github.
 * Scenario settings should be used universally by puzzle, rank tracker, whatever. We should get rid of any sort of connecting logic between those two mechanisms; they should just be tied together.
   * Need to massively restructure Scenario/Puzzle and child classes. We need to think about what it means for these to be run independently and whether that provides any benefit. Merge them all into scenario and then pull them out again as it's helpful or necessary.
 * Multi-line arrays, dictionaries should have trailing comma. This makes it easier to append items.
+* Refactor ScenarioSettings string parsing logic to do something like, `if p.has_key("veg-row"): veg_points = p.value_int()`
 * turbo's physics should respect the global gravity variable instead of using an arbitrary constant
 * chat_choice has a text area with no contents for layout reasons...? It should just use a panel
 * seat should be given a customer; shouldn't "own" a customer
