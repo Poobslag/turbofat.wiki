@@ -16,6 +16,7 @@ Significant refactorings get issues assigned to them (e.g [#110](https://github.
     * change "Customer" name to something more generic, as it applies to turbo as well
     * customer_left/customer_arrived signal names should be more generic?
   * Reorganize assets/source into more granular directories. There are a lot of chat assets in /src/ui and /assets/ui, which could have their own subfolders.
+* Scenario settings should be used universally by puzzle, rank tracker, whatever. We should get rid of any sort of connecting logic between those two mechanisms; they should just be tied together.
 * Multi-line arrays, dictionaries should have trailing comma. This makes it easier to append items.
 * turbo's physics should respect the global gravity variable instead of using an arbitrary constant
 * chat_choice has a text area with no contents for layout reasons...? It should just use a panel
