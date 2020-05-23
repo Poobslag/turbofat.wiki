@@ -26,6 +26,7 @@ Significant refactorings get issues assigned to them (e.g [#110](https://github.
 * there shouldn't be a customer 0; customer 0 should be a marker for, "the feature is absent", like it is for horns
 * Theme buttons/font with a UI theme, instead of individual fonts
 * Refactor 'chat choice' logic using [groups](https://docs.godotengine.org/en/3.2/classes/class_scenetree.html#class-scenetree-method-call-group). Can we use this groups feature anywhere else?
+* Playfield.write_piece shouldn't return true; its caller should just query `remaining_line_clear_frames` or call a method like `is_clearing_lines` afterwards.
 * PieceManager shouldn't use is_action_pressed in physics_process, as this circumvents the 'input event' mechanism. It should override _unhandled_input and process events there.
 * push code out of Customer into child objects (mouth animation player, eye animation player)
   * mouthAnimationPlayer should react to facing signal to adjust animation
