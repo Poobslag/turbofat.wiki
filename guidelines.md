@@ -100,6 +100,8 @@ Here's a glossary of terms used within the code. When editing code, try to use c
 
 **line:** a horizontal row of blocks.
 
+**lull character:** A slash character '/' used to add pauses to spoken text.
+
 **overworld:** the 3D part of the game where the player picks which levels to play.
 
 **piece:** a set of blocks that moves as a unit. 
@@ -108,4 +110,8 @@ Here's a glossary of terms used within the code. When editing code, try to use c
 
 **playfield:** the grid of cells into which pieces are placed.
 
+**scenario:** a set of rules and end conditions for a puzzle. For example, a scenario might involve clearing 50 lines as fast as you can while new rows show up from the bottom.
+
 **snack box:** a 3x3 square built from a pentomino and a quadromino.
+
+**squish move:** sliding a piece through an impossibly narrow gap by pressing or tapping the 'soft drop' key.
