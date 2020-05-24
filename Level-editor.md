@@ -47,12 +47,12 @@ Scenarios are stored in json files which define things how you win, how you lose
     * **level-ups.level:** `1`, `A6`, `FB`
   * **lose-condition:** How the player loses. For some scenarios, the player might lose in the middle of a level if they don't make enough blocks, or don't play quickly enough. `top-out-1`, `top-out-999`. _(Default: top-out-3)_
   * **other:** Rules which are unique enough that it doesn't make sense to put them in their own groups.
-    * `tutorial`
+    * `tutorial`, `after-tutorial`
     * `start-scenario ultra-normal`: When the scenario is started, a different scenario is swapped in instead. Used for tutorials.
   * **piece-types:** The selection of pieces provided to the player.
     * Normal Turbo Fat pieces, `piece-j`, `piece-l`, `piece-o`...
     * Starting pieces, `start-piece-j`, `start-piece-l`, `start-piece-o`...
-  * **rank:** Tweaks to rank calculation. `box-factor`, `combo-factor`, `top-out-penalty`
+  * **rank:** Tweaks to rank calculation. `box-factor`, `combo-factor`, `top-out-penalty`, `hide-results`
   * **score:** Rules for scoring points. `veg-row-5`, `veg-row-15`, `snack-all-0`, `snack-all-1`, `cake-all-2`
   * **start-level:** The speed level the player starts on. `0`, `A5`, `FA`
   * **win-condition:** How the player wins. When the player wins, there's a big fanfare and celebration, it should be used for accomplishments such as surviving 10 minutes or getting 1,000 points.
