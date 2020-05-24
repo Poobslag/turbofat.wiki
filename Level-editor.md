@@ -1,6 +1,6 @@
 # Level editor
 
-The level editor can be accessed from the main menu, or by launching the `LevelEditor` scene directly. This editor is still very unstable and omits some very basic UI features. You can crash the game by typing invalid json. You can soft-lock yourself if you create a level you can't lose. You can lose all of your data if you forget to save; it will not prompt you. Hopefully I'll improve it some day, but my first priority is finishing the game and making it fun.
+The level editor can be accessed from the main menu, or by launching the `LevelEditor` scene directly. This editor is still very unstable and omits some very basic UI features. Bad things will happen if you type invalid json. You can lose all of your data if you forget to save; it will not prompt you. Hopefully I'll improve it some day, but my first priority is finishing the game and making it fun.
 
 ![Level editor screenshot](https://raw.githubusercontent.com/wiki/Poobslag/turbofat/images/level-editor.png)
 
@@ -37,7 +37,7 @@ Scenarios are stored in json files which define things how you win, how you lose
 ## Current implementation
 
   * **blocks-start:** Blocks/boxes which begin on the playfield. `tiles`
-  * **combo-break:** Things that disrupt the player's combo. `veg-row`, `pieces-1`, `pieces-0`, `pieces-999999`, `seconds-60`
+  * **combo-break:** Things that disrupt the player's combo. `veg-row`, `pieces-1`, `pieces-0`, `pieces-999999`. _(Default: pieces-2)_
   * **finish-condition:** How the player finishes. When the player finishes, they can't play anymore, and the level just ends. It should be used for limits such as serving 5 customers or clearing 10 lines.
     * **finish-condition.type:** `customers`, `lines`, `pieces`, `score`, `time`
     * **finish-condition.value:** `5`, `60`, `1000`
@@ -45,7 +45,15 @@ Scenarios are stored in json files which define things how you win, how you lose
     * **level-ups.type:** `customers`, `lines`, `pieces`, `score`, `time`
     * **level-ups.value:** `5`, `60`, `1000`
     * **level-ups.level:** `1`, `A6`, `FB`
-  * **other:** Rules which are unique enough that it doesn't make sense to put them in their own groups. `tutorial`
+  * **lose-condition:** How the player loses. For some scenarios, the player might lose in the middle of a level if they don't make enough blocks, or don't play quickly enough. `top-out-1`, `top-out-999`. _(Default: top-out-3)_
+  * **other:** Rules which are unique enough that it doesn't make sense to put them in their own groups.
+    * `tutorial`
+    * `start-scenario ultra-normal`: When the scenario is started, a different scenario is swapped in instead. Used for tutorials.
+  * **piece-types:** The selection of pieces provided to the player.
+    * Normal Turbo Fat pieces, `piece-j`, `piece-l`, `piece-o`...
+    * Starting pieces, `start-piece-j`, `start-piece-l`, `start-piece-o`...
+  * **rank:** Tweaks to rank calculation. `box-factor`, `combo-factor`, `top-out-penalty`
+  * **score:** Rules for scoring points. `veg-row-5`, `veg-row-15`, `snack-all-0`, `snack-all-1`, `cake-all-2`
   * **start-level:** The speed level the player starts on. `0`, `A5`, `FA`
   * **win-condition:** How the player wins. When the player wins, there's a big fanfare and celebration, it should be used for accomplishments such as surviving 10 minutes or getting 1,000 points.
     * **win-condition.type:** `customers`, `lines`, `pieces`, `score`, `time`
@@ -57,12 +65,11 @@ Scenarios are stored in json files which define things how you win, how you lose
   * **blocks-start:** `preset`
   * **blocks-during:** Blocks/boxes which appear or disappear while the game is going on. `fill-columns-sss000sss`, `fill-columns-000sss000`, `dig-rows-8`, `clear-on-combo-break`
   * **combo-break:** `snack-row`, `cake-row`, `seconds-60`
-  * **lose-condition:** How the player loses. For some scenarios, the player might lose in the middle of a level if they don't make enough blocks, or don't play quickly enough. `block-grade-50`, `combo-grade-70`, `speed-grade-80`, `top-out-1`
+  * **lose-condition:** `block-grade-50`, `combo-grade-70`, `speed-grade-80`
   * **next-queue:** Behavior of the next queue. `untrust-10`, `untrust-50`, `double-l`, `nice-pair-80`
   * **other:** `combo-start-10`, `blocks-visible-after-making-box`, `zwee-rotate-only`
-  * **piece-types:** The selection of pieces provided to the player.
-    * Normal Turbo Fat pieces, `piece-j`, `piece-l`, `piece-o`, `piece-p`, `piece-q`, `piece-s`, `piece-t`, `piece-u`
+  * **piece-types:**
     * Other quadrominos, `piece-i`, `piece-s`, `piece-z`
     * Vegetable pieces, `veg-j`, `veg-o`, `veg-p`
     * Tiny pieces, `tri-i`, `tri-l`, `di-i`
-  * **score:** Rules for scoring points. `veg-row-5`, `veg-row-15`, `snack-all-0`, `snack-all-1`, `cake-all-2`, `cake-jlo-50`
+  * **score:** `cake-jlo-50`
