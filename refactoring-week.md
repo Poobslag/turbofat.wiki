@@ -18,6 +18,7 @@ Significant refactorings get issues assigned to them (e.g [#110](https://github.
   * Reorganize assets/source into more granular directories. There are a lot of chat assets in /src/ui and /assets/ui, which could have their own subfolders.
 * Scenario settings should be used universally by puzzle, rank tracker, whatever. We should get rid of any sort of connecting logic between those two mechanisms; they should just be tied together.
   * Need to massively restructure Scenario/Puzzle and child classes. We need to think about what it means for these to be run independently and whether that provides any benefit. Merge them all into scenario and then pull them out again as it's helpful or necessary.
+* Rethink `launched_scenario_name` kludge. Currently the tutorial involves transitioning through many scenarios in a row. To ensure the player's score gets recorded as `beginner-tutorial-0`, we store the original launched scenario in `launched_scenario_name`. Maybe there are cleaner ways to do this. If nothing else, this functionality of launching a scenario and assigning the launched_scenario_name could go in a utility method. But, I think we can probably do better.
 * Multi-line arrays, dictionaries should have trailing comma. This makes it easier to append items.
 * Refactor ScenarioSettings string parsing logic to do something like, `if p.has_key(string, "veg-row"): veg_points = p.value_int()`
 * turbo's physics should respect the global gravity variable instead of using an arbitrary constant
