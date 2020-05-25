@@ -40,6 +40,7 @@ Upload the Windows, Linux and Mac/OSX releases to GitHub.
 
 Milestone releases are less frequent and involve some extra steps.
 
+  * Before the release, ensure save data is backwards-compatible.
   * Back up code to google drive.
   * Back up code to thumb drive.
   * Spend the following week [refactoring](https://github.com/Poobslag/turbofat/wiki/Refactoring-Week).
