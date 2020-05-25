@@ -63,6 +63,18 @@ Parameters:
 
 All public classes, fields and functions with a non-trivial description should be documented. A 'trivial description' is one which can be discerned from the field's name or context. For example, a `Score.add_score(score_delta: int)` function would not warrant a comment.
 
+### JSON data
+
+When using JSON dictionaries, data should be extracted with `json.get("foo", "default")`, not `json["foo"]` or `json.get("foo")` (unless null is an acceptable value.) Providing a sensible default means players won't get errors if the save format is changed slightly.
+
+Objects which need to serialize/deserialize json should use the following function names:
+
+```
+func from_json_string_array(dict: Array) -> void:
+func from_json_dict(json: Dictionary) -> void:
+func to_json_dict() -> Dictionary:
+```
+
 ### get_class() and is_class()
 
 In Godot 3.2.1, get_class() and is_class() do not return the class_name. Inject the following boilerplate as a workaround:
