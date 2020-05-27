@@ -22,6 +22,7 @@ Significant refactorings get issues assigned to them (e.g [#110](https://github.
 * Multi-line arrays, dictionaries should have trailing comma. This makes it easier to append items.
 * Refactor ScenarioSettings string parsing logic to do something like, `if p.has_key(string, "veg-row"): veg_points = p.value_int()`
 * turbo's physics should respect the global gravity variable instead of using an arbitrary constant
+* Split 'Utils' from 'Global'. Utils can have utility methods.
 * chat_choice has a text area with no contents for layout reasons...? It should just use a panel
 * seat should be given a customer; shouldn't "own" a customer
 * there shouldn't be a customer 0; customer 0 should be a marker for, "the feature is absent", like it is for horns
