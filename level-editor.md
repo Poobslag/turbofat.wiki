@@ -39,10 +39,10 @@ Scenarios are stored in json files which define things how you win, how you lose
   * **blocks-start:** Blocks/boxes which begin on the playfield. `tiles`
   * **combo-break:** Things that disrupt the player's combo. `veg-row`, `pieces-1`, `pieces-0`, `pieces-999999`. _(Default: pieces-2)_
   * **finish-condition:** How the player finishes. When the player finishes, they can't play anymore, and the level just ends. It should be used for limits such as serving 5 customers or clearing 10 lines.
-    * **finish-condition.type:** `customers`, `lines`, `pieces`, `score`, `time`
+    * **finish-condition.type:** `customers`, `lines`, `pieces`, `score`, `time-over`
     * **finish-condition.value:** `5`, `60`, `1000`
   * **level-ups:** Requirements to level up and make the game harder.
-    * **level-ups.type:** `customers`, `lines`, `pieces`, `score`, `time`
+    * **level-ups.type:** `lines`, `time-over`
     * **level-ups.value:** `5`, `60`, `1000`
     * **level-ups.level:** `1`, `A6`, `FB`
   * **lose-condition:** How the player loses. For some scenarios, the player might lose in the middle of a level if they don't make enough blocks, or don't play quickly enough. `top-out-1`, `top-out-999`. _(Default: top-out-3)_
@@ -52,19 +52,21 @@ Scenarios are stored in json files which define things how you win, how you lose
   * **piece-types:** The selection of pieces provided to the player.
     * Normal Turbo Fat pieces, `piece-j`, `piece-l`, `piece-o`...
     * Starting pieces, `start-piece-j`, `start-piece-l`, `start-piece-o`...
-  * **rank:** Tweaks to rank calculation. `box-factor`, `combo-factor`, `top-out-penalty`, `hide-results`
+  * **rank:** Tweaks to rank calculation. `box-factor`, `combo-factor`, `top-out-penalty`, `hide-results`, `success-bonus`
   * **score:** Rules for scoring points. `veg-row-5`, `veg-row-15`, `snack-all-0`, `snack-all-1`, `cake-all-2`
   * **start-level:** The speed level the player starts on. `0`, `A5`, `FA`
-  * **win-condition:** How the player wins. When the player wins, there's a big fanfare and celebration, it should be used for accomplishments such as surviving 10 minutes or getting 1,000 points.
-    * **win-condition.type:** `customers`, `lines`, `pieces`, `score`, `time`
-    * **win-condition.value:** `5`, `60`, `1000`
-    * **win-condition.lenient-value:** A marathon mode might end when the player clears 1,000 lines, but we only grade the player with the expectation of them getting 150 lines. That '150 lines' is the lenient value. `100`, `200`, `500`
-
+the player with the expectation of them getting 150 lines. That '150 lines' is the lenient value. `100`, `200`, `500`
+  * **success-condition:** How the player succeeds. When the player succeeds, there's a big fanfare and celebration, it should be used for accomplishments such as surviving 10 minutes or getting 1,000 points.
+    * **success-condition.type:** `customers`, `lines`, `pieces`, `score`, `time-under`
+    * **success-condition.value:** `5`, `60`, `1000`
+    * **success-condition.lenient-value:** A marathon mode might end when the player clears 1,000 lines, but we only grade 
 ## Ideas
 
   * **blocks-start:** `preset`
   * **blocks-during:** Blocks/boxes which appear or disappear while the game is going on. `fill-columns-sss000sss`, `fill-columns-000sss000`, `dig-rows-8`, `clear-on-combo-break`
   * **combo-break:** `snack-row`, `cake-row`, `seconds-60`
+  * **level-ups:** Requirements to level up and make the game harder.
+    * **level-ups.type:** `customers`, `pieces`, `score`
   * **lose-condition:** `block-grade-50`, `combo-grade-70`, `speed-grade-80`
   * **next-queue:** Behavior of the next queue. `untrust-10`, `untrust-50`, `double-l`, `nice-pair-80`
   * **other:** `combo-start-10`, `blocks-visible-after-making-box`, `zwee-rotate-only`
