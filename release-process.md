@@ -43,7 +43,7 @@ Milestone releases are less frequent and involve some extra steps.
   * Before the release, ensure save data is backwards-compatible.
   * Before the release, try out the game on different target platforms.
   * Perform the release.
-  * Back up code to google drive.
-  * Back up code to thumb drive.
-  * Back up lore/design docs.
+  * Back up the code and resources to google drive.
+  * Back up the code and resources to a thumb drive.
+  * Back up the lore and design docs.
   * Spend the following week [refactoring](https://github.com/Poobslag/turbofat/wiki/Refactoring-Week).
