@@ -37,6 +37,7 @@ Scenarios are stored in json files which define things how you win, how you lose
 ## Current implementation
 
   * **blocks-start:** Blocks/boxes which begin on the playfield. `tiles`
+  * **blocks-during:** Blocks/boxes which appear or disappear while the game is going on. `clear-on-top-out`
   * **combo-break:** Things that disrupt the player's combo. `veg-row`, `pieces-1`, `pieces-0`, `pieces-999999`. _(Default: pieces-2)_
   * **finish-condition:** How the player finishes. When the player finishes, they can't play anymore, and the level just ends. It should be used for limits such as serving 5 customers or clearing 10 lines.
     * **finish-condition.type:** `customers`, `lines`, `pieces`, `score`, `time-over`
