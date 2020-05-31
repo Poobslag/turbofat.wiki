@@ -38,7 +38,8 @@ Scenarios are stored in json files which define things how you win, how you lose
 
   * **blocks-start:** Blocks/boxes which begin on the playfield. `tiles`
   * **blocks-during:** Blocks/boxes which appear or disappear while the game is going on. `clear-on-top-out`
-  * **combo-break:** Things that disrupt the player's combo. `veg-row`, `pieces-1`, `pieces-0`, `pieces-999999`. _(Default: pieces-2)_
+  * **combo-break:** Things that disrupt the player's combo. `veg-row`
+    * `pieces 0`, `pieces 1`, `pieces 999999`: Combo breaks if you drop this many pieces without continuing your combo. A value of '0' means you can't build combos. _(Default: pieces-2)_
   * **finish-condition:** How the player finishes. When the player finishes, they can't play anymore, and the level just ends. It should be used for limits such as serving 5 customers or clearing 10 lines.
     * **finish-condition.type:** `customers`, `lines`, `pieces`, `score`, `time-over`
     * **finish-condition.value:** `5`, `60`, `1000`
@@ -53,10 +54,10 @@ Scenarios are stored in json files which define things how you win, how you lose
     * `tutorial`, `after-tutorial`
     * `start-scenario ultra-normal`: When the scenario is started, a different scenario is swapped in instead. Used for tutorials.
   * **piece-types:** The selection of pieces provided to the player.
-    * Normal Turbo Fat pieces, `piece-j`, `piece-l`, `piece-o`...
-    * Starting pieces, `start-piece-j`, `start-piece-l`, `start-piece-o`...
+    * `piece-j`, `piece-l`, `piece-o`: Pieces which provided during a scenario.
+    * `start-piece-j`, `start-piece-l`, `start-piece-o`: Pieces provided at the start of a scenario. If multiple pieces are specified, they're shuffled.
   * **rank:** Tweaks to rank calculation. `box-factor`, `combo-factor`, `top-out-penalty`, `hide-results`, `success-bonus`, `unranked`
-  * **score:** Rules for scoring points. `veg-row-5`, `veg-row-15`, `snack-all-0`, `snack-all-1`, `cake-all-2`
+  * **score:** Rules for scoring points. `veg-row 5`, `veg-row 15`, `snack-all 0`, `snack-all 1`, `cake-all 2`
   * **start-level:** The speed level the player starts on. `0`, `A5`, `FA`
 the player with the expectation of them getting 150 lines. That '150 lines' is the lenient value. `100`, `200`, `500`
   * **success-condition:** How the player succeeds. When the player succeeds, there's a big fanfare and celebration, it should be used for accomplishments such as surviving 10 minutes or getting 1,000 points.
@@ -66,15 +67,15 @@ the player with the expectation of them getting 150 lines. That '150 lines' is t
 ## Ideas
 
   * **blocks-start:** `preset`
-  * **blocks-during:** Blocks/boxes which appear or disappear while the game is going on. `fill-columns-sss000sss`, `fill-columns-000sss000`, `dig-rows-8`, `clear-on-combo-break`
-  * **combo-break:** `snack-row`, `cake-row`, `seconds-60`
+  * **blocks-during:** Blocks/boxes which appear or disappear while the game is going on. `fill-columns-sss000sss`, `fill-columns-000sss000`, `dig-rows 8`, `clear-on-combo-break`
+  * **combo-break:** `snack-row`, `cake-row`, `seconds 60`
   * **level-ups:** Requirements to level up and make the game harder.
     * **level-ups.type:** `customers`, `pieces`, `score`
-  * **lose-condition:** `block-grade-50`, `combo-grade-70`, `speed-grade-80`
-  * **next-queue:** Behavior of the next queue. `untrust-10`, `untrust-50`, `double-l`, `nice-pair-80`
-  * **other:** `combo-start-10`, `blocks-visible-after-making-box`, `zwee-rotate-only`
+  * **lose-condition:** `block-grade 50`, `combo-grade 70`, `speed-grade 80`
+  * **next-queue:** Behavior of the next queue. `untrust 10`, `untrust 50`, `double-l`, `nice-pair 80`
+  * **other:** `combo-start 10`, `blocks-visible-after-making-box`, `zwee-rotate-only`
   * **piece-types:**
     * Other quadrominos, `piece-i`, `piece-s`, `piece-z`
     * Vegetable pieces, `veg-j`, `veg-o`, `veg-p`
     * Tiny pieces, `tri-i`, `tri-l`, `di-i`
-  * **score:** `cake-jlo-50`
+  * **score:** `cake-jlo 50`
