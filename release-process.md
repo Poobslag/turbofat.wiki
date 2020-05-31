@@ -41,6 +41,8 @@ Upload the Windows, Linux and Mac/OSX releases to GitHub.
 Milestone releases are less frequent and involve some extra steps.
 
   * Before the release, ensure save data is backwards-compatible.
+  * Before the release, try out the game on different target platforms.
+  * Perform the release.
   * Back up code to google drive.
   * Back up code to thumb drive.
   * Back up lore/design docs.
