@@ -46,14 +46,16 @@ Scenarios are stored in json files which define things how you win, how you lose
     * **level-ups.type:** `lines`, `time-over`
     * **level-ups.value:** `5`, `60`, `1000`
     * **level-ups.level:** `1`, `A6`, `FB`
-  * **lose-condition:** How the player loses. For some scenarios, the player might lose in the middle of a level if they don't make enough blocks, or don't play quickly enough. `top-out-1`, `top-out-999`. _(Default: top-out-3)_
+  * **lose-condition:** How the player loses. For some scenarios, the player might lose in the middle of a level if they don't make enough blocks, or don't play quickly enough.
+    * `top-out 1`, `top-out 999999`: Player loses if they top out too many times. _(Default: top-out 3)_
+    * `finish-on-lose`: If the player loses, the 'finish' screen is shown and it is not recorded as a loss. Used for sandbox modes.
   * **other:** Rules which are unique enough that it doesn't make sense to put them in their own groups.
     * `tutorial`, `after-tutorial`
     * `start-scenario ultra-normal`: When the scenario is started, a different scenario is swapped in instead. Used for tutorials.
   * **piece-types:** The selection of pieces provided to the player.
     * Normal Turbo Fat pieces, `piece-j`, `piece-l`, `piece-o`...
     * Starting pieces, `start-piece-j`, `start-piece-l`, `start-piece-o`...
-  * **rank:** Tweaks to rank calculation. `box-factor`, `combo-factor`, `top-out-penalty`, `hide-results`, `success-bonus`
+  * **rank:** Tweaks to rank calculation. `box-factor`, `combo-factor`, `top-out-penalty`, `hide-results`, `success-bonus`, `unranked`
   * **score:** Rules for scoring points. `veg-row-5`, `veg-row-15`, `snack-all-0`, `snack-all-1`, `cake-all-2`
   * **start-level:** The speed level the player starts on. `0`, `A5`, `FA`
 the player with the expectation of them getting 150 lines. That '150 lines' is the lenient value. `100`, `200`, `500`
