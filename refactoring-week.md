@@ -4,22 +4,9 @@ Refactoring week occurs the week after a major milestone release. Milestone rele
 
 Significant refactorings get issues assigned to them (e.g [#110](https://github.com/Poobslag/turbofat/issues/110), [#60](https://github.com/Poobslag/turbofat/issues/60)) but smaller refactorings are important too. We don't generate issues for smaller refactorings but we collect them here where they can be reviewed during refactoring week. While the order isn't very important, especially fun/interesting/impactful refactorings should be at the top so they're worked first.
 
-* 'sentence_label.gd' uses a crappy design with 5 different sized labels which alternate between visible/invisible. 'chat_choice.gd' uses a cool design with a label which changes its font dynamically. Change SentenceLabel to use a similar design to ChatChoice, with a single label.
-* reorganize assets/src
-  * move all materials into /assets or /src? they're current split into both folders. [GDQuest suggests](https://www.gdquest.com/docs/guidelines/best-practices/godot-gdscript/) /assets should have shared files like images, sounds, music, text produced outside Godot. /src should have all scenes and GDScript files which are all part of the source.
-    * /src/main/... should have main code
-    * /assets/main/... should have main assets
-    * /assets/demo/... should have some stuff. you have demo assets now
-    * these folders should be symmetric
-  * customer tweaks:
-    * split 'restaurant stuff' off of customer? chime sounds? Move customer out of 'restaurant' as well.
-    * change "Customer" name to something more generic, as it applies to turbo as well
-    * customer_left/customer_arrived signal names should be more generic?
-  * Reorganize assets/source into more granular directories. There are a lot of chat assets in /src/ui and /assets/ui, which could have their own subfolders.
 * Scenario settings should be used universally by puzzle, rank tracker, whatever. We should get rid of any sort of connecting logic between those two mechanisms; they should just be tied together.
   * Need to massively restructure Scenario/Puzzle and child classes. We need to think about what it means for these to be run independently and whether that provides any benefit. Merge them all into scenario and then pull them out again as it's helpful or necessary.
 * Rethink `launched_scenario_name` kludge. Currently the tutorial involves transitioning through many scenarios in a row. To ensure the player's score gets recorded as `beginner-tutorial-0`, we store the original launched scenario in `launched_scenario_name`. Maybe there are cleaner ways to do this. If nothing else, this functionality of launching a scenario and assigning the launched_scenario_name could go in a utility method. But, I think we can probably do better.
-* Multi-line arrays, dictionaries should have trailing comma. This makes it easier to append items.
 * `PlayerData.scenario_history` should be its own class, `scenario-history.gd`
 * Refactor ScenarioSettings string parsing logic to do something like, `if p.has_key(string, "veg-row"): veg_points = p.value_int()`
 * turbo's physics should respect the global gravity variable instead of using an arbitrary constant
@@ -58,3 +45,8 @@ Significant refactorings get issues assigned to them (e.g [#110](https://github.
 * EmoteAnims's transition tree seems a lot like an AnimationTree. Should it use one?
 * When transitioning from an 'eye anim mood' to another 'eye anim mood', maybe it shouldn't worry about tweening the eyes. If we do this change, we might be able to get rid of the other custom transitions.
 * AnimationPlayer reuses AudioPlayback players with different streams. Maybe we should follow this same pattern in other places, such as munch/combo sounds, or other places where we have 5 or more AudioStreamPlayers to avoid having so many.
+
+
+--------
+* customer tweaks:
+  * split 'restaurant stuff' off of customer? chime sounds? Move customer out of 'restaurant' as well.
