@@ -45,6 +45,16 @@ A [delinter shell script](https://github.com/Poobslag/turbofat/blob/master/src/d
 
 Comments and code should wrap at 120 lines.
 
+For enums, lists and dictionaries with two or more rows, include a trailing comma to avoid syntax errors when adding new elements.
+
+```
+enum EndResult {
+	WON,
+	FINISHED,
+	LOST,
+}
+```
+
 ### Comments
 
 ```
