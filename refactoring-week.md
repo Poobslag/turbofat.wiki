@@ -4,9 +4,6 @@ Refactoring week occurs the week after a major milestone release. Milestone rele
 
 Significant refactorings get issues assigned to them (e.g [#110](https://github.com/Poobslag/turbofat/issues/110), [#60](https://github.com/Poobslag/turbofat/issues/60)) but smaller refactorings are important too. We don't generate issues for smaller refactorings but we collect them here where they can be reviewed during refactoring week. While the order isn't very important, especially fun/interesting/impactful refactorings should be at the top so they're worked first.
 
-* there shouldn't be a customer 0; customer 0 should be a marker for, "the feature is absent", like it is for horns
-* Theme buttons/font with a UI theme, instead of individual fonts
-* Refactor 'chat choice' logic using [groups](https://docs.godotengine.org/en/3.2/classes/class_scenetree.html#class-scenetree-method-call-group). Can we use this groups feature anywhere else?
 * PuzzleScore has a lot of granular events, "Score changed", "Bonus score changed", "Lines changed", "Customer score changed" which are causing problems because of how they interact. It might be simpler just to have a single "Score changed" which combines all of these.
 * PieceManager shouldn't use is_action_pressed in physics_process, as this circumvents the 'input event' mechanism. It should override _unhandled_input and process events there.
 * push code out of Customer into child objects (mouth animation player, eye animation player)
@@ -15,6 +12,7 @@ Significant refactorings get issues assigned to them (e.g [#110](https://github.
   * bodySprite should react to 'property change' signal to update
 * You can use stepify(angle, PI/2) to get the up/down/left/right instead of dot product
 * PieceManager.StretchMap should use PieceTileMap
+* Refactor 'chat choice' logic using [groups](https://docs.godotengine.org/en/3.2/classes/class_scenetree.html#class-scenetree-method-call-group). Can we use this groups feature anywhere else?
 * southwest/northeast frame convention should be followed by mouths as well, to simplify parts of customer.gd. So instead of (1, 2, 3, 4, 5, 6) corresponding to forward, and (7, 8, 9, 10, 11, 12) corresponding to backwards, the forward mouths would be something like (1, 3, 4, 5, 6, 7) just so that a backward-facing mouth can go in slot 2.
 * replace "cornermap" with a more traditional autotiled spritesheet
 * PlayfieldFx uses 7 colored lights for its rainbow lights. It could just use 12 colored lights for all of the food items and rainbow lights, then it wouldn't need to modulate.
@@ -34,6 +32,7 @@ Significant refactorings get issues assigned to them (e.g [#110](https://github.
 * When transitioning from an 'eye anim mood' to another 'eye anim mood', maybe it shouldn't worry about tweening the eyes. If we do this change, we might be able to get rid of the other custom transitions.
 * AnimationPlayer reuses AudioPlayback players with different streams. Maybe we should follow this same pattern in other places, such as munch/combo sounds, or other places where we have 5 or more AudioStreamPlayers to avoid having so many.
 * Rethink `launched_scenario_name` kludge. Currently the tutorial involves transitioning through many scenarios in a row. To ensure the player's score gets recorded as `beginner-tutorial-0`, we store the original launched scenario in `launched_scenario_name`. Maybe there are cleaner ways to do this. If nothing else, this functionality of launching a scenario and assigning the launched_scenario_name could go in a utility method. But, I think we can probably do better.
+* Theme buttons/font with a UI theme, instead of individual fonts
 
 
 --------
