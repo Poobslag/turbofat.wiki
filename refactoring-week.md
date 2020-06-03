@@ -21,6 +21,7 @@ Significant refactorings get issues assigned to them (e.g [#110](https://github.
 * ChatUi has a 'ChatAppearance' which is populated using a 'accent_def', these terms should be more homogenous. Maybe something like 'ChatTheme' and 'chat_theme_def'.
 * Turbo is slightly hunched forward when facing away from the camera; pull her head back? Or alternatively, maybe just don't let her face away from the camera unless she's moving?
 * Playfield is pretty big. The idea of maintaining its tilemap and the 'boxint' stuff could be pushed down into its tilemap.
+* Move res://src/main/default_env.tres into /src/main/world
 * Move $Turbo/Label into OverworldUi? Maybe just have a framework for toggleable labels?
 * We use 'chat_started' and 'chat_ended' in some places, and 'pop_out_completed' in other places. This language should be consistent. We also alternate between 'chatter' and 'interactable' which are conceptually the same thing, maybe 'chatter' and 'chattable'?
 * Can we use scene singletons so that we don't have to pass things like $OverworldUi and $Turbo around?
