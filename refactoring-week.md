@@ -4,9 +4,6 @@ Refactoring week occurs the week after a major milestone release. Milestone rele
 
 Significant refactorings get issues assigned to them (e.g [#110](https://github.com/Poobslag/turbofat/issues/110), [#60](https://github.com/Poobslag/turbofat/issues/60)) but smaller refactorings are important too. We don't generate issues for smaller refactorings but we collect them here where they can be reviewed during refactoring week. While the order isn't very important, especially fun/interesting/impactful refactorings should be at the top so they're worked first.
 
-* Rethink `launched_scenario_name` kludge. Currently the tutorial involves transitioning through many scenarios in a row. To ensure the player's score gets recorded as `beginner-tutorial-0`, we store the original launched scenario in `launched_scenario_name`. Maybe there are cleaner ways to do this. If nothing else, this functionality of launching a scenario and assigning the launched_scenario_name could go in a utility method. But, I think we can probably do better.
-* chat_choice has a text area with no contents for layout reasons...? It should just use a panel
-* seat should be given a customer; shouldn't "own" a customer
 * there shouldn't be a customer 0; customer 0 should be a marker for, "the feature is absent", like it is for horns
 * Theme buttons/font with a UI theme, instead of individual fonts
 * Refactor 'chat choice' logic using [groups](https://docs.godotengine.org/en/3.2/classes/class_scenetree.html#class-scenetree-method-call-group). Can we use this groups feature anywhere else?
@@ -36,6 +33,7 @@ Significant refactorings get issues assigned to them (e.g [#110](https://github.
 * EmoteAnims's transition tree seems a lot like an AnimationTree. Should it use one?
 * When transitioning from an 'eye anim mood' to another 'eye anim mood', maybe it shouldn't worry about tweening the eyes. If we do this change, we might be able to get rid of the other custom transitions.
 * AnimationPlayer reuses AudioPlayback players with different streams. Maybe we should follow this same pattern in other places, such as munch/combo sounds, or other places where we have 5 or more AudioStreamPlayers to avoid having so many.
+* Rethink `launched_scenario_name` kludge. Currently the tutorial involves transitioning through many scenarios in a row. To ensure the player's score gets recorded as `beginner-tutorial-0`, we store the original launched scenario in `launched_scenario_name`. Maybe there are cleaner ways to do this. If nothing else, this functionality of launching a scenario and assigning the launched_scenario_name could go in a utility method. But, I think we can probably do better.
 
 
 --------
