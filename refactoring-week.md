@@ -41,3 +41,4 @@ Significant refactorings get issues assigned to them (e.g [#110](https://github.
 --------
 * customer tweaks:
   * split 'restaurant stuff' off of customer? chime sounds? Move customer out of 'restaurant' as well.
+* NametagManager doesn't leverage FontFitManager, and maybe it shouldn't. There's actually an argument for the 'invisible label' approach. We should think about the pros and cons of both. Maybe there's a second generic component.
