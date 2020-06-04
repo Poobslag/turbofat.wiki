@@ -33,7 +33,6 @@ Significant refactorings get issues assigned to them (e.g [#110](https://github.
 * When transitioning from an 'eye anim mood' to another 'eye anim mood', maybe it shouldn't worry about tweening the eyes. If we do this change, we might be able to get rid of the other custom transitions.
 * AnimationPlayer reuses AudioPlayback players with different streams. Maybe we should follow this same pattern in other places, such as munch/combo sounds, or other places where we have 5 or more AudioStreamPlayers to avoid having so many.
 * Rethink `launched_scenario_name` kludge. Currently the tutorial involves transitioning through many scenarios in a row. To ensure the player's score gets recorded as `beginner-tutorial-0`, we store the original launched scenario in `launched_scenario_name`. Maybe there are cleaner ways to do this. If nothing else, this functionality of launching a scenario and assigning the launched_scenario_name could go in a utility method. But, I think we can probably do better.
-* Theme buttons/font with a UI theme, instead of individual fonts
 
 
 --------
