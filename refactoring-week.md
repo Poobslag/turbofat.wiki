@@ -8,7 +8,6 @@ Significant refactorings get issues assigned to them (e.g [#110](https://github.
   * mouthAnimationPlayer should react to facing signal to adjust animation
   * eyeAnimationPlayer should react to facing signal to adjust animation
   * bodySprite should react to 'property change' signal to update
-* You can use stepify(angle, PI/2) to get the up/down/left/right instead of dot product
 * PieceManager.StretchMap should use PieceTileMap
 * southwest/northeast frame convention should be followed by mouths as well, to simplify parts of customer.gd. So instead of (1, 2, 3, 4, 5, 6) corresponding to forward, and (7, 8, 9, 10, 11, 12) corresponding to backwards, the forward mouths would be something like (1, 3, 4, 5, 6, 7) just so that a backward-facing mouth can go in slot 2.
 * replace "cornermap" with a more traditional autotiled spritesheet
