@@ -4,10 +4,6 @@ Refactoring week occurs the week after a major milestone release. Milestone rele
 
 Significant refactorings get issues assigned to them (e.g [#110](https://github.com/Poobslag/turbofat/issues/110), [#60](https://github.com/Poobslag/turbofat/issues/60)) but smaller refactorings are important too. We don't generate issues for smaller refactorings but we collect them here where they can be reviewed during refactoring week. While the order isn't very important, especially fun/interesting/impactful refactorings should be at the top so they're worked first.
 
-* push code out of Customer into child objects (mouth animation player, eye animation player)
-  * mouthAnimationPlayer should react to facing signal to adjust animation
-  * eyeAnimationPlayer should react to facing signal to adjust animation
-  * bodySprite should react to 'property change' signal to update
 * PieceManager.StretchMap should use PieceTileMap
 * southwest/northeast frame convention should be followed by mouths as well, to simplify parts of customer.gd. So instead of (1, 2, 3, 4, 5, 6) corresponding to forward, and (7, 8, 9, 10, 11, 12) corresponding to backwards, the forward mouths would be something like (1, 3, 4, 5, 6, 7) just so that a backward-facing mouth can go in slot 2.
 * replace "cornermap" with a more traditional autotiled spritesheet
