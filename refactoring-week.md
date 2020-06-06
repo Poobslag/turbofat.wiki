@@ -9,11 +9,8 @@ Significant refactorings get issues assigned to them (e.g [#110](https://github.
 * PlayfieldFx uses 7 colored lights for its rainbow lights. It could just use 12 colored lights for all of the food items and rainbow lights, then it wouldn't need to modulate.
 * Can you leverage 'node groups' anywhere? You've never used them.
 * score, lines, time, etc could be pushed out of Scenario into 'goal type' objects. There could be a class whose entire responsibility is checking whether the player's met a goal. This would be similar in design to the new ComboTracker class.
-* ChatUi has a 'ChatAppearance' which is populated using a 'accent_def', these terms should be more homogenous. Maybe something like 'ChatTheme' and 'chat_theme_def'.
 * Turbo is slightly hunched forward when facing away from the camera; pull her head back? Or alternatively, maybe just don't let her face away from the camera unless she's moving?
 * Move res://src/main/default_env.tres into /src/main/world
-* We use 'chat_started' and 'chat_ended' in some places, and 'pop_out_completed' in other places. This language should be consistent. We also alternate between 'chatter' and 'interactable' which are conceptually the same thing, maybe 'chatter' and 'chattable'?
-* Ensure our code uses consistent language for the idea of a sequence of chats versus a single chat line. maybe "dialog/chat_line", or "chat_sequence/chat_line", or "dialog_tree/dialog_item", something like that
 * chat_json and customer_definition have similar concepts; looking up something for a specific person. They should share an underlying mechanism or pattern
 * Customer.play_door_chime can throw errors if you enter/exit a puzzle too quickly. We could resolve this by using something like an AnimationPlayer to kick off these two timed events.
 * EmoteAnims's transition tree seems a lot like an AnimationTree. Should it use one?
