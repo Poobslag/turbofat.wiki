@@ -5,10 +5,7 @@ Refactoring week occurs the week after a major milestone release. Milestone rele
 Significant refactorings get issues assigned to them (e.g [#110](https://github.com/Poobslag/turbofat/issues/110), [#60](https://github.com/Poobslag/turbofat/issues/60)) but smaller refactorings are important too. We don't generate issues for smaller refactorings but we collect them here where they can be reviewed during refactoring week. While the order isn't very important, especially fun/interesting/impactful refactorings should be at the top so they're worked first.
 
 * PieceManager.StretchMap should use PieceTileMap
-* southwest/northeast frame convention should be followed by mouths as well, to simplify parts of customer.gd. So instead of (1, 2, 3, 4, 5, 6) corresponding to forward, and (7, 8, 9, 10, 11, 12) corresponding to backwards, the forward mouths would be something like (1, 3, 4, 5, 6, 7) just so that a backward-facing mouth can go in slot 2.
 * Can you leverage 'node groups' anywhere? You've never used them.
-* score, lines, time, etc could be pushed out of Scenario into 'goal type' objects. There could be a class whose entire responsibility is checking whether the player's met a goal. This would be similar in design to the new ComboTracker class.
 * Move res://src/main/default_env.tres into /src/main/world
 * EmoteAnims's transition tree seems a lot like an AnimationTree. Should it use one?
 * When transitioning from an 'eye anim mood' to another 'eye anim mood', maybe it shouldn't worry about tweening the eyes. If we do this change, we might be able to get rid of the other custom transitions.
-* Rethink `launched_scenario_name` kludge. Currently the tutorial involves transitioning through many scenarios in a row. To ensure the player's score gets recorded as `beginner-tutorial-0`, we store the original launched scenario in `launched_scenario_name`. Maybe there are cleaner ways to do this. If nothing else, this functionality of launching a scenario and assigning the launched_scenario_name could go in a utility method. But, I think we can probably do better.
