@@ -6,13 +6,10 @@ Significant refactorings get issues assigned to them (e.g [#110](https://github.
 
 * PieceManager.StretchMap should use PieceTileMap
 * southwest/northeast frame convention should be followed by mouths as well, to simplify parts of customer.gd. So instead of (1, 2, 3, 4, 5, 6) corresponding to forward, and (7, 8, 9, 10, 11, 12) corresponding to backwards, the forward mouths would be something like (1, 3, 4, 5, 6, 7) just so that a backward-facing mouth can go in slot 2.
-* PlayfieldFx uses 7 colored lights for its rainbow lights. It could just use 12 colored lights for all of the food items and rainbow lights, then it wouldn't need to modulate.
 * Can you leverage 'node groups' anywhere? You've never used them.
 * score, lines, time, etc could be pushed out of Scenario into 'goal type' objects. There could be a class whose entire responsibility is checking whether the player's met a goal. This would be similar in design to the new ComboTracker class.
 * Turbo is slightly hunched forward when facing away from the camera; pull her head back? Or alternatively, maybe just don't let her face away from the camera unless she's moving?
 * Move res://src/main/default_env.tres into /src/main/world
-* chat_json and customer_definition have similar concepts; looking up something for a specific person. They should share an underlying mechanism or pattern
-* Customer.play_door_chime can throw errors if you enter/exit a puzzle too quickly. We could resolve this by using something like an AnimationPlayer to kick off these two timed events.
 * EmoteAnims's transition tree seems a lot like an AnimationTree. Should it use one?
 * When transitioning from an 'eye anim mood' to another 'eye anim mood', maybe it shouldn't worry about tweening the eyes. If we do this change, we might be able to get rid of the other custom transitions.
 * Rethink `launched_scenario_name` kludge. Currently the tutorial involves transitioning through many scenarios in a row. To ensure the player's score gets recorded as `beginner-tutorial-0`, we store the original launched scenario in `launched_scenario_name`. Maybe there are cleaner ways to do this. If nothing else, this functionality of launching a scenario and assigning the launched_scenario_name could go in a utility method. But, I think we can probably do better.
