@@ -16,9 +16,3 @@ Significant refactorings get issues assigned to them (e.g [#110](https://github.
 * EmoteAnims's transition tree seems a lot like an AnimationTree. Should it use one?
 * When transitioning from an 'eye anim mood' to another 'eye anim mood', maybe it shouldn't worry about tweening the eyes. If we do this change, we might be able to get rid of the other custom transitions.
 * Rethink `launched_scenario_name` kludge. Currently the tutorial involves transitioning through many scenarios in a row. To ensure the player's score gets recorded as `beginner-tutorial-0`, we store the original launched scenario in `launched_scenario_name`. Maybe there are cleaner ways to do this. If nothing else, this functionality of launching a scenario and assigning the launched_scenario_name could go in a utility method. But, I think we can probably do better.
-
-
---------
-* customer tweaks:
-  * split 'restaurant stuff' off of customer? chime sounds? Move customer out of 'restaurant' as well.
-* NametagManager doesn't leverage FontFitManager, and maybe it shouldn't. There's actually an argument for the 'invisible label' approach. We should think about the pros and cons of both. Maybe there's a second generic component.
