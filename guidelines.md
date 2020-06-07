@@ -39,6 +39,7 @@ A [delinter shell script](https://github.com/Poobslag/turbofat/blob/master/src/d
 16. public methods
 17. private methods
 18. private signal receiver methods
+19. static methods
 ```
 
 ## Project-specific guidelines
