@@ -53,6 +53,7 @@ Scenarios are stored in json files which define things how you win, how you lose
   * **other:** Rules which are unique enough that it doesn't make sense to put them in their own groups.
     * `tutorial`, `after-tutorial`
     * `start-scenario ultra-normal`: When the scenario is started, a different scenario is swapped in instead. Used for tutorials.
+    * `no-clear-on-finish`: When finishing the level, don't do the usual final all-clear animation.
   * **piece-types:** The selection of pieces provided to the player.
     * `piece-j`, `piece-l`, `piece-o`: Pieces which provided during a scenario.
     * `start-piece-j`, `start-piece-l`, `start-piece-o`: Pieces provided at the start of a scenario. If multiple pieces are specified, they're shuffled.
