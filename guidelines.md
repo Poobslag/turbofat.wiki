@@ -55,6 +55,8 @@ enum EndResult {
 }
 ```
 
+Signals should include past-tense verbs like `ended` or `changed`. When a noun is needed to disambiguate the signal, it should precede the verb like `game_ended` or `score_changed` (not ended_game or changed_score)
+
 ### Comments
 
 ```
