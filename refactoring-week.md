@@ -4,4 +4,4 @@ Refactoring week occurs the week after a major milestone release. Milestone rele
 
 Significant refactorings get issues assigned to them (e.g [#110](https://github.com/Poobslag/turbofat/issues/110), [#60](https://github.com/Poobslag/turbofat/issues/60)) but smaller refactorings are important too. We don't generate issues for smaller refactorings but we collect them here where they can be reviewed during refactoring week. While the order isn't very important, especially fun/interesting/impactful refactorings should be at the top so they're worked first.
 
-* (You finished all of your refactoring! Woo hoo!)
+* Some of the `PuzzleTileMap` utility methods can use `get_used_rect` instead of those ROW_COUNT/COL_COUNT constants.
