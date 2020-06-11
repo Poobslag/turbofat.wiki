@@ -117,13 +117,17 @@ Here's a glossary of terms used within the code. When editing code, try to use c
 
 **block:** a solid element occupying one cell of the playfield.
 
-**cake box:** a 4x3 or 5x3 rectangle built from either three pentominos or three quadrominos. Also 'rainbow cake'.
+**cake box:** a 4x3 or 5x3 rectangle built from either three pentominos or three quadrominos. There are eight types of cake boxes: jjo, jlo, jtt, llo, ltt, pqv, pvu, qvu.
 
 **cell:** a unit square within the playfield.
 
 **customer:** an inhabitant of the world (including Turbo, at the moment.)
 
-**line:** a horizontal row of blocks.
+**initial das:** holding left, right or hard drop when a piece spawns to immediately spawn the piece in place.
+
+**line:** a horizontal row of nine blocks in the playfield.
+
+**lock cancel:** pressing soft drop to cancel a piece from locking.
 
 **lull character:** A slash character '/' used to add pauses to spoken text.
 
@@ -137,6 +141,6 @@ Here's a glossary of terms used within the code. When editing code, try to use c
 
 **scenario:** a set of rules and end conditions for a puzzle. For example, a scenario might involve clearing 50 lines as fast as you can while new rows show up from the bottom.
 
-**snack box:** a 3x3 square built from a pentomino and a quadromino.
+**snack box:** a 3x3 square built from a pentomino and a quadromino. There are four types of snack boxes: jp, lq, ov, ut.
 
 **squish move:** sliding a piece through an impossibly narrow gap by pressing or tapping the 'soft drop' key.
