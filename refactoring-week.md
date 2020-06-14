@@ -6,5 +6,6 @@ Significant refactorings get issues assigned to them (e.g [#110](https://github.
 
 * Some of the `PuzzleTileMap` utility methods can use `get_used_rect` instead of those ROW_COUNT/COL_COUNT constants.
 * Creature2D should just have a 'chatid'; the chat theme def and creature def should be looked up by that chatid.
+* Merge Creature2D and Creature -- or at least revisit where the divide is. Right now there's some cumbersome bugs made worse because things like the FoodLaser and sound effects are behind a viewport.
 * Fix or ignore some of these editor warnings.
 * Don't need to call `remove_child` if you call `queue_free`
