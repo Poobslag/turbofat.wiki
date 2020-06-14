@@ -9,3 +9,4 @@ Significant refactorings get issues assigned to them (e.g [#110](https://github.
 * Merge Creature2D and Creature -- or at least revisit where the divide is. Right now there's some cumbersome bugs made worse because things like the FoodLaser and sound effects are behind a viewport.
 * Fix or ignore some of these editor warnings.
 * Don't need to call `remove_child` if you call `queue_free`
+* LeafPoofs has some design improvements over FrostingGlobs, such as not needing a custom 'CELL_SIZE' constant and not depending on Playfield. Refactor FrostingGlobs to use these improvements.
