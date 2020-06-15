@@ -17,6 +17,7 @@ Welcome to the turbofat wiki!
   * [Guidelines](https://github.com/Poobslag/turbofat/wiki/guidelines)
   * [Refactoring Week](https://github.com/Poobslag/turbofat/wiki/refactoring-week)
   * [Sprite details](https://github.com/Poobslag/turbofat/wiki/sprite-details)
+  * [Sound/music details](https://github.com/Poobslag/turbofat/wiki/sound-music-details)
 
 # For managers
 
