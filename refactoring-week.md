@@ -10,3 +10,4 @@ Significant refactorings get issues assigned to them (e.g [#110](https://github.
 * Fix or ignore some of these editor warnings.
 * Don't need to call `remove_child` if you call `queue_free`
 * LeafPoofs has some design improvements over FrostingGlobs, such as not needing a custom 'CELL_SIZE' constant and not depending on Playfield. Refactor FrostingGlobs to use these improvements.
+* ChatLinePanel/ChatLineLabel both independently store the different chat box sizes. They should somehow share this information rather than duplicating it.
