@@ -12,6 +12,7 @@ Update the version number in the following locations:
   * Export Presets -> Windows Desktop (Runnable) -> Options -> Product Version
   * Export Presets -> Mac OSX (Runnable) -> Options -> Short Version
   * Export Presets -> Mac OSX (Runnable) -> Options -> Version
+  * Export Presets -> Android (Runnable) -> Version -> Name
 
 ## Building the artifacts
 
@@ -22,6 +23,8 @@ Zip the **Windows release** (the .exe and .pck file; do not include the .gitkeep
 Zip the **Linux release** (the .x86_64 and .pck file; do not include the .gitkeep) into a file called `turbofat-linux-v0.????.zip`, using the appropriate version number.
 
 Rename the **Mac OSX release** zip file to `turbofat-ios-v0.????.zip`, using the appropriate version number.
+
+Rename the **Android release** apk file to `turbofat-android-v0.????.apk`, using the appropriate version number.
 
 ## Upload the files to GitHub
 
@@ -34,7 +37,7 @@ Set the fields appropriately:
 | Release title | ?.???? |
 | Description | A few paragraphs about what changed in this release |
 
-Upload the Windows, Linux and Mac/OSX releases to GitHub.
+Upload the Windows, Linux, Mac/OSX and Android releases to GitHub.
 
 # Milestone Releases
 
