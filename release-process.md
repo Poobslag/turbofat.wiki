@@ -5,6 +5,8 @@ It would be nice to automate some of this. But, we don't want to waste time auto
 
 ## Exporting to Android
 
+Exporting to android requires the creation of certificates and keystore files which are stored in a `/secrets` folder. This folder contains keystores and passwords and cannot be kept in version control.
+
 1. Generate a debug keystore:
     ```
     keytool -genkeypair \
@@ -34,7 +36,7 @@ Make sure to monitor Godot's console output when generating the .apk. Important 
 
 ## Generating export presets
 
-The `export_presets.cfg` file contains keystore passwords and cannot be stored in version control. Run the `generate_export_presets.sh` shell script to generate the `export_presets.cfg` file. If you need to share changes to your `export_presets.cfg` file with other developers, modify the `export_presets.cfg.template` file.
+The `export_presets.cfg` file contains keystore passwords and cannot be kept in version control. Run the `generate_export_presets.sh` shell script to generate the `export_presets.cfg` file. If you need to share changes to your `export_presets.cfg` file with other developers, modify the `export_presets.cfg.template` file.
 
 # Weekly Releases
 ## Version number
