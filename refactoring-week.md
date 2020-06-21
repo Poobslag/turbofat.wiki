@@ -14,3 +14,4 @@ Significant refactorings get issues assigned to them (e.g [#110](https://github.
 * Create 'project' directory for all Godot stuff. There should be other stuff, 'secrets', 'license', 'README.md', which is unrelated to the project.
 * Export variables should be public throughout the project. This should also be documented in the wiki.
 * OverworldTouchButtons and PuzzleTouchButtons have a lot in common. Can probably reuse the scene and a lot of code.
+* `PieceTypes.flips` field should be calculated, not typed in.
