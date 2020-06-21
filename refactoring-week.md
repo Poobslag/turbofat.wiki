@@ -12,3 +12,4 @@ Significant refactorings get issues assigned to them (e.g [#110](https://github.
 * LeafPoofs has some design improvements over FrostingGlobs, such as not needing a custom 'CELL_SIZE' constant and not depending on Playfield. Refactor FrostingGlobs to use these improvements.
 * ChatLinePanel/ChatLineLabel both independently store the different chat box sizes. They should somehow share this information rather than duplicating it.
 * Create 'project' directory for all Godot stuff. There should be other stuff, 'secrets', 'license', 'README.md', which is unrelated to the project.
+* Export variables should be public throughout the project. This should also be documented in the wiki.
