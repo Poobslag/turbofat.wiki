@@ -1,4 +1,8 @@
-Press the directional keys to control the piece, and the rotate keys (Z, X) to rotate the piece. Arrange your pieces into complete rows to clear lines and score points. Arrange your pieces into 3x3, 3x4 or 3x5 squares to form boxes, which award you additional points for line clears.
+In the puzzle mode, use the **arrow keys** to control the piece, **Z/X** to rotate the piece, and **shift** to hard drop. **Esc** when you want to stop playing.
+
+In the overworld, press the **arrow keys** to move, **Z** to talk, and **shift** to rewind dialog. **Esc** brings up a menu.
+
+Gamepads are also supported.
 
 # Playing faster
 
