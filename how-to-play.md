@@ -10,11 +10,11 @@ Gamepads are also supported.
 
 Holding a direction lets you move the piece quickly to one side of the playfield.
 
-Rotated pieces will try to reposition themselves to avoid obstructions. For quadrominos (4-size pieces), traditional rotation rules apply which allows for shenanigans such as T-spin triples.
+Rotated pieces will try to reposition themselves to avoid obstructions. Press both rotate buttons simultaneously to flip a piece. This can even be used in narrow corridors when the piece would normally be unable to rotate.
 
 ## Soft dropping
 
-Pressing the soft-drop button (down) will lower a piece more rapidly. You can hold a diagonal direction to slide the piece into a nook underneath another piece, even if it's two spaces over.
+Pressing the soft-drop button (down) will lower a piece more rapidly. You can hold a diagonal direction to slide the piece into a nook underneath another piece.
 
 Holding the soft-drop button will attempt to pass a piece through obstructions in the playfield. This only work if at least one block in the current piece has a clear path to its new location. You can also tap the soft-drop button when the piece is obstructed to do the same thing.
 
