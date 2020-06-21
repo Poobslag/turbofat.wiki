@@ -1,7 +1,50 @@
+It would be nice to automate more of this. But, we don't want to waste time automating a process while it's still in flux.
 
-It would be nice to automate some of this. But, we don't want to waste time automating a process while it's still in flux.
+# Weekly Releases
+## Version number
 
-# Exporting the project
+Run the `generate_export_presets.sh` shell script to update the version number.
+
+## Building the artifacts
+
+In the Export Presets Dialog select Export All -> Release
+
+Zip the **Windows release** (the .exe and .pck file; do not include the .gitkeep) into a file called `turbofat-win-v0.????.zip`, using the appropriate version number.
+
+Zip the **Linux release** (the .x86_64 and .pck file; do not include the .gitkeep) into a file called `turbofat-linux-v0.????.zip`, using the appropriate version number.
+
+Rename the **Mac OSX release** zip file to `turbofat-ios-v0.????.zip`, using the appropriate version number.
+
+Rename the **Android release** apk file to `turbofat-android-v0.????.apk`, using the appropriate version number.
+
+Rename the **HTML5 release** html file to `index.html`. Zip the release into a file called `turbofat-html5-v0.????.zip`, using the appropriate version number.
+
+## Upload the files to GitHub
+
+Set the fields appropriately:
+
+| Field | Value |
+| - | - |
+| Tag Version | v?.???? |
+| Target | master |
+| Release title | ?.???? |
+| Description | A few paragraphs about what changed in this release |
+
+Upload the Windows, Linux, Mac/OSX and Android releases to GitHub.
+
+# Milestone Releases
+
+Milestone releases are less frequent and involve some extra steps.
+
+  * Before the release, ensure save data is backwards-compatible.
+  * Before the release, try out the game on different target platforms.
+  * Perform the release.
+  * Back up the code and resources to google drive.
+  * Back up the code and resources to a thumb drive.
+  * Back up the lore and design docs.
+  * Spend the following week [refactoring](https://github.com/Poobslag/turbofat/wiki/Refactoring-Week).
+
+# Configuring your system to export
 
 ## Exporting to Android
 
@@ -37,45 +80,3 @@ Make sure to monitor Godot's console output when generating the .apk. Important 
 ## Generating export presets
 
 The `export_presets.cfg` file contains keystore passwords and cannot be kept in version control. Run the `generate_export_presets.sh` shell script to generate the `export_presets.cfg` file. If you need to share changes to your `export_presets.cfg` file with other developers, modify the `export_presets.cfg.template` file.
-
-# Weekly Releases
-## Version number
-
-Run the `generate_export_presets.sh` shell script to update the version number.
-
-## Building the artifacts
-
-In the Export Presets Dialog select Export All -> Release
-
-Zip the **Windows release** (the .exe and .pck file; do not include the .gitkeep) into a file called `turbofat-win-v0.????.zip`, using the appropriate version number.
-
-Zip the **Linux release** (the .x86_64 and .pck file; do not include the .gitkeep) into a file called `turbofat-linux-v0.????.zip`, using the appropriate version number.
-
-Rename the **Mac OSX release** zip file to `turbofat-ios-v0.????.zip`, using the appropriate version number.
-
-Rename the **Android release** apk file to `turbofat-android-v0.????.apk`, using the appropriate version number.
-
-## Upload the files to GitHub
-
-Set the fields appropriately:
-
-| Field | Value |
-| - | - |
-| Tag Version | v?.???? |
-| Target | master |
-| Release title | ?.???? |
-| Description | A few paragraphs about what changed in this release |
-
-Upload the Windows, Linux, Mac/OSX and Android releases to GitHub.
-
-# Milestone Releases
-
-Milestone releases are less frequent and involve some extra steps.
-
-  * Before the release, ensure save data is backwards-compatible.
-  * Before the release, try out the game on different target platforms.
-  * Perform the release.
-  * Back up the code and resources to google drive.
-  * Back up the code and resources to a thumb drive.
-  * Back up the lore and design docs.
-  * Spend the following week [refactoring](https://github.com/Poobslag/turbofat/wiki/Refactoring-Week).
