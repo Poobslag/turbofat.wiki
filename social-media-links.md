@@ -2,6 +2,7 @@
 
   * [Discord](https://discord.gg/yU6aurT)
   * [Reddit](https://www.reddit.com/r/turbofat/)
+  * [Itch.io](https://poobslag.itch.io/turbo-fat)
 
 # Personal
 
