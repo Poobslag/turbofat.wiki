@@ -32,6 +32,8 @@ Set the fields appropriately:
 
 Upload the Windows, Linux, Mac/OSX and Android releases to GitHub.
 
+Upload the Windows, Linux, Mac/OSX, Android and HTML5 releases to itch.io.
+
 # Milestone Releases
 
 Milestone releases are less frequent and involve some extra steps.
