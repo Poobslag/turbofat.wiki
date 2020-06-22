@@ -1,36 +1,71 @@
-In the puzzle mode, use the **arrow keys** to control the piece, **Z/X** to rotate the piece, and **shift** to hard drop. **Esc** when you want to stop playing.
+# Controls
 
-In the overworld, press the **arrow keys** to move, **Z** to talk, and **shift** to rewind dialog. **Esc** brings up a menu.
+In the puzzle mode, use the arrow keys to control the piece, Z/X to rotate the piece, and shift to hard drop. Esc when you want to stop playing.
+
+In the overworld, press the arrow keys to move, Z to talk, and shift to rewind dialog. Esc brings up a menu.
 
 Gamepads are also supported.
 
-# Playing faster
+# Puzzle Techniques
 
-## Piece movement and rotation
+## Basic Techniques
 
-Holding a direction lets you move the piece quickly to one side of the playfield.
+Pressing the soft drop button (down) will lower a piece more rapidly. This can squish pieces through obstructions in the playfield; see the later section on 'Squish Moves' for more details.
 
-Rotated pieces will try to reposition themselves to avoid obstructions. Press both rotate buttons simultaneously to flip a piece. This can even be used in narrow corridors when the piece would normally be unable to rotate.
+Pressing the hard drop button (up) will immediately drop a piece to the bottom of the playfield.
 
-## Soft dropping
+Arranging pieces into rectangles turns them into a box. Each line cleared with a box awards bonus points:
 
-Pressing the soft-drop button (down) will lower a piece more rapidly. You can hold a diagonal direction to slide the piece into a nook underneath another piece.
+| Box size (w x h) | Bonus per line | Total bonus |
+| -: | - | - |
+| 3 x 3 | +5 | +15 |
+| 4 x 3 | +10 | +30 |
+| 5 x 3 | +10 | +30 |
+| 3 x 4 | +10 | +40 |
+| 3 x 5 | +10 | +50 |
 
-Holding the soft-drop button will attempt to pass a piece through obstructions in the playfield. This only work if at least one block in the current piece has a clear path to its new location. You can also tap the soft-drop button when the piece is obstructed to do the same thing.
+Other sizes of rectangles, such as a 4x4 or 3x6, will not turn into a box or award bonus points.
 
-### Hard dropping
+Rectangles must include fully intact pieces, if a piece is involved in a line clear it can no longer be included in a box.
 
-Pressing the hard-drop button (up) will plummet the piece to the bottom of the playfield and lock it into place. However, you can cancel it from locking or squish the piece further down by tapping the soft-drop button. To facilitate this, hard-drop is bound to both up and shift. For example. you can press shift to hard-drop a piece, down to unlock it, and right to slide it over.
+## Cake Boxes
 
-### Buffering moves
+There are eight ways to make cake boxes:
 
-Holding a left or right when a piece spawns will immediately spawn the piece on the left or right side of the playfield. The piece doesn't even move there, it just *appears* there, so you can do this if you're about to die or if there are blocks in the way.
+```
+JJJJ JJLL TTTT LLLL LLLT PPVVV UUPPV UUVVV
+OOJJ JOOL JTTT LLOO LTTT PPQQV UPPPV UQQQV
+OOJJ JOOL JJJT LLOO TTTT PQQQV UUVVV UUQQV
+```
 
-Holding a rotate button when a piece spawns will immediately rotate the piece into that orientation. You can use this to keep from dying, if the piece's normal orientation would kill you. If you want to rotate a piece upside-down, you can hold both rotate buttons when the piece spawns.
+All cake boxes use a J, L or V block.
 
-Holding the hard-drop button when a piece spawns will immediately hard-drop the piece. This can be combined with other buffered moves. For example, you might hold hard-drop, both rotate buttons, and left in order to spawn the piece flipped on the left side of the playfield.
+Pay close attention to the spacing of J, L or V blocks in the next queue to decide whether it's safe to start a cake box or not.
 
-# Scoring more points
+Because of their versatility, you can always throw a J, L or V block against the wall and see what comes up later. For example, an L block against the left wall can be continued by an L, O, T or Q block.
+
+```
+L     lOO     looJ
+L  -> lOO  -> looJ
+LL    ll      llJJ
+***   ***     **
+
+L     lLLL    llll
+L  -> lL   -> llOO
+LL    ll      llOO
+***   ***     ***
+
+      TTT     ttt
+L     lT      ltT 
+L  -> l    -> lTT 
+LL    ll      llT 
+***   ***     ***
+
+L     lQQ
+L  -> lQQ
+LL    llQ
+***   ***
+```
 
 ## Combos
 
@@ -49,27 +84,122 @@ Clearing two or more lines sequentially forms a combo which scores you bonus poi
 | 9 | +20 | 80 |
 | 10+ | +20 | 100+ |
 
-Making a box prevents your combo from being interrupted. Dropping two blocks consecutively without clearing a line or making a box will reset your combo.
-
 There are no special bonus points for clearing multiple lines at once, but each line counts towards your combo and awards bonus points in that way. For example, clearing 2 lines simultaneously and then 3 lines simultaneously earns you 20 bonus points, which is the same which you earn from clearing 5 lines sequentially (+0, +0, +5, +5, +10).
 
-## Boxes
+Every line clear increases your combo by one level. Building a snack box or cake box keeps your current combo level. Dropping two blocks consecutively without clearing a line or building a box resets your combo to zero.
 
-Arranging pieces into rectangles turns them into a box. Each line cleared with a box awards bonus points:
+## Snack Stacks
+The well is 9 pieces wide which provides exactly enough horizontal room for 3
+boxes. By using squish moves effectively, you can create large vertical stacks
+of partially built boxes, and squish or slide moves to complete them.
 
-| Box size (w x h) | Bonus per line | Total bonus |
-| -: | - | - |
-| 3 x 3 | +5 | +15 |
-| 4 x 3 | +10 | +30 |
-| 5 x 3 | +10 | +30 |
-| 3 x 4 | +10 | +40 |
-| 3 x 5 | +10 | +50 |
+Do not play the game horizontally! It is not Tetris.
 
-Other sizes of rectangles, such as a 4x4 or 3x6, will not turn into a box or award bonus points.
+## Squish moves
 
-Rectangles must include fully intact pieces, if a piece is involved in a line clear it can no longer be included in a box.
+Holding the soft drop button will attempt to pass a piece through obstructions
+in the playfield. This only works if at least one block in the current piece
+has a clear path to its new location.
 
-Making a box prevents your combo from being interrupted. It is possible for a skilled player to continue a combo indefinitely by stacking up pieces while making boxes.
+Squish moves allow you to temporarily make gaps, and then fill them with
+pieces which would not normally have space. It's crucial for dealing with
+the awkward pieces of Turbo Fat.
+
+## Fast squish
+You can tap the soft drop button when the piece is obstructed to perform a
+faster squish move. This allows for more timing-sensitive techniques,
+such as performing a squish and immediately sliding the piece into a nook.
+
+```
+OO    (squish!)
+OO
+ vvv     vvv    vvv
+   v -> OO v -> OOv
+   v    OO v    OOv
+  **      **     **
+```
+
+## Squish drop
+Pressing hard drop while soft drop is pressed will combine a hard drop and a
+squish move like you might expect. The piece will plummet as low as it can go,
+passing through all other pieces in the way.
+
+```
+*T     * (squish
+*TT    *  drop!)
+*T     *
+* qq   * qq
+* qq   * qq
+*  q   *  q
+*  t   *  t
+* tt   * tt
+*  t   *  t
+* uu   *Tuu
+*  u   *TTu
+* uu   *Tuu
+```
+
+## Squish into rotate
+Combine squish moves and spin moves to complete blocks quickly and stylishly.
+
+```
+PPP   (squish!)
+ PP     
+ uuu     uuu    uuu
+ u u     u u    uPu
+   v -> PPPv -> PPv
+   v     PPv    PPv
+ vvv     vvv    vvv
+```
+
+## Meet spins
+Pieces can be rotated in tight spaces. This is helpful to make boxes or move
+pieces around the playfield. Here are a few, experiment to find more of your
+own.
+
+```
+ uuu    uuu
+ u u    uPu
+PPPv -> PPv
+ PPv    PPv
+ vvv    vvv
+
+    **        **
+ J   p       JJp
+ JJJpp ->    Jpp
+*** pp    ***Jpp
+
+VVV        VVV
+**Voo -> **Voo
+**Voo    **Voo
+```
+
+## Moving fast
+
+### Flip
+Press both rotate buttons simultaneously to flip a piece. This can even be used in narrow corridors when the piece would normally be unable to rotate.
+
+### Instant das
+Holding a left or right when a piece spawns will immediately spawn the piece on the left or right side of the playfield. The piece doesn't even move there, it just appears there, so you can do this if you're about to die or if there are blocks in the way.
+
+### Instant rotate
+Holding a rotate button when a piece spawns will immediately rotate the piece
+into that orientation. You can use this to keep from dying if the piece's
+normal orientation would kill you.
+
+If you want to rotate a piece upside down, you can hold both rotate buttons when the piece spawns.
+
+### Instant hard drop
+Holding the hard drop button when a piece spawns will immediately hard drop
+the piece. This can be combined with other buffered moves. For example, you
+might hold hard drop, both rotate buttons, and left in order to spawn the piece flipped on the left side of the playfield.
+
+### Lock cancel
+Pressing the hard drop button (up) will plummet the piece to the bottom of the
+playfield and lock it into place. However, you can cancel it from locking or
+squish the piece further down by tapping the soft-drop button. To facilitate
+this, hard drop is bound to both up and shift. For example. you can press
+shift to hard drop a piece, down to unlock it, and right to slide it over.
 
 # How am I being graded?
 
