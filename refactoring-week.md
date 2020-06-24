@@ -15,3 +15,4 @@ Significant refactorings get issues assigned to them (e.g [#110](https://github.
 * Export variables should be public throughout the project. This should also be documented in the wiki.
 * OverworldTouchButtons and PuzzleTouchButtons have a lot in common. Can probably reuse the scene and a lot of code.
 * `PieceTypes.flips` field should be calculated, not typed in.
+* Avoid hardcoding areas like PLAYFIELD_AREA, GUTTER_AREA for frosting physics
