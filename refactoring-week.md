@@ -18,3 +18,4 @@ Significant refactorings get issues assigned to them (e.g [#110](https://github.
 * OverworldTouchButtons and PuzzleTouchButtons have a lot in common. Can probably reuse the scene and a lot of code.
 * `PieceTypes.flips` field should be calculated, not typed in.
 * Avoid hardcoding areas like PLAYFIELD_AREA, GUTTER_AREA for frosting physics
+* "piece sweat" and frosting globs both have the concept of 'pick a random point in this cell', maybe that can be pulled into PuzzleTileMap 
