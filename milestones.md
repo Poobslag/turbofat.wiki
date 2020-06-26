@@ -8,7 +8,7 @@ Later milestones represent steps necessary to truly call the game "complete" and
 
 ✅ **(v0.06) Overworld Vertical Slice, June 2020:** Vertical slice of the overworld portion of the game. Players can walk around in an overworld environment and talk to people. Players can launch 3 different scenarios by talking to different customers and answering a "yes/no" type prompt. Completing scenarios earns money. Players can experience and understand the overall progression of the game.
 
-**(v0.07) Pre-porting to different platforms, July 2020:** Experimenting with HTML5 has altered my plans for the game. HTML5 support is 90% there but requires a different design, specifically it requires replacing the 3D overworld with something else. We should also test the game on iOS and Android to see if there are any other similar hurdles which will require a radical design change.
+✅ **(v0.07) Pre-porting to different platforms, July 2020:** Experimenting with HTML5 has altered my plans for the game. HTML5 support is 90% there but requires a different design, specifically it requires replacing the 3D overworld with something else. We should also test the game on mobile platforms to see if there are any other similar hurdles which will require a radical design change.
 
 **(v0.09) Feature-complete characters, community development, September 2020:** Additional of remaining key aspects of characters: Multicolored characters, improved shadows, additional facial features, multiple tiers of dialog (chapter dialog, character dialog, filler), personality archetypes, vocal quirks. Players can interact with 3 different fully-fleshed-out characters. Creation of a character editor to encourage community involvement.
 
