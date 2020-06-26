@@ -20,3 +20,4 @@ Significant refactorings get issues assigned to them (e.g [#110](https://github.
 * Avoid hardcoding areas like PLAYFIELD_AREA, GUTTER_AREA for frosting physics
 * "piece sweat" and frosting globs both have the concept of 'pick a random point in this cell', maybe that can be pulled into PuzzleTileMap 
 * 'SquishMap' or 'StretchMap' has kind of an identity crisis. Is it for squishing or stretching?
+* Viewing the creature in the editor needs to be less of a pain in the ass.
