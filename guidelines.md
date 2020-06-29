@@ -46,6 +46,10 @@ A [delinter shell script](https://github.com/Poobslag/turbofat/blob/master/src/d
 
 Comments and code should wrap at 120 lines.
 
+All export variables should be public (not prefixed with an underscore.)
+
+Setters should follow the convention `func set_foo(new_foo: Type) -> void`.
+
 For enums, lists and dictionaries with two or more rows, include a trailing comma to avoid syntax errors when adding new elements.
 
 ```
