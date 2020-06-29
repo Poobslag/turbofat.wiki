@@ -8,13 +8,11 @@ Significant refactorings get issues assigned to them (e.g [#110](https://github.
 ----------------------------------------
 * Viewing the creature in the editor needs to be less of a pain in the ass.
 * Creature2D should just have a 'chatid'; the chat theme def and creature def should be looked up by that chatid.
-* Fix or ignore some of these editor warnings.
 * Refactor PieceManager.apply_player_input(); maybe have a 'PieceRotator' node, 'PieceMover' node, 'PieceDropper' node, 'PieceSquisher' node
 ----------------------------------------
 * Export variables should be public throughout the project. This should also be documented in the wiki.
 * LeafPoofs has some design improvements over FrostingGlobs, such as not needing a custom 'CELL_SIZE' constant and not depending on Playfield. Refactor FrostingGlobs to use these improvements.
   * (other CELL_SIZE constants too?)
-* Fix or ignore more of these editor warnings.
 ----------------------------------------
 * ChatLinePanel/ChatLineLabel both independently store the different chat box sizes. They should somehow share this information rather than duplicating it.
 * OverworldTouchButtons and PuzzleTouchButtons have a lot in common. Can probably reuse the scene and a lot of code.
