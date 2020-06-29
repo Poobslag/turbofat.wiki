@@ -5,7 +5,6 @@ Refactoring week occurs the week after a major milestone release. Milestone rele
 Significant refactorings get issues assigned to them (e.g [#110](https://github.com/Poobslag/turbofat/issues/110), [#60](https://github.com/Poobslag/turbofat/issues/60)) but smaller refactorings are important too. We don't generate issues for smaller refactorings but we collect them here where they can be reviewed during refactoring week. While the order isn't very important, especially fun/interesting/impactful refactorings should be at the top so they're worked first.
 
 * Merge Creature2D and Creature -- or at least revisit where the divide is. Right now there's some cumbersome bugs made worse because things like the FoodLaser and sound effects are behind a viewport.
-* Create 'project' directory for all Godot stuff. There should be other stuff, 'secrets', 'license', 'README.md', which is unrelated to the project.
 * Some of the `PuzzleTileMap` utility methods can use `get_used_rect` instead of those ROW_COUNT/COL_COUNT constants.
 ----------------------------------------
 * Viewing the creature in the editor needs to be less of a pain in the ass.
