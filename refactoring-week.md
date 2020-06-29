@@ -10,7 +10,6 @@ Significant refactorings get issues assigned to them (e.g [#110](https://github.
 * Creature2D should just have a 'chatid'; the chat theme def and creature def should be looked up by that chatid.
 * Refactor PieceManager.apply_player_input(); maybe have a 'PieceRotator' node, 'PieceMover' node, 'PieceDropper' node, 'PieceSquisher' node
 ----------------------------------------
-* Export variables should be public throughout the project. This should also be documented in the wiki.
 * LeafPoofs has some design improvements over FrostingGlobs, such as not needing a custom 'CELL_SIZE' constant and not depending on Playfield. Refactor FrostingGlobs to use these improvements.
   * (other CELL_SIZE constants too?)
 ----------------------------------------
