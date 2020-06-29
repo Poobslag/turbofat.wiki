@@ -35,7 +35,9 @@ Milestone releases are less frequent and involve some extra steps.
   * Before the release, ensure save data is backwards-compatible.
   * Before the release, try out the game on different target platforms.
   * Perform the release.
+  * Update the screenshots in the `/img` folder.
   * Upload the Windows, Linux, Mac/OSX, Android and HTML5 releases to itch.io.
+  * Update the screenshots on itch.io.
   * Back up the code and resources to google drive.
   * Back up the code and resources to a thumb drive.
   * Back up the lore and design docs.
