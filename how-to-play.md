@@ -1,8 +1,16 @@
 # Controls
 
-In the puzzle mode, use the arrow keys to control the piece, Z/X to rotate the piece, and shift to hard drop. Esc when you want to stop playing.
+### Puzzle Mode
+  * <kbd>Left</kbd> or <kbd>Right</kbd> moves your piece.
+  * <kbd>Z</kbd> or <kbd>X</kbd> rotates your piece.
+  * <kbd>Down</kbd> lowers your piece.
+  * <kbd>Up</kbd> or <kbd>Shift</kbd> drops your piece immediately.
+### Walking around
+  * <kbd>Up</kbd>, <kbd>Down</kbd>, <kbd>Left</kbd> or <kbd>Right</kbd> moves your character.
+  * <kbd>Z</kbd> talks to other characters.
+  * <kbd>Shift</kbd> rewinds dialog.
 
-In the overworld, press the arrow keys to move, Z to talk, and shift to rewind dialog. Esc brings up a menu.
+<kbd>Esc</kbd> quits the game.
 
 Gamepads are also supported.
 
@@ -10,11 +18,7 @@ Gamepads are also supported.
 
 ## Basic Techniques
 
-Pressing the soft drop button (down) will lower a piece more rapidly. This can squish pieces through obstructions in the playfield; see the later section on 'Squish Moves' for more details.
-
-Pressing the hard drop button (up) will immediately drop a piece to the bottom of the playfield.
-
-Arranging pieces into rectangles turns them into a box. Each line cleared with a box awards bonus points:
+Rotate the falling pieces and arrange them into lines to clear them. To earn more money, arrange your pieces into 3x3, 3x4 and 3x5 boxes:
 
 | Box size (w x h) | Bonus per line | Total bonus |
 | -: | - | - |
@@ -24,9 +28,9 @@ Arranging pieces into rectangles turns them into a box. Each line cleared with a
 | 3 x 4 | +10 | +40 |
 | 3 x 5 | +10 | +50 |
 
-Other sizes of rectangles, such as a 4x4 or 3x6, will not turn into a box or award bonus points.
+Other sizes of rectangles, such as a 4x4 or 3x6, will not turn into a box or award bonus points. Rectangles must include fully intact pieces, if a piece is involved in a line clear it can no longer be included in a box.
 
-Rectangles must include fully intact pieces, if a piece is involved in a line clear it can no longer be included in a box.
+<kbd>Down</kbd> lowers a piece, but can also squish pieces through obstructions in the playfield. See the later section on 'Squish Moves' for more details.
 
 ## Cake Boxes
 
@@ -97,7 +101,7 @@ Do not play the game horizontally! It is not Tetris.
 
 ## Squish moves
 
-Holding the soft drop button will attempt to pass a piece through obstructions
+Holding <kbd>Down</kbd> will attempt to pass a piece through obstructions
 in the playfield. This only works if at least one block in the current piece
 has a clear path to its new location.
 
@@ -106,7 +110,7 @@ pieces which would not normally have space. It's crucial for dealing with
 the awkward pieces of Turbo Fat.
 
 ## Fast squish
-You can tap the soft drop button when the piece is obstructed to perform a
+You can tap <kbd>Down</kbd> when the piece is obstructed to perform a
 faster squish move. This allows for more timing-sensitive techniques,
 such as performing a squish and immediately sliding the piece into a nook.
 
@@ -120,9 +124,7 @@ OO
 ```
 
 ## Squish drop
-Pressing hard drop while soft drop is pressed will combine a hard drop and a
-squish move like you might expect. The piece will plummet as low as it can go,
-passing through all other pieces in the way.
+Pressing <kbd>Shift</kbd> and <kbd>Down</kbd> at the same time will combine a hard drop and a squish move. The piece will plummet as low as it can go, passing through all other pieces in the way.
 
 ```
 *T     * (squish
@@ -177,29 +179,27 @@ VVV        VVV
 ## Moving fast
 
 ### Flip
-Press both rotate buttons simultaneously to flip a piece. This can even be used in narrow corridors when the piece would normally be unable to rotate.
+Press <kbd>Z</kbd> and <kbd>X</kbd> simultaneously to flip a piece. This can even be used in narrow corridors when the piece would normally be unable to rotate.
 
 ### Instant das
-Holding a left or right when a piece spawns will immediately spawn the piece on the left or right side of the playfield. The piece doesn't even move there, it just appears there, so you can do this if you're about to die or if there are blocks in the way.
+Holding <kbd>Left</kbd> or <kbd>Right</kbd> when a piece spawns will immediately spawn the piece on the left or right side of the playfield. The piece doesn't even move there, it just appears there, so you can do this if you're about to die or if there are blocks in the way.
 
 ### Instant rotate
-Holding a rotate button when a piece spawns will immediately rotate the piece
-into that orientation. You can use this to keep from dying if the piece's
-normal orientation would kill you.
+Holding <kbd>Z</kbd> or <kbd>X</kbd> when a piece spawns will immediately rotate the piece. You can use this to keep from dying if the piece's normal orientation would cause a top out.
 
-If you want to rotate a piece upside down, you can hold both rotate buttons when the piece spawns.
+If you want to rotate a piece upside down, you can hold both <kbd>Z</kbd> and <kbd>X</kbd> when the piece spawns.
 
 ### Instant hard drop
-Holding the hard drop button when a piece spawns will immediately hard drop
+Holding <kbd>Up</kbd> or <kbd>Shift</kbd> when a piece spawns will immediately hard drop
 the piece. This can be combined with other buffered moves. For example, you
-might hold hard drop, both rotate buttons, and left in order to spawn the piece flipped on the left side of the playfield.
+might hold <kbd>Up</kbd>, <kbd>Z</kbd> <kbd>X</kbd> and <kbd>Left</kbd> to spawn the piece flipped on the left side of the playfield.
 
 ### Lock cancel
-Pressing the hard drop button (up) will plummet the piece to the bottom of the
+Pressing <kbd>Up</kbd> or <kbd>Shift</kbd> will plummet the piece to the bottom of the
 playfield and lock it into place. However, you can cancel it from locking or
-squish the piece further down by tapping the soft-drop button. To facilitate
-this, hard drop is bound to both up and shift. For example. you can press
-shift to hard drop a piece, down to unlock it, and right to slide it over.
+squish the piece further down by quickly pressing <kbd>Down</kbd>. To facilitate
+this, hard drop is bound to two keys. This way, you can press
+<kbd>Shift</kbd> to hard drop a piece, <kbd>Down</kbd> to unlock it, and <kbd>Right</kbd> to slide it over.
 
 # How am I being graded?
 
