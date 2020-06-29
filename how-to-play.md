@@ -1,4 +1,12 @@
-# Controls
+# Summary
+
+Rotate the falling pieces and arrange them into lines to clear them. To earn more money, arrange your pieces into 3x3, 3x4 and 3x5 boxes. The more of these boxes you make, the more money you'll get. See the later sections on **Boxes** for more details.
+
+Another way to earn more money is to clear a lot of lines in a row. It doesn't have to be at the same time. Making boxes also keeps your combo going. See the later section on **Combos** for more details.
+
+<kbd>Down</kbd> lowers a piece, but can also squish pieces through obstructions in the playfield. See the later section on **Squish Moves** for more details.
+
+## Controls
 
 ### Puzzle Mode
   * <kbd>Left</kbd> or <kbd>Right</kbd> moves your piece.
@@ -14,9 +22,9 @@
 
 Gamepads are also supported.
 
-# Puzzle Techniques
+# Basic Techniques
 
-## Basic Techniques
+## Boxes
 
 Rotate the falling pieces and arrange them into lines to clear them. To earn more money, arrange your pieces into 3x3, 3x4 and 3x5 boxes:
 
@@ -30,9 +38,19 @@ Rotate the falling pieces and arrange them into lines to clear them. To earn mor
 
 Other sizes of rectangles, such as a 4x4 or 3x6, will not turn into a box or award bonus points. Rectangles must include fully intact pieces, if a piece is involved in a line clear it can no longer be included in a box.
 
-<kbd>Down</kbd> lowers a piece, but can also squish pieces through obstructions in the playfield. See the later section on 'Squish Moves' for more details.
+### Snack Boxes
 
-## Cake Boxes
+There are four ways to make snack boxes:
+
+```
+JJP LQQ OOV TUU
+JPP LQQ OOV TTU
+JPP LLQ VVV TUU
+```
+
+Snack boxes don't score as many points as cake boxes, but they're easy to make. This makes them useful for continuing combos.
+
+### Cake Boxes
 
 There are eight ways to make cake boxes:
 
@@ -42,11 +60,9 @@ OOJJ JOOL JTTT LLOO LTTT PPQQV UPPPV UQQQV
 OOJJ JOOL JJJT LLOO TTTT PQQQV UUVVV UUQQV
 ```
 
-All cake boxes use a J, L or V block.
+Cake boxes score a lot of points, especially if you arrange them vertically. However because they require three pieces, they will disrupt your combo unless you plan for them.
 
-Pay close attention to the spacing of J, L or V blocks in the next queue to decide whether it's safe to start a cake box or not.
-
-Because of their versatility, you can always throw a J, L or V block against the wall and see what comes up later. For example, an L block against the left wall can be continued by an L, O, T or Q block.
+All cake boxes use a J, L or V block. Pay close attention to the spacing of J, L or V blocks in the next queue to decide whether it's safe to start a cake box or not. Because of their versatility, you can always throw a J, L or V block against the wall and see what comes up later. For example, an L block against the left wall can be continued by an L, O, T or Q block.
 
 ```
 L     lOO     looJ
@@ -108,6 +124,8 @@ has a clear path to its new location.
 Squish moves allow you to temporarily make gaps, and then fill them with
 pieces which would not normally have space. It's crucial for dealing with
 the awkward pieces of Turbo Fat.
+
+# Advanced Techniques
 
 ## Fast squish
 You can tap <kbd>Down</kbd> when the piece is obstructed to perform a
