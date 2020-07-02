@@ -6,7 +6,6 @@ Significant refactorings get issues assigned to them (e.g [#110](https://github.
 
 * Refactor PieceManager.apply_player_input(); maybe have a 'PieceRotator' node, 'PieceMover' node, 'PieceDropper' node, 'PieceSquisher' node
 ----------------------------------------
-* Static utility methods shouldn't be singletons, we should just reference them statically by class_name. (CreatureLoader, FileUtils, Utils, StringUtils)
 * LeafPoofs has some design improvements over FrostingGlobs, such as not needing a custom 'CELL_SIZE' constant and not depending on Playfield. Refactor FrostingGlobs to use these improvements.
   * (other CELL_SIZE constants too?)
 ----------------------------------------
