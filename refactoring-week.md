@@ -4,11 +4,7 @@ Refactoring week occurs the week after a major milestone release. Milestone rele
 
 Significant refactorings get issues assigned to them (e.g [#110](https://github.com/Poobslag/turbofat/issues/110), [#60](https://github.com/Poobslag/turbofat/issues/60)) but smaller refactorings are important too. We don't generate issues for smaller refactorings but we collect them here where they can be reviewed during refactoring week. While the order isn't very important, especially fun/interesting/impactful refactorings should be at the top so they're worked first.
 
-* LeafPoofs has some design improvements over FrostingGlobs, such as not needing a custom 'CELL_SIZE' constant and not depending on Playfield. Refactor FrostingGlobs to use these improvements.
-  * (other CELL_SIZE constants too?)
-----------------------------------------
 * ChatLinePanel/ChatLineLabel both independently store the different chat box sizes. They should somehow share this information rather than duplicating it.
 * OverworldTouchButtons and PuzzleTouchButtons have a lot in common. Can probably reuse the scene and a lot of code.
 * Avoid hardcoding areas like PLAYFIELD_AREA, GUTTER_AREA for frosting physics
-* "piece sweat" and frosting globs both have the concept of 'pick a random point in this cell', maybe that can be pulled into PuzzleTileMap 
 * 'SquishMap' or 'StretchMap' has kind of an identity crisis. Is it for squishing or stretching?
