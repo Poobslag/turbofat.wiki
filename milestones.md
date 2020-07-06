@@ -24,6 +24,63 @@ Later milestones represent steps necessary to truly call the game "complete" and
 
 **(v1.00) 1.0, September 2021:** Additional bugfixes, refactoring, performance improvements, polish, improved assets, improved dialog, additional music. Building/interacting with community, adding requested 'nice to have' features.
 
+## Current Milestone (v0.09)
+
+### July 1 - July 31
+
+Improving creature appearance, creature behavior on the overworld
+
+  - (M) #50 Creature's body shouldn't have so many shadows, especially when he grows
+  - (M) #53 Some creatures should have different belly colors
+  - (S) #326 Overworld should feature fat creatures, too
+  - (S) #36 Minor enhancements to creature ambient appearance
+  - (M) #52 Additional visual polish for fat creatures
+  - (M) #424 Add some ambient creature animations
+
+----
+
+  - (S) #413 Increase the size of the overworld, and how many creatures it has
+  - (S) #325 Overworld creatures should be able to walk around
+  - (L) #327 Movement animations for fat overworld creatures
+  - (L) #412 Overworld creatures should have conversations with each other
+  - (L) #300 Overworld creatures should "go about their lives"
+
+These last few stories depend on how the month is progressing. If it's going well they would be fun to pick up.
+
+  - (M) #257 Consider incorporating 'animalese' chat sounds
+  - (L) #417 Additional creature types: imps (with noses, tails)
+
+### August 1 - August 30
+
+Adding the first 'fully fleshed out characters' with personalities and interesting/amusing dialog. Adding a creature editor where others can do the same.
+
+  - (M) #275 Vertical slice of a more fun, engaging UI
+
+----
+
+  - (M) #420 Add conversation hierarchy logic (for one character)
+  - (L) #407 Leverage tracery (or something similar) for generated dialog
+  - (L) #421 Add one 'fully fleshed out character'
+
+----
+
+  - (L) #414 Player can edit creature appearance in an editor
+  - (S) #415 Player can import new creatures into their overworld
+  - (S) #416 Player can remove creatures from their overworld
+  - (L) #422 A character's dialog can be fully authored in the creature editor
+  - (L) #423 Create two more fully fleshed-out characters, authored in the creature editor
+
+These last two stories depend on how the month is progressing. If it's going well, we can complete them early and maybe use these parts when creating new creatures. If it's going poorly, they could fall off.
+
+  - (M) #418 Additional creature types: beaky bugs (with wings)
+  - (M) #419 Additional creature types: rodents (tiny)
+
+### Legend
+
+  - (S): A productive morning
+  - (M): A productive day
+  - (L): A few busy days
+
 # Community milestones
 
 A community can't develop around a game that doesn't exist, so the first priority is getting the game to a playable state. But once that's established, we need to be proactive about getting people interested in the game.
@@ -52,10 +109,10 @@ You probably be cautious about sharing this message with the general gaming publ
 
 ## Other stuff to build a community
 
-  * Website (turbo-fat.com? poobslag.com/turbofat? aporter.org/turbofat?)
-  * Mailing list
-  * Subreddit
-  * Facebook
-  * Twitter
-  * Discord
-  * Trailer (post on youtube, elsewhere? hire video editor from fiverr.com?)
+  - Website (turbo-fat.com? poobslag.com/turbofat? aporter.org/turbofat?)
+  - Mailing list
+  - Subreddit
+  - Facebook
+  - Twitter
+  - Discord
+  - Trailer (post on youtube, elsewhere? hire video editor from fiverr.com?)
