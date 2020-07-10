@@ -5,3 +5,8 @@ Refactoring week occurs the week after a major milestone release. Milestone rele
 Significant refactorings get issues assigned to them (e.g [#110](https://github.com/Poobslag/turbofat/issues/110), [#60](https://github.com/Poobslag/turbofat/issues/60)) but smaller refactorings are important too. We don't generate issues for smaller refactorings but we collect them here where they can be reviewed during refactoring week. While the order isn't very important, especially fun/interesting/impactful refactorings should be at the top so they're worked first.
 
   * Push MusicPlayer's checkpoints down into the tracks themselves.
+  * Refactor the AnimationPlayer so that it doesn't need to set the fatness attributes for 5-10 different nodes, which all just want their 'fatness' property set to a number 1-10. (HeadShadow, ArmShadow, etc)
+  * 'CreatureBody 'should reuse the new 'BodyShadows' script, which has much simpler editor integration and avoids needing hard-coded fields.
+  * 'creature_2d' should just be 'creature'
+  * 'movement_mode' is currently duplicated on FatPlayer, as well as on Creature. It shouldn't be in two places.
+  * 'growing' and 'moving' should be states in a state machine for the creature to ensure they don't 'fight'. There's currently some logic in FatPlayer for preventing the animations from conflicting, but this logic is probably buggy and should be done a better way.
