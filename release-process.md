@@ -13,8 +13,6 @@ Zip the **Windows release** (the .exe and .pck file; do not include the .gitkeep
 
 Zip the **Linux release** (the .x86_64 and .pck file; do not include the .gitkeep) into a file called `turbofat-linux-v0.????.zip`, using the appropriate version number.
 
-Rename the **HTML5 release** html file to `index.html`. Zip the release into a file called `turbofat-html5-v0.????.zip`, using the appropriate version number.
-
 ## Upload the files to GitHub
 
 Set the fields appropriately:
@@ -36,6 +34,7 @@ Milestone releases are less frequent and involve some extra steps.
   * Before the release, try out the game on different target platforms.
   * Perform the release.
   * Update the screenshots in the `/img` folder.
+  * Rename the **HTML5 release** html file to `index.html`. Zip the release into a file called `turbofat-html5-v0.????.zip`, using the appropriate version number.
   * Upload the Windows, Linux, Mac/OSX, Android and HTML5 releases to itch.io.
   * Update the screenshots on itch.io.
   * Back up the code and resources to google drive.
