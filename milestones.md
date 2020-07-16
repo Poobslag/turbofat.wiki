@@ -10,15 +10,15 @@ Later milestones represent steps necessary to truly call the game "complete" and
 
 ✅ **(v0.07) Pre-porting to different platforms, July 2020:** Experimenting with HTML5 has altered my plans for the game. HTML5 support is 90% there but requires a different design, specifically it requires replacing the 3D overworld with something else. We should also test the game on mobile platforms to see if there are any other similar hurdles which will require a radical design change.
 
-**(v0.09) Feature-complete characters, community development, September 2020:** Additional of remaining key aspects of characters: Multicolored characters, improved shadows, additional facial features, multiple tiers of dialog (chapter dialog, character dialog, filler), personality archetypes, vocal quirks. Players can interact with 3 different fully-fleshed-out characters. Creation of a character editor to encourage community involvement.
+**(v0.09) Feature-complete characters, community development, September 2020:** Addition of remaining key aspects of characters: Multicolored characters, improved shadows, additional facial features, multiple tiers of dialog (chapter dialog, character dialog, filler), personality archetypes, vocal quirks. Players can interact with 3 different fully fleshed-out characters. Creation of a character editor and Discord server to encourage community involvement.
 
-**(v0.11) Feature-complete overworld and HTML5 pre-alpha, November 2020:** Addition of the remaining key aspects of the game: ranked mode, health inspector, day/night cycle. First implementation of a progression gate. Earn enough money and unlock a new environment with different, harder customers. Players can now experience all of the different pieces which will be in the final game. An HTML5 pre-alpha (on itch.io, newgrounds) will provide all of this functionality, including a 'practice mode' available on the main screen to jump into the game without navigating the overworld. Development of Turbo Fat Discord and other communities depending on v0.09's reception (Website? Mailing list? Subreddit? Facebook? Twitter?)
+**(v0.11) Feature complete scenarios and HTML5 pre-alpha, November 2020:** Overworld is replaced with a series of levels featuring unique intro/outro dialog, cutscenes, and gameplay mechanics. Players can now experience all of the different pieces which will be in the final game. This includes the first implementation of a progression gate: earn enough money and unlock a new environment with different, harder customers. This also includes about 8 fully fleshed-out characters, and a 'tower of trials' where experienced players can climb in rank. An HTML5 pre-alpha (on itch.io, newgrounds) shows off all of this functionality, including a way to jump into the gameplay quickly (practice mode?). Development of other communities depending on v0.09's reception (Website? Mailing list? Subreddit? Facebook?)
 
-**(v0.12) Solidify new-player experience, December 2020:** Design the first 30 minutes of the game: tutorials, first progression gate, dialog, story. This could be looked at as a demo. This would be a good time to show off the game to people who haven't played before to see if the tutorial stands on its own.
+**(v0.12) Solidify new-player experience, December 2020:** Design the first 30 minutes of the game: additional tutorials, first progression gate, dialog, story. This could be looked at as a demo. This would be a good time to show off the game to people who haven't played before to see if the tutorial stands on its own.
 
 **(v0.53) First Alpha, March 2021:** Finish the remaining "main line" progression gates: opening a restaurant, hiring staff, opening additional restaurants, becoming the ultimate chef. Main game should be feature complete from tutorial to credits.
 
-**(v0.75) First Beta, May 2021:** Implement alternate "expert" progression gates, and very hard levels. Add features for skipping the starting levels, skipping dialog, making the game more appealing for people who've played it before or mastered it. Post-game should be feature complete from tutorial to alternate ending, through both paths (the newgame+ path and the elite player path).
+**(v0.75) First Beta, May 2021:** Implement alternate "expert" progression gates, and very hard levels. Add features for skipping the starting levels, skipping dialog, making the game more appealing for people who've played it before or mastered it. Post-game should be complete from tutorial to alternate ending, through both paths (the newgame+ path and the elite player path).
 
 **(v0.77) Publishing, July 2021:** Pre-porting to different platforms, porting to different app stores. Achievements, pricing, licensing. Bugfixes, refactoring, performance improvements, polish, improved assets, improved dialog, additional music. Building/interacting with community, adding requested 'nice to have' features.
 
@@ -39,11 +39,13 @@ Improving creature appearance, creature behavior on the overworld
 
 ----
 
-  - (S) #413 Increase the size of the overworld, and how many creatures it has
   - (S) #325 Overworld creatures should be able to walk around
   - (L) #327 Movement animations for fat overworld creatures
-  - (L) #412 Overworld creatures should have conversations with each other
-  - (L) #300 Overworld creatures should "go about their lives"
+
+----
+
+  - (S) Mobile controls should fill in the 'black borders' when resized 
+  - (M) Add portrait mode for mobile (gameplay portion only)
 
 These last few stories depend on how the month is progressing. If it's going well they would be fun to pick up.
 
