@@ -87,16 +87,6 @@ These last two stories depend on how the month is progressing. If it's going wel
 
 A community can't develop around a game that doesn't exist, so the first priority is getting the game to a playable state. But once that's established, we need to be proactive about getting people interested in the game.
 
-## HTML5 pre-alpha
-
-After the HTML5 pre-alpha is in place, we can start soliciting feedback from the Tetris, Puyo, and PPL communities -- people who are generally passionate about puzzle games mechanically. We **shouldn't** start soliciting feedback from the general public yet as the game will still be in a state where it's not fun for casual play.
-
-1. Post message to Tetris subreddits, 'I'm making a free open-source puzzle game, Turbo Fat! Here's a link to it. It isn't Tetris but I need Tetris pros to tell me if the game is too easy, too hard, or just not fun.'
-1. Share game with Twitch Tetris streamers you're close to
-1. Share game on Twitter, #tetris #gamedev #turbofat.
-
-Be very up-front, the full game will be free and open-source, and the full game will be for sale on Steam.
-
 ## Feature-complete characters
 
 After the character framework is complete, and characters can have meaningful conversations and personalities with varied appearances, we can start trying to form a community of people who want to make their mark in the game world.
@@ -108,6 +98,31 @@ After the character framework is complete, and characters can have meaningful co
 1. If the editor is too limiting, let me know what you wanted to make. Maybe I can add it! And if you want to show off your creations, join the Turbo Fat subreddit or the Turbo Fat discord! (Discord, Twitter)
 
 You probably be cautious about sharing this message with the general gaming public, because 1: your game won't be ready for casual play yet and 2: to skeptics it looks like you're trying to get other people to make your game for you. (Which you kind of are.) You don't want to poison the well.
+
+## HTML5 pre-alpha
+
+After the HTML5 pre-alpha is in place (itch.io, newgrounds, elsewhere), we can start soliciting feedback from the Tetris, Puyo, and PPL communities -- people who are passionate about puzzle games mechanically. We **shouldn't** start soliciting feedback from the general public yet as the game will still be in a state where it's not fun for casual play.
+
+1. Post message to Tetris subreddits, 'I'm making a free open-source puzzle game, Turbo Fat! Here's a link to it. It isn't Tetris but I need Tetris pros to tell me if the game is too easy, too hard, or just not fun.'
+1. Share game with Twitch Tetris streamers you're close to
+1. Share game on Twitter, #tetris #gamedev #turbofat.
+
+Be very up-front, the full game will be free and open-source, and the full game will be for sale on Steam.
+
+## Porting to app stores
+
+A few months prior to 1.0, we'll port the game to various app stores (Apple store, Play store, Steam) to solicit feedback and fix any portability bugs.
+
+## Trailers
+
+We'll hire some people on fiverr (or somewhere) to edit together some game trailers for us. Maybe a few different ones
+  * An apologetic trailer where we talk about how mechanically, the game is just a mess
+  * A cool trailer where we talk about how mechanically, the game is very unique
+  * Both trailers will emphasize that the game is free, open source, made with Godot
+
+## Twitch
+
+We'll hire some streamers on Twitch to try out our game on stream and provide feedback. This will be very difficult for me to watch. I hope I don't watch it. But, I probably should.
 
 ## Other stuff to build a community
 
