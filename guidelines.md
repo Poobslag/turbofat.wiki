@@ -70,9 +70,9 @@ Here is an example description. The description should wrap if it is more than 1
 long enough to wrap, so it is wrapped at 120 characters.
 
 Parameters:
-	`param_foo`: Description of parameter foo, indented with a single tab.
+	'param_foo': Description of parameter foo, indented with a single tab.
 
-	`param_bar`: Description of parameter bar. The description should wrap to a newline prefixed with two tabs
+	'param_bar': Description of parameter bar. The description should wrap to a newline prefixed with two tabs
 		if it is more than 120 characters long. This line is long enough to wrap, so it is wrapped at 120
 		characters.
 """
