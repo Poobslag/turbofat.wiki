@@ -4,6 +4,7 @@ Refactoring week occurs the week after a major milestone release. Milestone rele
 
 Significant refactorings get issues assigned to them (e.g [#110](https://github.com/Poobslag/turbofat/issues/110), [#60](https://github.com/Poobslag/turbofat/issues/60)) but smaller refactorings are important too. We don't generate issues for smaller refactorings but we collect them here where they can be reviewed during refactoring week. While the order isn't very important, especially fun/interesting/impactful refactorings should be at the top so they're worked first.
 
+  * CreatureVisuals/MouthAnims0, CreatureVisuals/MouthAnims1 should be a single node, somehow. Maybe it could be loaded/instanced, or maybe it could have a dictionary of anims.
   * Push MusicPlayer's checkpoints down into the tracks themselves.
   * Refactor the AnimationPlayer so that it doesn't need to set the fatness attributes for 5-10 different nodes, which all just want their 'fatness' property set to a number 1-10. (HeadShadow, ArmShadow, etc)
   * 'CreatureBody 'should reuse the new 'BodyShadows' script, which has much simpler editor integration and avoids needing hard-coded fields.
