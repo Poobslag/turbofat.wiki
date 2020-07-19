@@ -8,8 +8,9 @@ Significant refactorings get issues assigned to them (e.g [#110](https://github.
     * Similarly, CreatureVisuals._mouth_animation_player shouldn't be needed. The animation player can listen for a signal.
   * Push MusicPlayer's checkpoints down into the tracks themselves.
   * Refactor the AnimationPlayer so that it doesn't need to set the fatness attributes for 5-10 different nodes, which all just want their 'fatness' property set to a number 1-10. (HeadShadow, ArmShadow, etc)
+  * Give '_before_creature_arrived', '_after_creature_arrived' signals better names. Maybe stuff like 'before_
   * 'CreatureBody 'should reuse the new 'BodyShadows' script, which has much simpler editor integration and avoids needing hard-coded fields.
-  * 'creature_2d' should just be 'creature'
+  * 'before_creature_arrived' and 'creature_arrived' signals should have less ambiguous names, perhaps 'dna_unloaded' and 'dna_loaded'
   * 'movement_mode' is currently duplicated on FatPlayer, as well as on Creature. It shouldn't be in two places.
   * magic '0.4' number should be shared between `Creature/CreatureOutline/TextureRect` and `Creature/ChatIcon`
   * 'growing' and 'moving' should be states in a state machine for the creature to ensure they don't 'fight'. There's currently some logic in FatPlayer for preventing the animations from conflicting, but this logic is probably buggy and should be done a better way.
