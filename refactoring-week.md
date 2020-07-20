@@ -4,7 +4,7 @@ Refactoring week occurs the week after a major milestone release. Milestone rele
 
 Significant refactorings get issues assigned to them (e.g [#110](https://github.com/Poobslag/turbofat/issues/110), [#60](https://github.com/Poobslag/turbofat/issues/60)) but smaller refactorings are important too. We don't generate issues for smaller refactorings but we collect them here where they can be reviewed during refactoring week. While the order isn't very important, especially fun/interesting/impactful refactorings should be at the top so they're worked first.
 
-  * CreatureVisuals/MouthAnims0, CreatureVisuals/MouthAnims1 should be a single node, somehow. Maybe it could be loaded/instanced, or maybe it could have a dictionary of anims.
+  * CreatureVisuals/MouthAnims1, CreatureVisuals/MouthAnims2 should be a single node, somehow. Maybe it could be loaded/instanced, or maybe it could have a dictionary of anims.
     * Similarly, CreatureVisuals._mouth_animation_player shouldn't be needed. The animation player can listen for a signal.
   * Push MusicPlayer's checkpoints down into the tracks themselves.
   * Refactor the AnimationPlayer so that it doesn't need to set the fatness attributes for 5-10 different nodes, which all just want their 'fatness' property set to a number 1-10. (HeadShadow, ArmShadow, etc)
@@ -13,4 +13,4 @@ Significant refactorings get issues assigned to them (e.g [#110](https://github.
   * 'before_creature_arrived' and 'creature_arrived' signals should have less ambiguous names, perhaps 'dna_unloaded' and 'dna_loaded'
   * 'movement_mode' is currently duplicated on FatPlayer, as well as on Creature. It shouldn't be in two places.
   * magic '0.4' number should be shared between `Creature/CreatureOutline/TextureRect` and `Creature/ChatIcon`
-  * 'growing' and 'moving' should be states in a state machine for the creature to ensure they don't 'fight'. There's currently some logic in FatPlayer for preventing the animations from conflicting, but this logic is probably buggy and should be done a better way.
+  * 'growing' and 'moving' should be states in a state machine for the creature to ensure they don't 'fight'. There's currently some logic in FatSpriteMover for preventing the animations from conflicting, but this logic is probably buggy and should be done a better way.
