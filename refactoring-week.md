@@ -9,6 +9,7 @@ Significant refactorings get issues assigned to them (e.g [#110](https://github.
   * Push MusicPlayer's checkpoints down into the tracks themselves.
   * Refactor the AnimationPlayer so that it doesn't need to set the fatness attributes for 5-10 different nodes, which all just want their 'fatness' property set to a number 1-10. (HeadShadow, ArmShadow, etc)
   * Give '_before_creature_arrived', '_after_creature_arrived' signals better names. Maybe stuff like 'before_
+  * Reorder methods in creature-visuals.gd (private methods are intermingled)
   * 'CreatureBody 'should reuse the new 'BodyShadows' script, which has much simpler editor integration and avoids needing hard-coded fields.
   * 'before_creature_arrived' and 'creature_arrived' signals should have less ambiguous names, perhaps 'dna_unloaded' and 'dna_loaded'
   * 'movement_mode' is currently duplicated on FatPlayer, as well as on Creature. It shouldn't be in two places.
