@@ -62,6 +62,8 @@ OOJJ JOOL JJJT LLOO TTTT PQQQV UUVVV UUQQV
 
 Cake boxes score a lot of points, especially if you arrange them vertically. However because they require three pieces, they will disrupt your combo unless you plan for them.
 
+The bag randomizer will give you each piece once plus a random piece (JLOPQTUV + ?). Four of these cake boxes can be completed with one bag of pieces (JLO, PQV, PUV, QUV). Four of these cake boxes require two bags of pieces, or good luck with the random piece (JJO, JTT, LLO, LTT).
+
 All cake boxes use a J, L or V block. Pay close attention to the spacing of J, L or V blocks in the next queue to decide whether it's safe to start a cake box or not. Because of their versatility, you can always throw a J, L or V block against the wall and see what comes up later. For example, an L block against the left wall can be continued by an L, O, T or Q block.
 
 ```
