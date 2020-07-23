@@ -148,3 +148,5 @@ Here's a glossary of terms used within the code. When editing code, try to use c
 **snack box:** a 3x3 square built from a pentomino and a quadromino. There are four types of snack boxes: jp, lq, ov, ut.
 
 **squish move:** sliding a piece through an impossibly narrow gap by pressing or tapping the 'soft drop' key.
+
+**squish drop:** holding 'soft drop' and tapping 'hard drop' to quickly to the bottom of the playfield, past any pieces in the way.
