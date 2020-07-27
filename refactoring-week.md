@@ -11,6 +11,7 @@ Significant refactorings get issues assigned to them (e.g [#110](https://github.
   * Give '_before_creature_arrived', '_after_creature_arrived' signals better names. Maybe stuff like 'before_
   * Reorder methods in creature-visuals.gd (private methods are intermingled)
   * 'CreatureBody 'should reuse the new 'BodyShadows' script, which has much simpler editor integration and avoids needing hard-coded fields.
+  * Pull 'BEGINNER_TUTORIAL_SCENARIO' constant somewhere common.
   * 'before_creature_arrived' and 'creature_arrived' signals should have less ambiguous names, perhaps 'dna_unloaded' and 'dna_loaded'
   * Split 'rolling backup' logic into its own class? It could maybe have a callback method (_load_rolling_save) which it invokes, but this logic could be encapsulated.
   * 'movement_mode' is currently duplicated on FatPlayer, as well as on Creature. It shouldn't be in two places.
