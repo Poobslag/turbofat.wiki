@@ -6,6 +6,7 @@ Significant refactorings get issues assigned to them (e.g [#110](https://github.
 
   * CreatureVisuals/MouthAnims1, CreatureVisuals/MouthAnims2 should be a single node, somehow. Maybe it could be loaded/instanced, or maybe it could have a dictionary of anims.
     * Similarly, CreatureVisuals._mouth_animation_player shouldn't be needed. The animation player can listen for a signal.
+    * And, the IdleTimer.start_idle_animation_signal should only need to be hooked up once; not three times
   * Push MusicPlayer's checkpoints down into the tracks themselves.
   * Refactor the AnimationPlayer so that it doesn't need to set the fatness attributes for 5-10 different nodes, which all just want their 'fatness' property set to a number 1-10. (HeadShadow, ArmShadow, etc)
   * Give '_before_creature_arrived', '_after_creature_arrived' signals better names. Maybe stuff like 'before_creature_loaded'
