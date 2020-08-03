@@ -17,6 +17,7 @@ Significant refactorings get issues assigned to them (e.g [#110](https://github.
   * 'before_creature_arrived' and 'creature_arrived' signals should have less ambiguous names, perhaps 'dna_unloaded' and 'dna_loaded'
   * Your instructor's config shouldn't be in puzzle.gd, but in its own creature.json file
   * Alphabetize long lists in creature-loader.gd and creature.gd; having them in 'scene order' is unmaintainable
+  * Split CreatureVisuals.tscn somehow; it's getting very big (~5,000 lines.) Maybe we could have a scene just for the animations, or just for idle animations, or something like that.
   * Split 'rolling backup' logic into its own class? It could maybe have a callback method (_load_rolling_save) which it invokes, but this logic could be encapsulated.
   * 'movement_mode' is currently duplicated on FatPlayer, as well as on Creature. It shouldn't be in two places.
   * magic '0.4' number should be shared between `Creature/CreatureOutline/TextureRect` and `Creature/ChatIcon`
