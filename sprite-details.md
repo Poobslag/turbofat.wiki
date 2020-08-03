@@ -17,7 +17,7 @@ Aseprite generates the sprite sheets and inserts padding and extrusion.
 Sprites larger than 1000x1000 should always be packed using Aseprite, with the following settings:
 
   * layout: packed
-  * borders: spacing=5, extrude=no, trim_cells=yes
+  * borders: spacing=5, trim_cels=yes
   * output: json_data=yes, type=array, metadata=none
 
 Sprites smaller than 1000x1000 can be packed or left in a grid layout. Enable extrusion as necessary and add 1 px of spacing.
