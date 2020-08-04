@@ -26,16 +26,27 @@ Set the fields appropriately:
 
 Upload the Windows, Linux, Mac/OSX and Android releases to GitHub.
 
+# Monthly Releases
+
+Monthly releases are less frequent and involve some extra steps.
+
+  * Create a development diary for YouTube.
+    * When uploading the video, make sure to set its keywords: `Godot, Turbo Fat, Gamedev`
+    * Make the video easier to find:
+      * Add the video to the 'Turbo Fat Development Diary' playlist
+      * Post Youtube link to Twitter, Discord
+  * Perform a 'Weekly Release', as described above.
+  * Rename the **HTML5 release** html file to `index.html`. Zip the release into a file called `turbofat-html5-v0.????.zip`, using the appropriate version number.
+  * Upload the Windows, Linux, Mac/OSX, Android and HTML5 releases to itch.io.
+
 # Milestone Releases
 
 Milestone releases are less frequent and involve some extra steps.
 
   * Before the release, ensure save data is backwards-compatible.
   * Before the release, try out the game on different target platforms.
-  * Perform the release.
+  * Perform a 'Monthly Release', as described above.
   * Update the screenshots in the `/img` folder.
-  * Rename the **HTML5 release** html file to `index.html`. Zip the release into a file called `turbofat-html5-v0.????.zip`, using the appropriate version number.
-  * Upload the Windows, Linux, Mac/OSX, Android and HTML5 releases to itch.io.
   * Update the screenshots on itch.io.
   * Back up the code and resources to google drive.
   * Back up the code and resources to a thumb drive.
