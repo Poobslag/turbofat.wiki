@@ -37,6 +37,7 @@ Monthly releases are less frequent and involve some extra steps.
     * Make the video easier to find:
       * Add the video to the 'Turbo Fat Development Diary' playlist
       * Post Youtube link to Twitter, Discord
+  * Test out the HTML5 release locally; Waterfox works OK (Chrome and FireFox can not run HTML5 games locally.)
   * Perform a 'Weekly Release', as described above.
   * Rename the **HTML5 release** html file to `index.html`. Zip the release into a file called `turbofat-html5-v0.????.zip`, using the appropriate version number.
   * Upload the Windows, Linux, Mac/OSX, Android and HTML5 releases to itch.io.
