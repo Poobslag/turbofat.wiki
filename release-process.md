@@ -1,9 +1,11 @@
 It would be nice to automate more of this. But, we don't want to waste time automating a process while it's still in flux.
 
 # Weekly Releases
-## Version number
+## Before releasing
 
 Run the `generate_export_presets.sh` shell script to update the version number.
+
+Run the `tests.tscn` scene to verify all of the tests pass. Most importantly, the backwards compatibility tests for save data, but the other tests are important too.
 
 ## Building the artifacts
 
@@ -43,7 +45,6 @@ Monthly releases are less frequent and involve some extra steps.
 
 Milestone releases are less frequent and involve some extra steps.
 
-  * Before the release, ensure save data is backwards-compatible.
   * Before the release, try out the game on different target platforms.
   * Perform a 'Monthly Release', as described above.
   * Update the screenshots in the `/img` folder.
