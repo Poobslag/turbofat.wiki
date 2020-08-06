@@ -50,6 +50,8 @@ All export variables should be public (not prefixed with an underscore.)
 
 Setters should follow the convention `func set_foo(new_foo: Type) -> void`.
 
+Packed scenes should follow the convention `export (PackedScene) var FooScene`, using upper-case and the suffix of 'Scene'.
+
 For enums, lists and dictionaries with two or more rows, include a trailing comma to avoid syntax errors when adding new elements.
 
 ```
@@ -64,6 +66,10 @@ Signals should include past-tense verbs like `ended` or `changed`. When a noun i
 
 ### Comments
 
+All public classes, fields and functions with a non-trivial description should be documented. A 'trivial description' is one which can be discerned from the field's name or context. For example, a `Score.add_score(score_delta: int)` function would not warrant a comment.
+
+Non-trivial parameters should be documented as well. If the documentation spans multiple lines, it should be indented with a single tab.
+
 ```
 """
 Here is an example description. The description should wrap if it is more than 120 characters long. This comment is
@@ -77,8 +83,6 @@ Parameters:
 		characters.
 """
 ```
-
-All public classes, fields and functions with a non-trivial description should be documented. A 'trivial description' is one which can be discerned from the field's name or context. For example, a `Score.add_score(score_delta: int)` function would not warrant a comment.
 
 ### JSON data
 
