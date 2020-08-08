@@ -15,10 +15,15 @@ Significant refactorings get issues assigned to them (e.g [#110](https://github.
   * Reorder methods in creature-visuals.gd (private methods are intermingled)
   * 'CreatureBody 'should reuse the new 'BodyShadows' script, which has much simpler editor integration and avoids needing hard-coded fields.
   * CreatureEditor handles shadows in a better way than the other scenes, such as the restaurant and overworld. Change the restaurant and overworld to use this design.
+    * Additionally, CreatureShadow could be rewritten to leverage RemoteTransform2D.
   * Pull 'BEGINNER_TUTORIAL_SCENARIO' constant somewhere common.
   * 'before_creature_arrived' and 'creature_arrived' signals should have less ambiguous names, perhaps 'dna_unloaded' and 'dna_loaded'
+  * Split nametag-panel.gd's "reposition next to a chat panel" logic out. It's only used for the chat window, but nametag-panel is used elsewhere.
+  * The same "if not Breadcrumb.trail" logic is performed in multiple places, and could be refactored somewhere common.
   * Your instructor's config shouldn't be in puzzle.gd, but in its own creature.json file
   * Alphabetize long lists in creature-loader.gd and creature.gd; having them in 'scene order' is unmaintainable
+  * Create a more extensible way of preferring 'good combos' for DNA stuff like nose/mouth. Currently it's just two if statements, but this could really grow out of hand.
+  * CreatureEditor currently distinguishes between 'initialize' and 'mutate' but this is unnecessary. It should just launch with a high mutagen value (100%) where the creatures are different.
   * Split CreatureVisuals.tscn somehow; it's getting very big (~5,000 lines.) Maybe we could have a scene just for the animations, or just for idle animations, or something like that.
   * Split 'rolling backup' logic into its own class? It could maybe have a callback method (_load_rolling_save) which it invokes, but this logic could be encapsulated.
   * 'movement_mode' is currently duplicated on FatPlayer, as well as on Creature. It shouldn't be in two places.
