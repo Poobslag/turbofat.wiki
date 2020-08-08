@@ -14,6 +14,7 @@ Significant refactorings get issues assigned to them (e.g [#110](https://github.
   * EyeZ0/EyeZ1/EmoteEyeZ0/EmoteEyeZ1 should have a common controller, maybe an "eyeManager" or "faceManager". This would make it so that animations could just have one track for "eyeManager.emote_eye_frame = 1" instead of needing four tracks for the four sprites. This also applies to NearArm/FarArm/EmoteArm.
   * Reorder methods in creature-visuals.gd (private methods are intermingled)
   * 'CreatureBody 'should reuse the new 'BodyShadows' script, which has much simpler editor integration and avoids needing hard-coded fields.
+  * CreatureEditor handles shadows in a better way than the other scenes, such as the restaurant and overworld. Change the restaurant and overworld to use this design.
   * Pull 'BEGINNER_TUTORIAL_SCENARIO' constant somewhere common.
   * 'before_creature_arrived' and 'creature_arrived' signals should have less ambiguous names, perhaps 'dna_unloaded' and 'dna_loaded'
   * Your instructor's config shouldn't be in puzzle.gd, but in its own creature.json file
