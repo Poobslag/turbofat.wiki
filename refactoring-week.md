@@ -17,6 +17,7 @@ Significant refactorings get issues assigned to them (e.g [#110](https://github.
   * CreatureEditor handles shadows in a better way than the other scenes, such as the restaurant and overworld. Change the restaurant and overworld to use this design.
     * Additionally, CreatureShadow could be rewritten to leverage RemoteTransform2D.
   * Pull 'BEGINNER_TUTORIAL_SCENARIO' constant somewhere common.
+  * Level editor can reuse CreatureEditor's "dialog backdrop" node
   * 'before_creature_arrived' and 'creature_arrived' signals should have less ambiguous names, perhaps 'dna_unloaded' and 'dna_loaded'
   * Split nametag-panel.gd's "reposition next to a chat panel" logic out. It's only used for the chat window, but nametag-panel is used elsewhere.
   * The same "if not Breadcrumb.trail" logic is performed in multiple places, and could be refactored somewhere common.
