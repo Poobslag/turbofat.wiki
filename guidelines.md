@@ -98,6 +98,8 @@ func from_json_dict(json: Dictionary) -> void:
 func to_json_dict() -> Dictionary:
 ```
 
+JSON keys should use `snake_case` to be consistent with Python conventions. (GDScript is similar to Python.)
+
 ### get_class() and is_class()
 
 In Godot 3.2.1, get_class() and is_class() do not return the class_name. Inject the following boilerplate as a workaround:
