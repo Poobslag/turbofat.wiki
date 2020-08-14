@@ -9,6 +9,7 @@ Significant refactorings get issues assigned to them (e.g [#110](https://github.
     * And, the IdleTimer.start_idle_animation_signal should only need to be hooked up once; not three times
   * Push MusicPlayer's checkpoints down into the tracks themselves.
   * Change node groups from kebab-case to snake_case
+  * Change other hyphens in custom json files; 'scenario-foo', "scenario-history", "start-level", "finish-condition", "success-condition"...
   * Refactor the AnimationPlayer so that it doesn't need to set the fatness attributes for 5-10 different nodes, which all just want their 'fatness' property set to a number 1-10. (HeadShadow, ArmShadow, etc)
   * Give '_before_creature_arrived', '_after_creature_arrived' signals better names. Maybe stuff like 'before_creature_loaded'
   * EyeZ0/EyeZ1/EmoteEyeZ0/EmoteEyeZ1 should have a common controller, maybe an "eyeManager" or "faceManager". This would make it so that animations could just have one track for "eyeManager.emote_eye_frame = 1" instead of needing four tracks for the four sprites. This also applies to NearArm/FarArm/EmoteArm.
