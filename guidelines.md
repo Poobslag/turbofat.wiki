@@ -86,6 +86,8 @@ Parameters:
 """
 ```
 
+Some properties are decorated with getters/setters but deliberately avoid assigning the property's value. In those cases, add a comment `# virtual property; value is only exposed through getters/setters` to avoid misleading developers who expect the property to hold a value.
+
 ### JSON data
 
 When using JSON dictionaries, data should be extracted with `json.get("foo", "default")`, not `json["foo"]` or `json.get("foo")` (unless null is an acceptable value.) Providing a sensible default means players won't get errors if the save format is changed slightly.
