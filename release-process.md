@@ -17,7 +17,7 @@ Zip the **Linux release** (the .x86_64 and .pck file; do not include the .gitkee
 
 ## Upload the files to GitHub
 
-Set the fields appropriately:
+Navigate to the [Turbo Fat releases page](https://github.com/Poobslag/turbofat/releases) and **Draft a new release**. Set the fields appropriately:
 
 | Field | Value |
 | - | - |
