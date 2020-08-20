@@ -191,6 +191,11 @@ PPPv -> PPv
  JJJpp ->    Jpp
 *** pp    ***Jpp
 
+    **        **
+   Lqq       Lqq
+ LLLqq ->    Lqq
+***  q    ***LLq
+
 VVV        VVV
 **Voo -> **Voo
 **Voo    **Voo
