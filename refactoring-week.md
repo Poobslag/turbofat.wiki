@@ -27,6 +27,8 @@ Significant refactorings get issues assigned to them (e.g [#110](https://github.
   * The same "if not Breadcrumb.trail" logic is performed in multiple places, and could be refactored somewhere common.
   * Your instructor's config shouldn't be in puzzle.gd, but in its own creature.json file
   * Alphabetize long lists in creature-loader.gd and creature.gd; having them in 'scene order' is unmaintainable
+  * Group up similar alleles: Cheek, Ear, Eye, Horn? Body_rgb, belly_rgb, cloth_rgb, hair_rgb? A lot of these are grouped in multiple places which results in repetitive changes every time we add a new one.
+  * creature-loader.gd has some repetitive logic for making similar calls to 2, 3, 20 body parts. It could be streamlined into a loop.
   * Create a more extensible way of preferring 'good combos' for DNA stuff like nose/mouth. Currently it's just two if statements, but this could really grow out of hand.
   * CreatureEditor currently distinguishes between 'initialize' and 'mutate' but this is unnecessary. It should just launch with a high mutagen value (100%) where the creatures are different.
   * Can collar just follow the head programatically? That way we can remove it from all the animations. It would also allow the collar to bounce as the head moves making things look more organic.
