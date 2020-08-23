@@ -29,6 +29,7 @@ Significant refactorings get issues assigned to them (e.g [#110](https://github.
   * Alphabetize long lists in creature-loader.gd and creature.gd; having them in 'scene order' is unmaintainable
   * Create a more extensible way of preferring 'good combos' for DNA stuff like nose/mouth. Currently it's just two if statements, but this could really grow out of hand.
   * CreatureEditor currently distinguishes between 'initialize' and 'mutate' but this is unnecessary. It should just launch with a high mutagen value (100%) where the creatures are different.
+  * Can collar just follow the head programatically? That way we can remove it from all the animations. It would also allow the collar to bounce as the head moves making things look more organic.
   * Instead of hard-coding '0.4' in all of the CreatureShadow scales, it could pull this value from the CreatureOutline.
   * Split CreatureVisuals.tscn somehow; it's getting very big (~5,000 lines.) Maybe we could have a scene just for the animations, or just for idle animations, or something like that.
   * Split 'rolling backup' logic into its own class? It could maybe have a callback method (_load_rolling_save) which it invokes, but this logic could be encapsulated.
