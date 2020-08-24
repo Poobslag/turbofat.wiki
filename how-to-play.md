@@ -60,7 +60,7 @@ OOJJ JOOL JTTT LLOO LTTT PPQQV UPPPV UQQQV
 OOJJ JOOL JJJT LLOO TTTT PQQQV UUVVV UUQQV
 ```
 
-Cake boxes score a lot of points, especially if you arrange them vertically. However because they require three pieces, they will disrupt your combo unless you plan for them.
+Cake boxes score a lot of points, especially if you arrange them horizontally. However because they require three pieces, they will disrupt your combo unless you plan for them.
 
 The bag randomizer will give you each piece once plus a random piece (JLOPQTUV + ?). Four of these cake boxes can be completed with one bag of pieces (JLO, PQV, PUV, QUV). Four of these cake boxes require two bags of pieces, or good luck with the random piece (JJO, JTT, LLO, LTT).
 
