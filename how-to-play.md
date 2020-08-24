@@ -31,10 +31,10 @@ Rotate the falling pieces and arrange them into lines to clear them. To earn mor
 | Box size (w x h) | Bonus per line | Total bonus |
 | -: | - | - |
 | 3 x 3 | +5 | +15 |
-| 4 x 3 | +10 | +30 |
-| 5 x 3 | +10 | +30 |
 | 3 x 4 | +10 | +40 |
 | 3 x 5 | +10 | +50 |
+| 4 x 3 | +20 | +60 |
+| 5 x 3 | +30 | +90 |
 
 Other sizes of rectangles, such as a 4x4 or 3x6, will not turn into a box or award bonus points. Rectangles must include fully intact pieces, if a piece is involved in a line clear it can no longer be included in a box.
 
