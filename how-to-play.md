@@ -201,6 +201,44 @@ VVV        VVV
 **Voo    **Voo
 ```
 
+## Horizontal cakes
+Horizontal cake boxes are worth more points than vertical ones. A 5x3 cake box earns you 30 points per row which is more than any combination of vertical boxes.
+
+There are good ways to start horizontal cake boxes and bad ways.
+
+Good PQV setup, starting with a V piece. This setup only requires two blocks to support the final piece, and provides three blocks of support to the box above it:
+```
+VVV    vvv     vvvQQ
+V   -> vPP  -> vppQQ
+V      vPPP    vpppQ
+**     **      **
+```
+
+Bad PQV setup, starting with a V piece. This setup requires four blocks to support the final piece, and only provides a single block of support:
+```
+V      vQQQ    vqqqP
+V   -> vQQ  -> vqqPP
+VVV    vvv     vvvPP
+****   ****    ****
+```
+
+Good LLO setup, starting with an L piece. This setup works even if there are only two blocks beneath the box, and allows additional boxes to be stacked above it:
+```
+  LL      ll    OOll
+   L ->   Ll -> OOll
+   L    LLLl    llll
+  **      **      **
+```
+
+Bad LLO setup, starting with an O piece. This setup requires three blocks to support the final piece, and additional boxes cannot be stacked until the first L piece is added.
+```
+         LLL    Llll
+  OO ->  Loo -> Lloo
+  OO      oo    LLoo
+ ***     ***     ***
+```
+
+
 ## Moving fast
 
 ### Flip
