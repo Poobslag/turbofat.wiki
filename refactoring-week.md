@@ -25,6 +25,7 @@ Significant refactorings get issues assigned to them (e.g [#110](https://github.
   * 'before_creature_arrived' and 'creature_arrived' signals should have less ambiguous names, perhaps 'dna_unloaded' and 'dna_loaded'
   * Split nametag-panel.gd's "reposition next to a chat panel" logic out. It's only used for the chat window, but nametag-panel is used elsewhere.
   * The same "if not Breadcrumb.trail" logic is performed in multiple places, and could be refactored somewhere common.
+  * CreatureLoader methods are out of order
   * Your instructor's config shouldn't be in puzzle.gd, but in its own creature.json file
   * Alphabetize long lists in creature-loader.gd and creature.gd; having them in 'scene order' is unmaintainable
   * Group up similar alleles: Cheek, Ear, Eye, Horn? Body_rgb, belly_rgb, cloth_rgb, hair_rgb? A lot of these are grouped in multiple places which results in repetitive changes every time we add a new one.
