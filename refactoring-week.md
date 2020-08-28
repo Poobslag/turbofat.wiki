@@ -36,6 +36,8 @@ Significant refactorings get issues assigned to them (e.g [#110](https://github.
   * Instead of hard-coding '0.4' in all of the CreatureShadow scales, it could pull this value from the CreatureOutline.
   * Split CreatureVisuals.tscn somehow; it's getting very big (~5,000 lines.) Maybe we could have a scene just for the animations, or just for idle animations, or something like that.
   * Split 'rolling backup' logic into its own class? It could maybe have a callback method (_load_rolling_save) which it invokes, but this logic could be encapsulated.
+  * Push CreatureVisuals animations into 'CreatureAnimations' child node. This would keep them together in the scene tree and allow us to remove the 'move_child' calls. We could also push some of the code for managing these animations out of CreatureVisuals and into this new script.
+  * 'BodyColors' could instead be something like 'Belly' or 'BellyColors', for consistency with the creature editor
   * 'movement_mode' is currently duplicated on FatPlayer, as well as on Creature. It shouldn't be in two places.
   * magic '0.4' number should be shared between `Creature/CreatureOutline/TextureRect` and `Creature/ChatIcon`
   * 'growing' and 'moving' should be states in a state machine for the creature to ensure they don't 'fight'. There's currently some logic in FatSpriteMover for preventing the animations from conflicting, but this logic is probably buggy and should be done a better way.
