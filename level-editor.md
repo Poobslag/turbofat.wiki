@@ -68,7 +68,7 @@ the player with the expectation of them getting 150 lines. That '150 lines' is t
 ## Ideas
 
   * **blocks-start:** `preset`
-  * **blocks-during:** Blocks/boxes which appear or disappear while the game is going on. `fill-columns-sss000sss`, `fill-columns-000sss000`, `dig-rows 8`, `clear-on-combo-break`
+  * **blocks-during:** Blocks/boxes which appear or disappear while the game is going on. ...stuff which fills empty rows from the top, or from the bottom. `fill-columns-sss000sss`, `fill-columns-000sss000`, `dig-rows 8`, `clear-on-combo-break`
   * **combo-break:** `snack-row`, `cake-row`, `seconds 60`
   * **level-ups:** Requirements to level up and make the game harder.
     * **level-ups.type:** `customers`, `pieces`, `score`
