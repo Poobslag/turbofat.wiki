@@ -4,11 +4,8 @@ Refactoring week occurs the week after a major milestone release. Milestone rele
 
 Significant refactorings get issues assigned to them (e.g [#110](https://github.com/Poobslag/turbofat/issues/110), [#60](https://github.com/Poobslag/turbofat/issues/60)) but smaller refactorings are important too. We don't generate issues for smaller refactorings but we collect them here where they can be reviewed during refactoring week. While the order isn't very important, especially fun/interesting/impactful refactorings should be at the top so they're worked first.
 
-  * Reorder methods in creature-visuals.gd, smooth-path.gd (private methods are intermingled)
   * creature-loader.gd has some repetitive logic for making similar calls to 2, 3, 20 body parts. It could be streamlined into a loop.
-  * 'before_creature_arrived' and 'creature_arrived' signals should have less ambiguous names, perhaps 'dna_unloaded' and 'dna_loaded'
   * Pull 'BEGINNER_TUTORIAL_SCENARIO' constant somewhere common.
-  * Refactor repetitive 'remove_child', 'add_child' code in `creature-visuals.gd`.
   * Change node groups from kebab-case to snake_case
   * Push MusicPlayer's checkpoints down into the tracks themselves.
   * Organize tests into folders, similar to how demos are organized.
