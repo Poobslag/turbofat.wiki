@@ -7,7 +7,6 @@ Significant refactorings get issues assigned to them (e.g [#110](https://github.
   * Pull 'BEGINNER_TUTORIAL_SCENARIO' constant somewhere common.
   * Change node groups from kebab-case to snake_case
   * Push MusicPlayer's checkpoints down into the tracks themselves.
-  * Organize tests into folders, similar to how demos are organized.
   * 'BodyColors' could instead be something like 'Belly' or 'BellyColors', for consistency with the creature editor
   * Group up similar alleles: Cheek, Ear, Eye, Horn? Body_rgb, belly_rgb, cloth_rgb, hair_rgb? A lot of these are grouped in multiple places which results in repetitive changes every time we add a new one.
 --------------------------------------------------------------------------------
