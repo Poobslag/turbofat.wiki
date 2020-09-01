@@ -4,12 +4,10 @@ Refactoring week occurs the week after a major milestone release. Milestone rele
 
 Significant refactorings get issues assigned to them (e.g [#110](https://github.com/Poobslag/turbofat/issues/110), [#60](https://github.com/Poobslag/turbofat/issues/60)) but smaller refactorings are important too. We don't generate issues for smaller refactorings but we collect them here where they can be reviewed during refactoring week. While the order isn't very important, especially fun/interesting/impactful refactorings should be at the top so they're worked first.
 
-  * creature-loader.gd has some repetitive logic for making similar calls to 2, 3, 20 body parts. It could be streamlined into a loop.
   * Pull 'BEGINNER_TUTORIAL_SCENARIO' constant somewhere common.
   * Change node groups from kebab-case to snake_case
   * Push MusicPlayer's checkpoints down into the tracks themselves.
   * Organize tests into folders, similar to how demos are organized.
-  * CreatureLoader methods are out of order
   * 'BodyColors' could instead be something like 'Belly' or 'BellyColors', for consistency with the creature editor
   * Group up similar alleles: Cheek, Ear, Eye, Horn? Body_rgb, belly_rgb, cloth_rgb, hair_rgb? A lot of these are grouped in multiple places which results in repetitive changes every time we add a new one.
 --------------------------------------------------------------------------------
@@ -20,7 +18,6 @@ Significant refactorings get issues assigned to them (e.g [#110](https://github.
   * CreatureEditor handles shadows in a better way than the other scenes, such as the restaurant and overworld. Change the restaurant and overworld to use this design.
     * Additionally, CreatureShadow could be rewritten to leverage RemoteTransform2D.
   * Split nametag-panel.gd's "reposition next to a chat panel" logic out. It's only used for the chat window, but nametag-panel is used elsewhere.
-  * Your instructor's config shouldn't be in puzzle.gd, but in its own creature.json file
 --------------------------------------------------------------------------------
   * Refactor the AnimationPlayer so that it doesn't need to set the fatness attributes for 5-10 different nodes, which all just want their 'fatness' property set to a number 1-10. (HeadShadow, ArmShadow, etc)
   * Split 'rolling backup' logic into its own class? It could maybe have a callback method (_load_rolling_save) which it invokes, but this logic could be encapsulated.
