@@ -4,7 +4,6 @@ Refactoring week occurs the week after a major milestone release. Milestone rele
 
 Significant refactorings get issues assigned to them (e.g [#110](https://github.com/Poobslag/turbofat/issues/110), [#60](https://github.com/Poobslag/turbofat/issues/60)) but smaller refactorings are important too. We don't generate issues for smaller refactorings but we collect them here where they can be reviewed during refactoring week. While the order isn't very important, especially fun/interesting/impactful refactorings should be at the top so they're worked first.
 
-  * Pull 'BEGINNER_TUTORIAL_SCENARIO' constant somewhere common.
   * 'BodyColors' could instead be something like 'Belly' or 'BellyColors', for consistency with the creature editor
   * Group up similar alleles: Cheek, Ear, Eye, Horn? Body_rgb, belly_rgb, cloth_rgb, hair_rgb? A lot of these are grouped in multiple places which results in repetitive changes every time we add a new one.
 --------------------------------------------------------------------------------
