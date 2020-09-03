@@ -5,10 +5,8 @@ Refactoring week occurs the week after a major milestone release. Milestone rele
 Significant refactorings get issues assigned to them (e.g [#110](https://github.com/Poobslag/turbofat/issues/110), [#60](https://github.com/Poobslag/turbofat/issues/60)) but smaller refactorings are important too. We don't generate issues for smaller refactorings but we collect them here where they can be reviewed during refactoring week. While the order isn't very important, especially fun/interesting/impactful refactorings should be at the top so they're worked first.
 
   * 'BodyColors' could instead be something like 'Belly' or 'BellyColors', for consistency with the creature editor
-  * Group up similar alleles: Cheek, Ear, Eye, Horn? Body_rgb, belly_rgb, cloth_rgb, hair_rgb? A lot of these are grouped in multiple places which results in repetitive changes every time we add a new one.
 --------------------------------------------------------------------------------
   * Can collar just follow the head programatically? That way we can remove it from all the animations. It would also allow the collar to bounce as the head moves making things look more organic.
-  * Create a more extensible way of preferring 'good combos' for DNA stuff like nose/mouth. Currently it's just two if statements, but this could really grow out of hand.
   * EyeZ0/EyeZ1/EmoteEyeZ0/EmoteEyeZ1 should have a common controller, maybe an "eyeManager" or "faceManager". This would make it so that animations could just have one track for "eyeManager.emote_eye_frame = 1" instead of needing four tracks for the four sprites. This also applies to NearArm/FarArm/EmoteArm.
   * Pretty much everything in OverworldUI is related to processing chat messages. This should probably be its own thing. This might also be a good time to rethink ChatHistory/ChatLibrary/etc and think if there's a more intuitive convention for this.
   * CreatureEditor handles shadows in a better way than the other scenes, such as the restaurant and overworld. Change the restaurant and overworld to use this design.
