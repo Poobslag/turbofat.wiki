@@ -100,7 +100,7 @@ func from_json_dict(json: Dictionary) -> void:
 func to_json_dict() -> Dictionary:
 ```
 
-JSON keys should use `snake_case` to be consistent with Python conventions. (GDScript is similar to Python.)
+JSON keys should use `snake_case` to be consistent with Python conventions. (GDScript is similar to Python.) JSON values can use whatever, but should prefer kebab case. (We cannot universally use snake case for JSON values, because many JSON values refer to filenames which adhere to GDQuest style guides.)
 
 ### get_class() and is_class()
 
