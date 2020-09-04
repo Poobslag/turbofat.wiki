@@ -11,7 +11,6 @@ Significant refactorings get issues assigned to them (e.g [#110](https://github.
 --------------------------------------------------------------------------------
   * Refactor the AnimationPlayer so that it doesn't need to set the fatness attributes for 5-10 different nodes, which all just want their 'fatness' property set to a number 1-10. (HeadShadow, ArmShadow, etc)
   * Split 'rolling backup' logic into its own class? It could maybe have a callback method (_load_rolling_save) which it invokes, but this logic could be encapsulated.
-  * Change other hyphens in custom json files; 'scenario-foo', "scenario-history", "start-level", "finish-condition", "success-condition"...
   * 'growing' and 'moving' should be states in a state machine for the creature to ensure they don't 'fight'. There's currently some logic in FatSpriteMover for preventing the animations from conflicting, but this logic is probably buggy and should be done a better way.
   * Instead of hard-coding '0.4' in all of the CreatureShadow scales, it could pull this value from the CreatureOutline. (magic '0.4' number should be shared between `Creature/CreatureOutline/TextureRect` and `Creature/ChatIcon`)
   * Maybe Creature should have the idea of, "what dialog should i have with you right now?" ...Right now this stuff is in ChatLibrary, but it could be in Creature instead.
