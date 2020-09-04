@@ -12,12 +12,10 @@ Significant refactorings get issues assigned to them (e.g [#110](https://github.
   * Refactor the AnimationPlayer so that it doesn't need to set the fatness attributes for 5-10 different nodes, which all just want their 'fatness' property set to a number 1-10. (HeadShadow, ArmShadow, etc)
   * Split 'rolling backup' logic into its own class? It could maybe have a callback method (_load_rolling_save) which it invokes, but this logic could be encapsulated.
   * Change other hyphens in custom json files; 'scenario-foo', "scenario-history", "start-level", "finish-condition", "success-condition"...
-  * The same "if not Breadcrumb.trail" logic is performed in multiple places, and could be refactored somewhere common.
   * 'growing' and 'moving' should be states in a state machine for the creature to ensure they don't 'fight'. There's currently some logic in FatSpriteMover for preventing the animations from conflicting, but this logic is probably buggy and should be done a better way.
   * Instead of hard-coding '0.4' in all of the CreatureShadow scales, it could pull this value from the CreatureOutline. (magic '0.4' number should be shared between `Creature/CreatureOutline/TextureRect` and `Creature/ChatIcon`)
   * Maybe Creature should have the idea of, "what dialog should i have with you right now?" ...Right now this stuff is in ChatLibrary, but it could be in Creature instead.
 --------------------------------------------------------------------------------
-  * CreatureEditor currently distinguishes between 'initialize' and 'mutate' but this is unnecessary. It should just launch with a high mutagen value (100%) where the creatures are different.
   * Push CreatureVisuals animations into 'CreatureAnimations' child node. This would keep them together in the scene tree and allow us to remove the 'move_child' calls. We could also push some of the code for managing these animations out of CreatureVisuals and into this new script.
   * ChatIcon shouldn't assign parent to chattable node group; this should be flipped where anything in the chattable node group is assigned a ChatIcon
   * Rewrite CreatureShadow to leverage RemoteTransform2D.
