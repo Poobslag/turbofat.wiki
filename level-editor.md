@@ -16,7 +16,7 @@ Pieces can be erased from the playfield with the right mouse button.
 
 ## Right panel: Save and load
 
-The top text field is the scenario name. This should be `kebab-case` and should match the scenario filename. It's never displayed to the user, but is used when storing save data.
+The top text field is the scenario name. This should be `snake_case` and should match the scenario filename. It's never displayed to the user, but is used when storing save data.
 
 The **Open File** button loads a scenario from the file system. The **Open Resource** button loads a scenario from the game's resource files. The **Save** button saves a scenario to the file system.
 
@@ -36,47 +36,48 @@ Scenarios are stored in json files which define things how you win, how you lose
 
 ## Current implementation
 
-  * **blocks-start:** Blocks/boxes which begin on the playfield. `tiles`
-  * **blocks-during:** Blocks/boxes which appear or disappear while the game is going on. `clear-on-top-out`
-  * **combo-break:** Things that disrupt the player's combo. `veg-row`
+  * **blocks_start:** Blocks/boxes which begin on the playfield. `tiles`
+  * **blocks_during:** Blocks/boxes which appear or disappear while the game is going on. `clear_on_top_out`
+  * **combo_break:** Things that disrupt the player's combo. `veg_row`
     * `pieces 0`, `pieces 1`, `pieces 999999`: Combo breaks if you drop this many pieces without continuing your combo. A value of '0' means you can't build combos. _(Default: pieces 2)_
-  * **finish-condition:** How the player finishes. When the player finishes, they can't play anymore, and the level just ends. It should be used for limits such as serving 5 customers or clearing 10 lines.
-    * **finish-condition.type:** `customers`, `lines`, `pieces`, `score`, `time-over`
-    * **finish-condition.value:** `5`, `60`, `1000`
-  * **level-ups:** Requirements to level up and make the game harder.
-    * **level-ups.type:** `lines`, `time-over`
-    * **level-ups.value:** `5`, `60`, `1000`
-    * **level-ups.level:** `1`, `A6`, `FB`
-  * **lose-condition:** How the player loses. For some scenarios, the player might lose in the middle of a level if they don't make enough blocks, or don't play quickly enough.
-    * `top-out 1`, `top-out 999999`: Player loses if they top out too many times. _(Default: top-out 3)_
-    * `finish-on-lose`: If the player loses, the 'finish' screen is shown and it is not recorded as a loss. Used for sandbox modes.
+  * **finish_condition:** How the player finishes. When the player finishes, they can't play anymore, and the level just ends. It should be used for limits such as serving 5 customers or clearing 10 lines.
+    * **finish_condition.type:** `customers`, `lines`, `pieces`, `score`, `time_over`
+    * **finish_condition.value:** `5`, `60`, `1000`
+  * **level_ups:** Requirements to level up and make the game harder.
+    * **level_ups.type:** `lines`, `time_over`
+    * **level_ups.value:** `5`, `60`, `1000`
+    * **level_ups.level:** `1`, `A6`, `FB`
+  * **lose_condition:** How the player loses. For some scenarios, the player might lose in the middle of a level if they don't make enough blocks, or don't play quickly enough.
+    * `top_out 1`, `top_out 999999`: Player loses if they top out too many times. _(Default: top_out 3)_
+    * `finish_on_lose`: If the player loses, the 'finish' screen is shown and it is not recorded as a loss. Used for sandbox modes.
   * **other:** Rules which are unique enough that it doesn't make sense to put them in their own groups.
-    * `tutorial`, `after-tutorial`
-    * `start-scenario ultra-normal`: When the scenario is started, a different scenario is swapped in instead. Used for tutorials.
-    * `no-clear-on-finish`: When finishing the level, don't do the usual final all-clear animation.
-  * **piece-types:** The selection of pieces provided to the player.
-    * `piece-j`, `piece-l`, `piece-o`: Pieces which provided during a scenario.
-    * `start-piece-j`, `start-piece-l`, `start-piece-o`: Pieces provided at the start of a scenario. If multiple pieces are specified, they're shuffled.
-  * **rank:** Tweaks to rank calculation. `box-factor`, `combo-factor`, `top-out-penalty`, `hide-results`, `success-bonus`, `unranked`
-  * **score:** Rules for scoring points. `veg-row 5`, `veg-row 15`, `snack-all 0`, `snack-all 1`, `cake-all 2`
-  * **start-level:** The speed level the player starts on. `0`, `A5`, `FA`
+    * `tutorial`, `after_tutorial`
+    * `start_scenario ultra_normal`: When the scenario is started, a different scenario is swapped in instead. Used for tutorials.
+    * `no_clear_on_finish`: When finishing the level, don't do the usual final all_clear animation.
+  * **piece_types:** The selection of pieces provided to the player.
+    * `piece_j`, `piece_l`, `piece_o`: Pieces which provided during a scenario.
+    * `start_piece_j`, `start_piece_l`, `start_piece_o`: Pieces provided at the start of a scenario. If multiple pieces are specified, they're shuffled.
+  * **rank:** Tweaks to rank calculation. `box_factor`, `combo_factor`, `top_out_penalty`, `hide_results`, `success_bonus`, `unranked`
+  * **score:** Rules for scoring points. `veg_row 5`, `veg_row 15`, `snack_all 0`, `snack_all 1`, `cake_all 2`
+  * **start_level:** The speed level the player starts on. `0`, `A5`, `FA`
 the player with the expectation of them getting 150 lines. That '150 lines' is the lenient value. `100`, `200`, `500`
-  * **success-condition:** How the player succeeds. When the player succeeds, there's a big fanfare and celebration, it should be used for accomplishments such as surviving 10 minutes or getting 1,000 points.
-    * **success-condition.type:** `customers`, `lines`, `pieces`, `score`, `time-under`
-    * **success-condition.value:** `5`, `60`, `1000`
-    * **success-condition.lenient-value:** A marathon mode might end when the player clears 1,000 lines, but we only grade 
+  * **success_condition:** How the player succeeds. When the player succeeds, there's a big fanfare and celebration, it should be used for accomplishments such as surviving 10 minutes or getting 1,000 points.
+    * **success_condition.type:** `customers`, `lines`, `pieces`, `score`, `time_under`
+    * **success_condition.value:** `5`, `60`, `1000`
+    * **success_condition.lenient_value:** A marathon mode might end when the player clears 1,000 lines, but we only grade 
 ## Ideas
 
-  * **blocks-start:** `preset`
-  * **blocks-during:** Blocks/boxes which appear or disappear while the game is going on. ...stuff which fills empty rows from the top, or from the bottom. `fill-columns-sss000sss`, `fill-columns-000sss000`, `dig-rows 8`, `clear-on-combo-break`
-  * **combo-break:** `snack-row`, `cake-row`, `seconds 60`
-  * **level-ups:** Requirements to level up and make the game harder.
-    * **level-ups.type:** `customers`, `pieces`, `score`
-  * **lose-condition:** `block-grade 50`, `combo-grade 70`, `speed-grade 80`
-  * **next-queue:** Behavior of the next queue. `untrust 10`, `untrust 50`, `double-l`, `nice-pair 80`
-  * **other:** `combo-start 10`, `blocks-visible-after-making-box`, `zwee-rotate-only`
-  * **piece-types:**
-    * Other quadrominos, `piece-i`, `piece-s`, `piece-z`
-    * Vegetable pieces, `veg-j`, `veg-o`, `veg-p`
-    * Tiny pieces, `tri-i`, `tri-l`, `di-i`
-  * **score:** `cake-jlo 50`
+  * **blocks_start:** `preset`
+  * **blocks_during:** Blocks/boxes which appear or disappear while the game is going on. ...stuff which fills empty rows from the top, or from the bottom. `fill_columns_sss000sss`, `fill_columns_000sss000`, `dig_rows 8`, `clear_on_combo_break`
+  * **combo_break:** `snack_row`, `cake_row`, `seconds 60`
+  * **level_ups:** Requirements to level up and make the game harder.
+    * **level_ups.type:** `customers`, `pieces`, `score`
+  * **lose_condition:** `block_grade 50`, `combo_grade 70`, `speed_grade 80`
+  * **next_queue:** Behavior of the next queue. `untrust 10`, `untrust 50`, `double_l`, `nice_pair 80`
+  * **other:** `combo_start 10`, `blocks_visible_after_making_box`, `zwee_rotate_only`
+  * **piece_types:**
+    * Other quadrominos, `piece_i`, `piece_s`, `piece_z`
+    * Vegetable pieces, `veg_j`, `veg_o`, `veg_p`
+    * Tiny pieces, `tri_i`, `tri_l`, `di_i`
+  * **score:** `cake_jlo 50`
+
