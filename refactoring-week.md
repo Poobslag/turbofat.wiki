@@ -4,7 +4,6 @@ Refactoring week occurs the week after a major milestone release. Milestone rele
 
 Significant refactorings get issues assigned to them (e.g [#110](https://github.com/Poobslag/turbofat/issues/110), [#60](https://github.com/Poobslag/turbofat/issues/60)) but smaller refactorings are important too. We don't generate issues for smaller refactorings but we collect them here where they can be reviewed during refactoring week. While the order isn't very important, especially fun/interesting/impactful refactorings should be at the top so they're worked first.
 
-  * Can collar just follow the head programatically? That way we can remove it from all the animations. It would also allow the collar to bounce as the head moves making things look more organic.
   * EyeZ0/EyeZ1/EmoteEyeZ0/EmoteEyeZ1 should have a common controller, maybe an "eyeManager" or "faceManager". This would make it so that animations could just have one track for "eyeManager.emote_eye_frame = 1" instead of needing four tracks for the four sprites. This also applies to NearArm/FarArm/EmoteArm.
   * Pretty much everything in OverworldUI is related to processing chat messages. This should probably be its own thing. This might also be a good time to rethink ChatHistory/ChatLibrary/etc and think if there's a more intuitive convention for this.
 --------------------------------------------------------------------------------
@@ -15,3 +14,4 @@ Significant refactorings get issues assigned to them (e.g [#110](https://github.
   * Push CreatureVisuals animations into 'CreatureAnimations' child node. This would keep them together in the scene tree and allow us to remove the 'move_child' calls. We could also push some of the code for managing these animations out of CreatureVisuals and into this new script.
   * ChatIcon shouldn't assign parent to chattable node group; this should be flipped where anything in the chattable node group is assigned a ChatIcon
   * Rewrite CreatureShadow to leverage RemoteTransform2D.
+  * ~~Can collar just follow the head programatically? That way we can remove it from all the animations. It would also allow the collar to bounce as the head moves making things look more organic.~~ (this could work sometimes when facing forward, but not when facing backwards.)
