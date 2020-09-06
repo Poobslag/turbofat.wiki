@@ -4,7 +4,6 @@ Refactoring week occurs the week after a major milestone release. Milestone rele
 
 Significant refactorings get issues assigned to them (e.g [#110](https://github.com/Poobslag/turbofat/issues/110), [#60](https://github.com/Poobslag/turbofat/issues/60)) but smaller refactorings are important too. We don't generate issues for smaller refactorings but we collect them here where they can be reviewed during refactoring week. While the order isn't very important, especially fun/interesting/impactful refactorings should be at the top so they're worked first.
 
-  * Split 'rolling backup' logic into its own class? It could maybe have a callback method (_load_rolling_save) which it invokes, but this logic could be encapsulated.
   * 'growing' and 'moving' should be states in a state machine for the creature to ensure they don't 'fight'. There's currently some logic in FatSpriteMover for preventing the animations from conflicting, but this logic is probably buggy and should be done a better way.
   * Maybe Creature should have the idea of, "what dialog should i have with you right now?" ...Right now this stuff is in ChatLibrary, but it could be in Creature instead.
 --------------------------------------------------------------------------------
