@@ -104,7 +104,9 @@ Clearing two or more lines sequentially forms a combo which scores you bonus poi
 | 7 | +15 | 45 |
 | 8 | +15 | 60 |
 | 9 | +20 | 80 |
-| 10+ | +20 | 100+ |
+| 10 | +20 | 100 |
+| 11 | +20 | 120 |
+| 12+ | +20 | 140+ |
 
 There are no special bonus points for clearing multiple lines at once, but each line counts towards your combo and awards bonus points in that way. For example, clearing 2 lines simultaneously and then 3 lines simultaneously earns you 20 bonus points, which is the same which you earn from clearing 5 lines sequentially (+0, +0, +5, +5, +10).
 
