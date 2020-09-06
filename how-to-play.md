@@ -2,7 +2,7 @@
 
 Rotate the falling pieces and arrange them into lines to clear them. To earn more money, arrange your pieces into 3x3, 3x4 and 3x5 boxes. The more of these boxes you make, the more money you'll get. See the later sections on **Boxes** for more details.
 
-Another way to earn more money is to clear a lot of lines in a row. It doesn't have to be at the same time. Making boxes also keeps your combo going. See the later section on **Combos** for more details.
+Another way to earn more money is to clear a lot of lines one after the other, which builds a combo. Making boxes also keeps your combo going. See the later section on **Combos** for more details.
 
 <kbd>Down</kbd> lowers a piece, but can also squish pieces through obstructions in the playfield. See the later section on **Squish Moves** for more details.
 
