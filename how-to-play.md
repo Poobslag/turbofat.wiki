@@ -50,6 +50,8 @@ JPP LLQ VVV TUU
 
 Snack boxes don't score as many points as cake boxes, but they're easy to make. This makes them useful for continuing combos.
 
+Snack boxes always use two pieces of the same color, which makes them easy to spot in your next queue.
+
 ### Cake Boxes
 
 There are eight ways to make cake boxes:
