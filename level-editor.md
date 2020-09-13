@@ -57,7 +57,7 @@ Scenarios are stored in json files which define things how you win, how you lose
   * **piece_types:** The selection of pieces provided to the player.
     * `piece_j`, `piece_l`, `piece_o`: Pieces which provided during a scenario.
     * `start_piece_j`, `start_piece_l`, `start_piece_o`: Pieces provided at the start of a scenario. If multiple pieces are specified, they're shuffled.
-  * **rank:** Tweaks to rank calculation. `box_factor`, `combo_factor`, `top_out_penalty`, `hide_results`, `success_bonus`, `unranked`
+  * **rank:** Tweaks to rank calculation. `box_factor`, `combo_factor`, `customer_combo`, `hide_results`, `leftover_lines`, `top_out_penalty`, `success_bonus`, `unranked`
   * **score:** Rules for scoring points. `veg_row 5`, `veg_row 15`, `snack_all 0`, `snack_all 1`, `cake_all 2`
   * **start_level:** The speed level the player starts on. `0`, `A5`, `FA`
 the player with the expectation of them getting 150 lines. That '150 lines' is the lenient value. `100`, `200`, `500`
