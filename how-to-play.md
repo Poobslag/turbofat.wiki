@@ -259,7 +259,14 @@ Bad LLO setup, starting with an O piece. This setup requires three blocks to sup
 ## Moving fast
 
 ### Flip
-Press <kbd>Z</kbd> and <kbd>X</kbd> simultaneously to flip a piece. This can even be used in narrow corridors when the piece would normally be unable to rotate.
+Press <kbd>Z</kbd> and <kbd>X</kbd> simultaneously to flip a piece. This can even be used in narrow corridors when the piece would normally be unable to rotate, or to perform unusual spin moves:
+
+```
+   ***       ***
+  LL** ->    L**
+ * L**     * L**
+***L *    ***LL*
+```
 
 ### Instant das
 Holding <kbd>Left</kbd> or <kbd>Right</kbd> when a piece spawns will immediately spawn the piece on the left or right side of the playfield. The piece doesn't even move there, it just appears there, so you can do this if you're about to die or if there are blocks in the way.
