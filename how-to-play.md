@@ -208,7 +208,7 @@ VVV        VVV
 ## Horizontal cakes
 Horizontal cake boxes are worth more points than vertical ones. A 5x3 cake box earns you 30 points per row which is more than any combination of vertical boxes.
 
-There are good ways to start horizontal cake boxes and bad ways.
+VPU and VQU boxes are great horizontal cake boxes. If you start with the V box pointy-side up, it can be built on top of anything, the next box in the stack can be started right away, and you can even drop the U out-of-order in rare circumstances. But in general, there are good ways to start horizontal cake boxes and bad ways.
 
 Good PQV setup, starting with a V piece. This setup only requires two blocks to support the final piece, and provides three blocks of support to the box above it:
 ```
