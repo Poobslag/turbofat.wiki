@@ -165,19 +165,6 @@ Pressing <kbd>Shift</kbd> and <kbd>Down</kbd> at the same time will combine a ha
 * uu   *Tuu
 ```
 
-## Squish into rotate
-Combine squish moves and spin moves to complete blocks quickly and stylishly.
-
-```
-PPP   (squish!)
- PP     
- uuu     uuu    uuu
- u u     u u    uPu
-   v -> PPPv -> PPv
-   v     PPv    PPv
- vvv     vvv    vvv
-```
-
 ## Meet spins
 Pieces can be rotated in tight spaces. This is helpful to make boxes or move
 pieces around the playfield. Here are a few, experiment to find more of your
@@ -205,8 +192,34 @@ VVV        VVV
 **Voo    **Voo
 ```
 
+## Vertical Cakes
+If you're at the stage where you're just getting snack cakes, vertical cakes are a convenient way to double your box points. You can get two vertical cakes going side by side for +20 points. However, you can't stack on of incomplete vertical cakes without some advanced techniques.
+
+To stack on top of a UPV cake, you want to build the UV pieces first, and squish the P piece in:
+
+```
+PPP   (squish!)
+ PP     
+ uuu     uuu    uuu
+ u u     u u    uPu
+   v -> PPPv -> PPv
+   v     PPv    PPv
+ vvv     vvv    vvv
+```
+
+To stack on top of a JLO cake, you want to build the JL pieces first, and squish-slide the O piece in:
+
+```
+ OO    (squish!)
+ OO
+  jjj      jjj    jjj
+    j ->  OO j -> OOj
+    l     OO l    OOl
+  lll      lll    lll
+```
+
 ## Horizontal cakes
-Horizontal cake boxes are worth more points than vertical ones. A 5x3 cake box earns you 30 points per row which is more than any combination of vertical boxes.
+Horizontal cake boxes are worth more points than vertical ones. A 5x3 cake box earns you 30 points per row which is more than any combination of vertical boxes. The unholy bifecta of a 5x3 cake alongside a 4x3 cake earns 50 points per row, but there's a special place for chefs perverse enough to attempt that, and it's not at the top of a leaderboard.
 
 VPU and VQU boxes are great horizontal cake boxes. If you start with the V box pointy-side up, it can be built on top of anything, the next box in the stack can be started right away, and you can even drop the U out-of-order in rare circumstances. But in general, there are good ways to start horizontal cake boxes and bad ways.
 
