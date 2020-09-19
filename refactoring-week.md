@@ -8,3 +8,5 @@ Significant refactorings get issues assigned to them (e.g [#110](https://github.
   * Improve Piece Queue logic to precalculate valid piece arrangements. This would allow us to remove the "try 48 times and then give up" logic -- we could 1,000+ piece arrangements and cycle between them at runtime.
   * Our code alternates between 'level' and 'scenario' randomly, which is confusing. Maybe we could change 'level' to 'speed' or 'piece-speed', and 'scenario' to 'level'.
   * 'CreatureQueue' could be its own thing, instead of piggybacking on Global.
+  * Push 'refresh_customer_name', 'refresh_player_name' in RestaurantView down into nametag nodes to keep the top-level scene script smaller
+  * Reuse logic between CreatureEditor and CreatureLoader.random_def()
