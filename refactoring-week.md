@@ -10,3 +10,4 @@ Significant refactorings get issues assigned to them (e.g [#110](https://github.
   * 'CreatureQueue' could be its own thing, instead of piggybacking on Global.
   * Push 'refresh_customer_name', 'refresh_player_name' in RestaurantView down into nametag nodes to keep the top-level scene script smaller
   * Reuse logic between CreatureEditor and CreatureLoader.random_def()
+  * CreatureDef should store 'min_fatness', not 'fatness'. CreatureEditor should write 'min_fatness' too.
