@@ -7,6 +7,8 @@ Run the `generate_export_presets.sh` shell script to update the version number.
 
 Run the `tests.tscn` scene to verify all of the tests pass. Most importantly, the backwards compatibility tests for save data, but the other tests are important too.
 
+Apply any community monster updates.
+
 ## Building the artifacts
 
 In the Export Presets Dialog select Export All -> Release
