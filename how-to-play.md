@@ -16,6 +16,7 @@ Another way to earn more money is to clear a lot of lines one after the other, w
 ### Walking around
   * <kbd>Up</kbd>, <kbd>Down</kbd>, <kbd>Left</kbd> or <kbd>Right</kbd> moves your character.
   * <kbd>Z</kbd> talks to other characters.
+  * <kbd>Tab</kbd> brings up a level select.
   * <kbd>Shift</kbd> rewinds dialog.
 
 <kbd>Esc</kbd> quits the game.
