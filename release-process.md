@@ -36,6 +36,17 @@ Monthly releases are less frequent and involve some extra steps.
 
   * Create a development diary for YouTube.
     * When uploading the video, make sure to set its keywords: `Godot, Turbo Fat, Gamedev`
+    * Make sure to link to the itch.io, Github and Discord in the video description.
+
+    ```
+    Turbo Fat is an open-source game made with Godot. It is available for free on itch.io and GitHub.
+    
+    itch.io: https://poobslag.itch.io/turbo-fat
+    GitHub: https://github.com/Poobslag/turbofat
+    Twitter: https://twitter.com/poobslag/
+    Discord: https://discord.gg/yU6aurT
+    ```
+
     * Make the video easier to find:
       * Add the video to the 'Turbo Fat Development Diary' playlist
       * Post Youtube link to Twitter, Discord
