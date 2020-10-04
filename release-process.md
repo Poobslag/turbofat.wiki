@@ -3,11 +3,11 @@ It would be nice to automate more of this. But, we don't want to waste time auto
 # Weekly Releases
 ## Before releasing
 
-Run the `generate_export_presets.sh` shell script to update the version number.
-
 Run the `tests.tscn` scene to verify all of the tests pass. Most importantly, the backwards compatibility tests for save data, but the other tests are important too.
 
 Apply any community monster updates.
+
+Run the `generate_export_presets.sh` shell script to update the version number.
 
 ## Building the artifacts
 
