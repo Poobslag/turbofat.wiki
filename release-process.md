@@ -7,7 +7,7 @@ Run the `tests.tscn` scene to verify all of the tests pass. Most importantly, th
 
 Apply any community monster updates.
 
-Run the `generate_export_presets.sh` shell script to update the version number.
+Quit the Godot editor, and run the `generate_export_presets.sh` shell script to update the version number.
 
 ## Building the artifacts
 
