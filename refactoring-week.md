@@ -8,6 +8,8 @@ Significant refactorings get issues assigned to them (e.g [#110](https://github.
   * Improve Piece Queue logic to precalculate valid piece arrangements. This would allow us to remove the "try 48 times and then give up" logic -- we could 1,000+ piece arrangements and cycle between them at runtime.
   * 'CreatureQueue' could be its own thing, instead of piggybacking on Global.
   * Push 'refresh_customer_name', 'refresh_player_name' in RestaurantView down into nametag nodes to keep the top-level scene script smaller
+  * Maybe all 'after_piece_written' signals could go through PuzzleScore? They're currently in two places. Maybe that makes sense but maybe not.
+  * The 'LoseCondition' logic could use a milestone, perhaps -- that way you could have levels with strange criteria like "Earn $500 in fewer than 50 pieces." Those kinds of levels might not be interesting, since they're functionally identical to "Earn as much money as you can in fewer than 50 pieces," just with an arbitrary rank cutoff. So maybe not.
   * Reuse logic between CreatureEditor and CreatureLoader.random_def()
   * CreatureDef should store 'min_fatness', not 'fatness'. CreatureEditor should write 'min_fatness' too.
   * Remove redundant 'how to render hard locked worlds' logic. These used to be selectable in the level select menu, but they're not selectable anymore.
