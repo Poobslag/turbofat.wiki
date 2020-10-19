@@ -13,3 +13,5 @@ Significant refactorings get issues assigned to them (e.g [#110](https://github.
   * Reuse logic between CreatureEditor and CreatureLoader.random_def()
   * CreatureDef should store 'min_fatness', not 'fatness'. CreatureEditor should write 'min_fatness' too.
   * Remove redundant 'how to render hard locked worlds' logic. These used to be selectable in the level select menu, but they're not selectable anymore.
+  * OtherRules field order could be more predictable; maybe alphabetical (as well as other rules scripts)
+  * Tutorials should reset combo on section clear; then we can remove the 'combo clearing' property of the levels.
