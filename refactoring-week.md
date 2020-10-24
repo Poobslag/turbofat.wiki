@@ -16,3 +16,4 @@ Significant refactorings get issues assigned to them (e.g [#110](https://github.
   * OtherRules field order could be more predictable; maybe alphabetical (as well as other rules scripts)
   * Tutorials should reset combo on section clear; then we can remove the 'combo clearing' property of the levels.
   * DnaLoader is emitting a signal on CreatureVisuals which is unusual.
+  * .ogg file names and node names should reflect song titles. They don't have to be one-to-one but it should at least be similar (247-beats.ogg)
