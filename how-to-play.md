@@ -256,6 +256,37 @@ Bad LLO setup, starting with an O piece. This setup requires three blocks to sup
  ***     ***     ***
 ```
 
+## Cursed shapes
+
+Squish moves and spin moves help a lot, but there are some empty gaps which can't be filled no matter what. You should avoid making shapes like this.
+
+```
+***   ***
+**    **
+*  *  ** *
+****  ****
+```
+
+The zigzag shape on the left can't be filled. The shape on the right can be filled with a U piece or L piece, it's not as bad.
+
+```
+* **  ****
+* **  ****
+* **  *
+****  ****
+```
+
+There are no line pieces in Turbo Fat. Any wells deeper than two rows cannot be filled with any piece. The same is true for any horizontal holes more than 3 blocks deep.
+
+```
+***   ***
+**    **
+**    ** *
+*  *  *  *
+****  ****
+```
+
+Surprisingly, neither of these shapes is cursed, and both can be completed with a J piece. The left can be completed using a conventional spin move, while the right requires a special technique where you press <kbd>Z</kbd> and <kbd>X</kbd> simultaneously to flip a piece.
 
 ## Moving fast
 
