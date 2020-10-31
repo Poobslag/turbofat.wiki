@@ -43,6 +43,7 @@ Scenarios are stored in json files which define things how you win, how you lose
   * **finish_condition:** How the player finishes. When the player finishes, they can't play anymore, and the level just ends. It should be used for limits such as serving 5 customers or clearing 10 lines.
     * **finish_condition.type:** `customers`, `lines`, `pieces`, `score`, `time_over`
     * **finish_condition.value:** `5`, `60`, `1000`
+  * **input_replay:** A set of computer-controlled piece inputs. This is used to steer pieces around during tutorials, and will prevent the player from controlling the piece.
   * **speed_ups:** Requirements to speed up and make the game harder.
     * **speed_ups.type:** `lines`, `time_over`
     * **speed_ups.value:** `5`, `60`, `1000`
@@ -54,7 +55,9 @@ Scenarios are stored in json files which define things how you win, how you lose
     * `tutorial`, `after_tutorial`
     * `start_scenario ultra_normal`: When the scenario is started, a different scenario is swapped in instead. Used for tutorials.
     * `no_clear_on_finish`: When finishing the level, don't do the usual final all_clear animation.
+    * `enhance_combo_fx`: Makes the combo visuals more noticable. Used in combo-centric tutorials so that the player can more easily tell when they need to maintain a combo.
   * **piece_types:** The selection of pieces provided to the player.
+    * `ordered_start`: If true, the start pieces always appear in the same order instead of being shuffled.
     * `piece_j`, `piece_l`, `piece_o`: Pieces which provided during a scenario.
     * `start_piece_j`, `start_piece_l`, `start_piece_o`: Pieces provided at the start of a scenario. If multiple pieces are specified, they're shuffled.
   * **rank:** Tweaks to rank calculation. `box_factor`, `combo_factor`, `customer_combo`, `hide_results`, `leftover_lines`, `top_out_penalty`, `success_bonus`, `unranked`
