@@ -62,7 +62,7 @@ Monthly releases are less frequent and involve some extra steps.
 Milestone releases are less frequent and involve some extra steps.
 
   * Before the release, try out the game on different target platforms.
-  * Perform a 'Monthly Release', as described above.
+  * Perform a 'Monthly Release', as described above. Use a round version number like 'v0.1100'
   * Update the screenshots in the `/img` folder.
   * Update the screenshots on itch.io.
   * Back up the code and resources to google drive.
