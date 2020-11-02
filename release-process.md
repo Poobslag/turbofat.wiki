@@ -32,6 +32,8 @@ Set the fields appropriately:
 | Release title | ?.???? |
 | Description | A few paragraphs about what changed in this release |
 
+Announce the release on Discord.
+
 # Monthly Releases
 
 Monthly releases are less frequent and involve some extra steps.
@@ -56,6 +58,8 @@ Monthly releases are less frequent and involve some extra steps.
   * Perform a 'Weekly Release', as described above.
   * Rename the **HTML5 release** html file to `index.html`. Zip the release into a file called `turbofat-html5-v0.????.zip`, using the appropriate version number.
   * Upload the Windows, Linux, Mac/OSX, Android and HTML5 releases to itch.io.
+
+Announce the release on Discord and Twitter.
 
 # Milestone Releases
 
