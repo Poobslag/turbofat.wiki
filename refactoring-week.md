@@ -4,5 +4,4 @@ Refactoring week occurs the week after a major milestone release. Milestone rele
 
 Significant refactorings get issues assigned to them (e.g [#110](https://github.com/Poobslag/turbofat/issues/110), [#60](https://github.com/Poobslag/turbofat/issues/60)) but smaller refactorings are important too. We don't generate issues for smaller refactorings but we collect them here where they can be reviewed during refactoring week. While the order isn't very important, especially fun/interesting/impactful refactorings should be at the top so they're worked first.
 
- * Reuse logic between CreatureEditor and CreatureLoader.random_def()
- * The 'LoseCondition' logic could use a milestone, perhaps -- that way you could have levels with strange criteria like "Earn $500 in fewer than 50 pieces." Those kinds of levels might not be interesting, since they're functionally identical to "Earn as much money as you can in fewer than 50 pieces," just with an arbitrary rank cutoff. So maybe not.
+_(The backlog is empty! Good job.)_
