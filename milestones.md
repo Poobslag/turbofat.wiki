@@ -69,10 +69,10 @@ We'll hire some streamers on Twitch to try out our game on stream and provide fe
 
 ## Other stuff to build a community
 
-  - Website (turbo-fat.com? poobslag.com/turbofat? aporter.org/turbofat?)
-  - Mailing list
-  - Subreddit
-  - Facebook
-  - Twitter
-  - Discord
+  - Subreddit - https://github.com/Poobslag/turbofat/
+  - Twitter - https://twitter.com/poobslag
+  - Discord - https://discord.com/invite/yU6aurT
+  - Facebook?
+  - Mailing list?
+  - Website? (turbo-fat.com? poobslag.com/turbofat? aporter.org/turbofat?)
   - Trailer (post on youtube, elsewhere? hire video editor from fiverr.com?)
