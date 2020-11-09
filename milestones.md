@@ -26,6 +26,24 @@ Later milestones represent steps necessary to truly call the game "complete" and
 
 **(v1.00) 1.0, November 2021:** Additional bugfixes, refactoring, performance improvements, polish, improved assets, improved dialog, additional music. Building/interacting with community, adding requested 'nice to have' features.
 
+## Current milestone (v0.31)
+
+### Goals:
+
+  * [Stories for Milestone v0.31](https://github.com/Poobslag/turbofat/milestone/6)
+
+### Stretch goals:
+
+  * [Add one 'fully fleshed out character' #421](https://github.com/Poobslag/turbofat/issues/421)
+  * [Allow player to customize keyboard controls in-game #35](https://github.com/Poobslag/turbofat/issues/35)
+  * [Add mouse controls for overworld #143](https://github.com/Poobslag/turbofat/issues/143)
+  * [Add support for another language, such as Spanish #372](https://github.com/Poobslag/turbofat/issues/372)
+  * [Leverage tracery (or something similar) for generated dialog #407](https://github.com/Poobslag/turbofat/issues/407)
+  * [More interesting levels for Merrymellow Marsh #722](https://github.com/Poobslag/turbofat/issues/722)
+  * Maybe a little epilogue which you can play later
+  * Flesh out some random characters without levels
+  * Flesh out some random characters with levels
+
 # Community milestones
 
 A community can't develop around a game that doesn't exist, so the first priority is getting the game to a playable state. But once that's established, we need to be proactive about getting people interested in the game.
