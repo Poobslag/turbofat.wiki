@@ -12,7 +12,7 @@ Another way to earn more money is to clear a lot of lines one after the other, w
   * <kbd>Left</kbd> or <kbd>Right</kbd> moves your piece.
   * <kbd>Z</kbd> or <kbd>X</kbd> rotates your piece.
   * <kbd>Down</kbd> lowers your piece.
-  * <kbd>Up</kbd> or <kbd>Shift</kbd> drops your piece immediately.
+  * <kbd>Space</kbd>, <kbd>Up</kbd> or <kbd>Shift</kbd> drops your piece immediately.
 ### Walking around
   * <kbd>Up</kbd>, <kbd>Down</kbd>, <kbd>Left</kbd> or <kbd>Right</kbd> moves your character.
   * <kbd>Z</kbd> talks to other characters.
