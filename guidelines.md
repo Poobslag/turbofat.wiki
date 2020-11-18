@@ -52,7 +52,7 @@ Setters follow the convention `func set_foo(new_foo: Type) -> void`.
 
 Packed scenes follow the convention `export (PackedScene) var FooScene`, using upper-case and the suffix of 'Scene'.
 
-Node groups use `snake_case`.
+Node groups are pluralized with snake case, such as `chat_choices` or `level_select_buttons`.
 
 For enums, lists and dictionaries with two or more rows, include a trailing comma to avoid syntax errors when adding new elements.
 
