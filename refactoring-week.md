@@ -6,3 +6,10 @@ Significant refactorings get issues assigned to them (e.g [#110](https://github.
 
   * The settings menu defines a custom TabContainer UI; can this be extracted into a theme?
   * Shaders alternate between camelCase and snake_case. We should be consistent
+  * Overworld tiles have a lot of unnecessary whitespace; squish them a bit.
+  * Overworld corner map's 'connected logic' differs from the logic in Connect.gd, and uses different enums. These enums seem redundant.o
+  * Overworld's ScrewportTexRect stuff results in the overworld looking disjointed and out of scale unless you're in-game. Can we take some steps to make this more editor friendly? Maybe with a ViewportContainer, like in CreatureVisuals?
+  * Remove unused Kenney assets (pngs, license info)
+  * Remove pathing logic for Kenney assets
+  * isometric-goo.shader uses different perlin noise from the rest of the game. Can we make it use a noise texture and still look OK?
+  * Can we make the 'creature shadow' logic similar to the other shadow logic?
