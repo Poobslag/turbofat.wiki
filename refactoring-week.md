@@ -13,3 +13,4 @@ Significant refactorings get issues assigned to them (e.g [#110](https://github.
   * Remove pathing logic for Kenney assets
   * isometric-goo.shader uses different perlin noise from the rest of the game. Can we make it use a noise texture and still look OK?
   * Can we make the 'creature shadow' logic similar to the other shadow logic?
+  * Document coding practice of 'child signals should be hooked up in code'
