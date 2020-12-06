@@ -14,3 +14,4 @@ Significant refactorings get issues assigned to them (e.g [#110](https://github.
   * isometric-goo.shader uses different perlin noise from the rest of the game. Can we make it use a noise texture and still look OK?
   * Can we make the 'creature shadow' logic similar to the other shadow logic?
   * Document coding practice of 'child signals should be hooked up in code'
+  * Our 'how long ago did we have this conversation' logic might be cleaner if we used 99999999 instead of -1 for conversations we've never had
