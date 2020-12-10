@@ -15,3 +15,4 @@ Significant refactorings get issues assigned to them (e.g [#110](https://github.
   * Can we make the 'creature shadow' logic similar to the other shadow logic?
   * Document coding practice of 'child signals should be hooked up in code'
   * Our 'how long ago did we have this conversation' logic might be cleaner if we used 99999999 instead of -1 for conversations we've never had
+  * `load_chat_events_for_creature(creature: Creature, level_num: int = -1)` is error prone; a lot of the code references a `level_num` which is different from the parameter passed in.
