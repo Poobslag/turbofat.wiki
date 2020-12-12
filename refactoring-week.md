@@ -18,3 +18,4 @@ Significant refactorings get issues assigned to them (e.g [#110](https://github.
   * `load_chat_events_for_creature(creature: Creature, level_num: int = -1)` is error prone; a lot of the code references a `level_num` which is different from the parameter passed in.
   * BubbleType's frames/enums currently have an arbitrary order. Perhaps there's a logical ordering; most important to least important, or we can at least keep them in sync.
   * ChatLibrary's 'chat_icon_for_creature' and 'load_chat_events_for_creature' have some parallel logic. Maybe this can be refactored to avoid bugs where one is changed, and the other stays the same.
+  * ChattableManager.get_focused() should be get_focused_chattable.
