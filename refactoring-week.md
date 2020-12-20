@@ -19,3 +19,7 @@ Significant refactorings get issues assigned to them (e.g [#110](https://github.
   * BubbleType's frames/enums currently have an arbitrary order. Perhaps there's a logical ordering; most important to least important, or we can at least keep them in sync.
   * ChatLibrary's 'chat_icon_for_creature' and 'load_chat_events_for_creature' have some parallel logic. Maybe this can be refactored to avoid bugs where one is changed, and the other stays the same.
   * ChattableManager.get_focused() should be get_focused_chattable.
+  * Reuse common nodes between OverworldIndoors, Overworld
+  * Remove 'grass tufts' logic and resource: GrassTuft.tscn, grass-tufts.gd, grass-tuft.png
+  * Indoor scene files like the 'wood pillar' scene should be separated from outdoor files like 'tree'
+  * Extract a 'seating area' scene for OverworldIndoors, with two chairs and a table
