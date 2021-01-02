@@ -23,3 +23,7 @@ Significant refactorings get issues assigned to them (e.g [#110](https://github.
   * Remove 'grass tufts' logic and resource: GrassTuft.tscn, grass-tufts.gd, grass-tuft.png
   * Indoor scene files like the 'wood pillar' scene should be separated from outdoor files like 'tree'
   * Extract a 'seating area' scene for OverworldIndoors, with two chairs and a table
+  * Reuse common nodes between OverworldIndoors, Overworld
+  * Remove 'grass tufts' logic and resource: GrassTuft.tscn, grass-tufts.gd, grass-tuft.png
+  * Seat and Stool scenes seem redundant
+  * Change 'instructor' to 'sensei' throughout code
