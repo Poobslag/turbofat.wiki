@@ -14,37 +14,29 @@ Later milestones represent steps necessary to truly call the game "complete" and
 
 ✅ **(v0.11) Feature complete scenarios and HTML5 pre-alpha, November 2020:** Player can choose from a series of levels featuring unique intro/outro dialog, cutscenes, and gameplay mechanics. Players can now experience most of the different parts which will be in the final game. This includes the first implementation of a progression gate: earn enough money and unlock new levels with different, harder customers. An HTML5 pre-alpha (on itch.io, newgrounds) shows off all of this functionality, including a way to jump into the gameplay quickly (practice mode?). Development of other communities depending on v0.09's reception (Website? Mailing list? Subreddit? Facebook?)
 
-**(v0.31) World building, January 2021:** Further flesh out the overworld and environment. Player can enter/exit a building, and the overworld/indoor areas look similar to what they might look like in the final game, with polished sprites and environmental assets.
+**(v0.21) World building, January 2021:** Further flesh out the overworld and environment. Player can enter/exit a building, and the overworld/indoor areas look similar to what they might look like in the final game, with polished sprites and environmental assets.
 
-**(v0.33) First progression gate, January 2021:** First draft of a completed progression gate, complete with an overworld, environment, cutscenes, characters and story. This also includes about 8 fully fleshed-out characters, with different personality archetypes and vocal quirks. 
+**(v0.23) First progression gate, January 2021:** First draft of a completed progression gate, complete with an overworld, environment, cutscenes, characters and story. This also includes about 8 fully fleshed-out characters, with different personality archetypes and vocal quirks. 
 
-**(v0.34) Solidify new-player experience, March 2021:** Design the first 30 minutes of the game: additional tutorials, first progression gate, dialog, story. This could be looked at as a demo. This would be a good time to show off the game to people who haven't played before to see if the tutorial stands on its own.
+**(v0.24) Solidify new-player experience, March 2021:** Design the first 30 minutes of the game: additional tutorials, first progression gate, dialog, story. This could be looked at as a demo. This would be a good time to show off the game to people who haven't played before to see if the tutorial stands on its own.
 
-**(v0.57) First Alpha, May 2021:** Finish the remaining "main line" progression gates: opening a restaurant, hiring staff, opening additional restaurants, becoming the ultimate chef. Add a 'tower of trials' where experienced players can climb in rank. Main game should be feature complete from tutorial to credits.
+**(v0.47) First Alpha, May 2021:** Finish the remaining "main line" progression gates: opening a restaurant, hiring staff, opening additional restaurants, becoming the ultimate chef. Add a 'tower of trials' where experienced players can climb in rank. Main game should be feature complete from tutorial to credits.
 
-**(v0.79) First Beta, July 2021:** Implement alternate "expert" progression gates, and very hard levels. Add features for skipping the starting levels, skipping dialog, making the game more appealing for people who've played it before or mastered it. Post-game should be complete from tutorial to alternate ending, through both paths (the newgame+ path and the elite player path).
+**(v0.69) First Beta, July 2021:** Implement alternate "expert" progression gates, and very hard levels. Add features for skipping the starting levels, skipping dialog, making the game more appealing for people who've played it before or mastered it. Post-game should be complete from tutorial to alternate ending, through both paths (the newgame+ path and the elite player path).
 
-**(v0.81) Publishing, Hype, September 2021:** Porting to different platforms, app stores. Achievements, pricing, licensing. Bugfixes, refactoring, performance improvements, polish, improved assets, improved dialog, additional music. Developing gameplay trailers, building buzz. Building/interacting with community, adding requested 'nice to have' features.
+**(v0.71) Publishing, Hype, September 2021:** Porting to different platforms, app stores. Achievements, pricing, licensing. Bugfixes, refactoring, performance improvements, polish, improved assets, improved dialog, additional music. Developing gameplay trailers, building buzz. Building/interacting with community, adding requested 'nice to have' features.
 
 **(v1.00) 1.0, November 2021:** Additional bugfixes, refactoring, performance improvements, polish, improved assets, improved dialog, additional music. Building/interacting with community, adding requested 'nice to have' features.
 
-## Current milestone (v0.31)
+## Current milestone (v0.23)
 
 ### Goals:
 
-  * [Stories for Milestone v0.31](https://github.com/Poobslag/turbofat/milestone/6)
+  * [Stories for Milestone v0.23](https://github.com/Poobslag/turbofat/milestone/7)
 
 ### Stretch goals:
 
-  * [Add one 'fully fleshed out character' #421](https://github.com/Poobslag/turbofat/issues/421)
-  * [Allow player to customize keyboard controls in-game #35](https://github.com/Poobslag/turbofat/issues/35)
-  * [Add mouse controls for overworld #143](https://github.com/Poobslag/turbofat/issues/143)
-  * [Add support for another language, such as Spanish #372](https://github.com/Poobslag/turbofat/issues/372)
-  * [Leverage tracery (or something similar) for generated dialog #407](https://github.com/Poobslag/turbofat/issues/407)
-  * [More interesting levels for Merrymellow Marsh #722](https://github.com/Poobslag/turbofat/issues/722)
-  * Maybe a little epilogue which you can play later
-  * Flesh out some random characters without levels
-  * Flesh out some random characters with levels
+  * *(none yet!)*
 
 # Community milestones
 
