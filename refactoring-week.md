@@ -27,3 +27,4 @@ Significant refactorings get issues assigned to them (e.g [#110](https://github.
   * Remove 'grass tufts' logic and resource: GrassTuft.tscn, grass-tufts.gd, grass-tuft.png
   * Seat and Stool scenes seem redundant
   * Change 'instructor' to 'sensei' throughout code
+  * The 'export_presets.cfg.template' file explicitly references 'c:/workspace/turbofat/secrets'. It should either use a relative path or some kind of property file.
