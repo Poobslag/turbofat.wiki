@@ -28,3 +28,4 @@ Significant refactorings get issues assigned to them (e.g [#110](https://github.
   * Seat and Stool scenes seem redundant
   * Change 'instructor' to 'sensei' throughout code
   * The 'export_presets.cfg.template' file explicitly references 'c:/workspace/turbofat/secrets'. It should either use a relative path or some kind of property file.
+  * Find a way to automate itch.io uploads (butler?) and gitlab releases (?)
