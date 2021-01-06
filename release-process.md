@@ -78,7 +78,7 @@ Milestone releases are less frequent and involve some extra steps.
 
 ## Exporting to Android
 
-Exporting to android requires the creation of certificates and keystore files which are stored in a `/secrets` folder. This folder contains keystores and passwords and cannot be kept in version control.
+Exporting to android requires the creation of certificates and keystore files which are stored in a `/secrets` folder. This folder contains keystores and passwords and cannot be kept in version control. It also requires changing some settings in the Godot editor.
 
 1. Generate a debug keystore:
     ```
@@ -95,6 +95,18 @@ Exporting to android requires the creation of certificates and keystore files wh
      -alias poobslag
     ```
     For the keystore properties, I used `CN=Aaron Pieper, OU=Poobslag Software, O=Poobslag Software, L=Clifton, ST=VA, C=US`
+
+1. Update your ADB path:
+
+   * In the Godot editor, navigate to Editor -> Editor Settings.
+   * In the Editor Settings window, navigate to Export -> Android and set the Adb path.
+     * Windows: `c:/Users/<username>/AppData/Local/Android/Sdk/platform-tools/adb.exe`
+
+1. Update your OpenJDK Jarsigner path:
+
+   * In the Godot editor, navigate to Editor -> Editor Settings.
+   * In the Editor Settings window, navigate to Export -> Android and set the Jarsigner path.
+     * Windows: `c:/Program Files/Java/jdk1.8.0_144/bin/jarsigner.exe`
 
 ### Troubleshooting
 
