@@ -13,9 +13,7 @@ Quit the Godot editor, and run the `generate_export_presets.sh` shell script to 
 
 In the Export Presets Dialog select Export All -> Release
 
-Zip the **Windows release** (the .exe and .pck file; do not include the .gitkeep) into a file called `turbofat-win-v0.????.zip`, using the appropriate version number.
-
-Zip the **Linux release** (the .x86_64 and .pck file; do not include the .gitkeep) into a file called `turbofat-linux-v0.????.zip`, using the appropriate version number.
+Run the `package-release.sh` script to assemble the export results into artifacts suitable for uploading to GitHub and itch.io.
 
 ## Upload the files to GitHub
 
@@ -56,7 +54,6 @@ Monthly releases are less frequent and involve some extra steps.
       * Post Youtube link to Twitter, Discord, Reddit
   * Test out the HTML5 release locally; Waterfox works OK (Chrome and FireFox can not run HTML5 games locally.)
   * Perform a 'Weekly Release', as described above.
-  * Rename the **HTML5 release** html file to `index.html`. Zip the release into a file called `turbofat-html5-v0.????.zip`, using the appropriate version number.
   * Upload the Windows, Linux, Mac/OSX, Android and HTML5 releases to itch.io.
 
 Announce the release on Discord and Twitter.
@@ -75,6 +72,12 @@ Milestone releases are less frequent and involve some extra steps.
   * Spend the following week [refactoring](https://github.com/Poobslag/turbofat/wiki/Refactoring-Week).
 
 # Configuring your system to export
+
+## Release script prerequisites
+
+The release scripts have some prerequisites which must be installed.
+
+1. (Windows) Install [Gnu On Windows](https://github.com/bmatzelle/gow/releases). Turbo Fat's release scripts depend on the unix `zip` command, which must be available on your path. Other 'unix on windows' solutions such as Cygwin should work fine as well.
 
 ## Exporting to Android
 
