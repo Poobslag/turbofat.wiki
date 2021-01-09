@@ -4,14 +4,6 @@ Refactoring week occurs the week after a major milestone release. Milestone rele
 
 Significant refactorings get issues assigned to them (e.g [#110](https://github.com/Poobslag/turbofat/issues/110), [#60](https://github.com/Poobslag/turbofat/issues/60)) but smaller refactorings are important too. We don't generate issues for smaller refactorings but we collect them here where they can be reviewed during refactoring week. While the order isn't very important, especially fun/interesting/impactful refactorings should be at the top so they're worked first.
 
-  * `load_chat_events_for_creature(creature: Creature, level_num: int = -1)` is error prone; a lot of the code references a `level_num` which is different from the parameter passed in.
-  * Can we make the 'creature shadow' logic similar to the other shadow logic?
---------------------
-  * Remove unused Kenney assets (pngs, license info)
-  * Remove 'grass tufts' logic and resource: GrassTuft.tscn, grass-tufts.gd, grass-tuft.png
-  * Remove pathing logic for Kenney assets
-  * Indoor scene files like the 'wood pillar' scene should be separated from outdoor files like 'tree'
---------------------
   * ChatLibrary's 'chat_icon_for_creature' and 'load_chat_events_for_creature' have some parallel logic. Maybe this can be refactored to avoid bugs where one is changed, and the other stays the same.
   * Overworld tiles have a lot of unnecessary whitespace; squish them a bit.
   * Our 'how long ago did we have this conversation' logic might be cleaner if we used 99999999 instead of -1 for conversations we've never had
