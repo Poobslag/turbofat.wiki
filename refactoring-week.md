@@ -4,6 +4,7 @@ Refactoring week occurs the week after a major milestone release. Milestone rele
 
 Significant refactorings get issues assigned to them (e.g [#110](https://github.com/Poobslag/turbofat/issues/110), [#60](https://github.com/Poobslag/turbofat/issues/60)) but smaller refactorings are important too. We don't generate issues for smaller refactorings but we collect them here where they can be reviewed during refactoring week. While the order isn't very important, especially fun/interesting/impactful refactorings should be at the top so they're worked first.
 
+  * To avoid conflicts, chat tree items 'version', 'location' and 'meta' should be prefixed with an underscore
   * isometric-goo.shader uses different perlin noise from the rest of the game. Can we make it use a noise texture and still look OK?
   * Overworld's ScrewportTexRect stuff results in the overworld looking disjointed and out of scale unless you're in-game. Can we take some steps to make this more editor friendly? Maybe with a ViewportContainer, like in CreatureVisuals?
 --------------------
