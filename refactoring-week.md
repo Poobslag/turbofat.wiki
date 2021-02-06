@@ -4,6 +4,7 @@ Refactoring week occurs the week after a major milestone release. Milestone rele
 
 Significant refactorings get issues assigned to them (e.g [#110](https://github.com/Poobslag/turbofat/issues/110), [#60](https://github.com/Poobslag/turbofat/issues/60)) but smaller refactorings are important too. We don't generate issues for smaller refactorings but we collect them here where they can be reviewed during refactoring week. While the order isn't very important, especially fun/interesting/impactful refactorings should be at the top so they're worked first.
 
+  * Remove 'talk-timer' stuff out of CreatureVisuals. This could instead be handled by some aspect of the overworld UI. If we have 10 creatures we shouldn't need 10 of these timers.
   * creature_id is assigned from NameUtils.short_name_to_id in many places. And, creature_short_name is assigned from creature_name in similarly many places. Maybe this behavior could be moved into a common place, such as CreatureEditor.
   * To avoid conflicts, chat tree items 'version', 'location' and 'meta' should be prefixed with an underscore
   * isometric-goo.shader uses different perlin noise from the rest of the game. Can we make it use a noise texture and still look OK?
