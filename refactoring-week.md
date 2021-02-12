@@ -11,6 +11,5 @@ Significant refactorings get issues assigned to them (e.g [#110](https://github.
   * isometric-goo.shader uses different perlin noise from the rest of the game. Can we make it use a noise texture and still look OK?
   * Overworld's ScrewportTexRect stuff results in the overworld looking disjointed and out of scale unless you're in-game. Can we take some steps to make this more editor friendly? Maybe with a ViewportContainer, like in CreatureVisuals?
   * Replace 'remove_start' with 'remove_prefix', 'remove_end' with 'remove_suffix'
---------------------
-  * Extract a 'seating area' scene for OverworldIndoors, with two chairs and a table
-  * Seat and Stool scenes seem redundant
+  * Extract constants for '000', '100' cutscene constants
+  * Fix confusing node names. 'Level' is a singleton for level management merged with some transient level state info. 'LevelLock' is more like what Level should be. These could be split into something more like 'LevelManager', 'LevelState' and 'Level'.
