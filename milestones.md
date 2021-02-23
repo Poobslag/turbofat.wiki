@@ -16,15 +16,19 @@ Later milestones represent steps necessary to truly call the game "complete" and
 
 ✅ **(v0.21) World building, January 2021:** Further flesh out the overworld and environment. Player can enter/exit a building, and the overworld/indoor areas look similar to what they might look like in the final game, with polished sprites and environmental assets.
 
-**(v0.23) First progression gate, January 2021:** First draft of a completed progression gate, complete with an overworld, environment, cutscenes, characters and story. This also includes about 8 fully fleshed-out characters, with different personality archetypes and vocal quirks. 
+**(v0.23) Cutscene Framework:** Initial framework for cutscenes. New scripting logic, creature behavior and visual cues necessary to facilitate storytelling.
 
-**(v0.24) Solidify new-player experience, March 2021:** Design the first 30 minutes of the game: additional tutorials, first progression gate, dialog, story. This could be looked at as a demo. This would be a good time to show off the game to people who haven't played before to see if the tutorial stands on its own.
+**(v0.25) Performance Improvements:** Performance improvements. The game should be playable at a good frame rate on mobile devices and desktop PCs. The game should be able to handle anywhere from 5-50 creatures at once. It should be able to handle large sprawling worlds with tons of creatures, scenery and terrain.
 
-**(v0.47) First Alpha, May 2021:** Finish the remaining "main line" progression gates: opening a restaurant, hiring staff, opening additional restaurants, becoming the ultimate chef. Add a 'tower of trials' where experienced players can climb in rank. Main game should be feature complete from tutorial to credits.
+**(v0.27) First progression gate, January 2021:** First draft of a completed progression gate, complete with an overworld, environment, cutscenes, characters and story. This also includes about 8 fully fleshed-out characters, with different personality archetypes and vocal quirks. 
 
-**(v0.69) First Beta, July 2021:** Implement alternate "expert" progression gates, and very hard levels. Add features for skipping the starting levels, skipping dialog, making the game more appealing for people who've played it before or mastered it. Post-game should be complete from tutorial to alternate ending, through both paths (the newgame+ path and the elite player path).
+**(v0.28) Solidify new-player experience, March 2021:** Design the first 30 minutes of the game: additional tutorials, first progression gate, dialog, story. This could be looked at as a demo. This would be a good time to show off the game to people who haven't played before to see if the tutorial stands on its own.
 
-**(v0.71) Publishing, Hype, September 2021:** Porting to different platforms, app stores. Achievements, pricing, licensing. Bugfixes, refactoring, performance improvements, polish, improved assets, improved dialog, additional music. Developing gameplay trailers, building buzz. Building/interacting with community, adding requested 'nice to have' features.
+**(v0.51) First Alpha, May 2021:** Finish the remaining "main line" progression gates: opening a restaurant, hiring staff, opening additional restaurants, becoming the ultimate chef. Add a 'tower of trials' where experienced players can climb in rank. Main game should be feature complete from tutorial to credits.
+
+**(v0.73) First Beta, July 2021:** Implement alternate "expert" progression gates, and very hard levels. Add features for skipping the starting levels, skipping dialog, making the game more appealing for people who've played it before or mastered it. Post-game should be complete from tutorial to alternate ending, through both paths (the newgame+ path and the elite player path).
+
+**(v0.95) Publishing, Hype, September 2021:** Porting to different platforms, app stores. Achievements, pricing, licensing. Bugfixes, refactoring, performance improvements, polish, improved assets, improved dialog, additional music. Developing gameplay trailers, building buzz. Building/interacting with community, adding requested 'nice to have' features.
 
 **(v1.00) 1.0, November 2021:** Additional bugfixes, refactoring, performance improvements, polish, improved assets, improved dialog, additional music. Building/interacting with community, adding requested 'nice to have' features.
 
