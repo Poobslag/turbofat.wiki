@@ -14,7 +14,7 @@ Later milestones represent steps necessary to truly call the game "complete" and
 
 ✅ **(v0.11) Feature complete scenarios and HTML5 pre-alpha, November 2020:** Player can choose from a series of levels featuring unique intro/outro dialog, cutscenes, and gameplay mechanics. Players can now experience most of the different parts which will be in the final game. This includes the first implementation of a progression gate: earn enough money and unlock new levels with different, harder customers. An HTML5 pre-alpha (on itch.io, newgrounds) shows off all of this functionality, including a way to jump into the gameplay quickly (practice mode?). Development of other communities depending on v0.09's reception (Website? Mailing list? Subreddit? Facebook?)
 
-**(v0.21) World building, January 2021:** Further flesh out the overworld and environment. Player can enter/exit a building, and the overworld/indoor areas look similar to what they might look like in the final game, with polished sprites and environmental assets.
+✅ **(v0.21) World building, January 2021:** Further flesh out the overworld and environment. Player can enter/exit a building, and the overworld/indoor areas look similar to what they might look like in the final game, with polished sprites and environmental assets.
 
 **(v0.23) First progression gate, January 2021:** First draft of a completed progression gate, complete with an overworld, environment, cutscenes, characters and story. This also includes about 8 fully fleshed-out characters, with different personality archetypes and vocal quirks. 
 
