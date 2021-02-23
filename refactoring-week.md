@@ -14,3 +14,4 @@ Significant refactorings get issues assigned to them (e.g [#110](https://github.
   * Extract constants for '000', '100' cutscene constants
   * Fix confusing node names. 'Level' is a singleton for level management merged with some transient level state info. 'LevelLock' is more like what Level should be. These could be split into something more like 'LevelManager', 'LevelState' and 'Level'.
   * Expand developer vocabulary page to include a few new vocab words; 'creature', 'chat', others
+  * Should main menu have separate scripts for its 'Play' and 'Create' panels, similar to the debug panel, or is this too fragmented?
