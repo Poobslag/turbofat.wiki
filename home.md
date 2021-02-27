@@ -15,6 +15,7 @@ Welcome to the turbofat wiki!
 
   * [3D model details](https://github.com/Poobslag/turbofat/wiki/3d-model-details)
   * [Guidelines](https://github.com/Poobslag/turbofat/wiki/guidelines)
+  * [Localization](https://github.com/Poobslag/turbofat/wiki/localization)
   * [Refactoring Week](https://github.com/Poobslag/turbofat/wiki/refactoring-week)
   * [Sprite details](https://github.com/Poobslag/turbofat/wiki/sprite-details)
   * [Sound/music details](https://github.com/Poobslag/turbofat/wiki/sound-music-details)
