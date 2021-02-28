@@ -21,11 +21,11 @@ The localization process has two steps: extracting message files from the game a
 
 To create a new messages file from the PO template:
 
-`msginit --no-translator --input=messages.pot --locale=fr`
+`msginit --no-translator --input=project/assets/main/locale/messages.pot --locale=fr`
 
 To update an existing messages file from the PO template:
 
-`msgmerge --update --backup=none fr.po messages.pot`
+`msgmerge --update --backup=none project/assets/main/locale/es.po project/assets/main/locale/messages.pot`
 
 # Translating the message files
 
