@@ -16,3 +16,4 @@ Significant refactorings get issues assigned to them (e.g [#110](https://github.
   * Expand developer vocabulary page to include a few new vocab words; 'creature', 'chat', others
   * Should main menu have separate scripts for its 'Play' and 'Create' panels, similar to the debug panel, or is this too fragmented?
   * `chat-library.gd` has a `WARN_ON_MISSING_CHAT_TREE` property but most of its functions don't warn -- just a few.
+  * The PuzzleTimer probably doesn't need to refresh every millisecond
