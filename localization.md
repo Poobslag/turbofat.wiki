@@ -14,8 +14,8 @@ The localization process has two steps: extracting message files from the game a
 
 ## Updating the PO template
 
-1. Launch `LocalizalizationDemo.tscn` in Godot and click the `Extract` button. This will update the `localizables-extracted.py` file with data from the game's levels and conversations.
-2. Run the `pybabel-extract.sh` script. This will update the `messages.pot` template file.
+1. Launch [LocalizalizationDemo.tscn](https://github.com/Poobslag/turbofat/blob/master/project/src/demo/LocalizationDemo.tscn) in Godot and click the `Extract` button. This will update the [localizables-extracted.py](https://github.com/Poobslag/turbofat/blob/master/project/assets/main/locale/localizables-extracted.py) file with data from the game's levels and conversations.
+2. Run the [pybabel-extract.sh](https://github.com/Poobslag/turbofat/blob/master/pybabel-extract.sh) script. This will update the [messages.pot](https://github.com/Poobslag/turbofat/blob/master/project/assets/main/locale/messages.pot) template file.
 
 ## Creating and updating message files
 
@@ -29,7 +29,7 @@ To update an existing messages file from the PO template:
 
 # Translating the message files
 
-The message files are available in the `project/assets/main/locale/es.po` files in the gettext format. gettext is a standard format, which can be edited using any text editor or GUI editors such as [Poedit](https://poedit.net/).
+The message files are available in [various .po files](https://github.com/Poobslag/turbofat/blob/master/project/assets/main/locale/es.po) in the gettext format. gettext is a standard format, which can be edited using any text editor or GUI editors such as [Poedit](https://poedit.net/).
 
 ```
 msgid "Hello world!"
