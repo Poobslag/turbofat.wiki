@@ -66,7 +66,7 @@ Milestone releases are less frequent and involve some extra steps.
   * Perform a 'Monthly Release', as described above. Use a round version number like 'v0.1100'
   * Update the screenshots in the `/img` folder.
   * Update the screenshots and cover image on itch.io.
-  * Back up the code and resources to google drive.
+  * Back up the code ([.zip](https://github.com/Poobslag/turbofat/archive/master.zip)) and resources to google drive.
   * Back up the code and resources to a thumb drive.
   * Back up the lore and design docs.
   * Spend the following week [refactoring](https://github.com/Poobslag/turbofat/wiki/Refactoring-Week).
