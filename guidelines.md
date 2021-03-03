@@ -143,7 +143,7 @@ Here's a glossary of terms used within the code. When editing code, try to use c
 
 **initial das:** holding left, right or hard drop when a piece spawns to immediately spawn the piece in place.
 
-**level:** a level begins when a player picks a level or talks to a creature on the overworld, and ends after the (optional) postroll cutscene. it is a combination of a puzzle, its preroll/postroll cutscenes and any other metadata
+**level:** a single block-dropping session, its preroll/postroll cutscenes and any other metadata. Also 'puzzle'.
 
 **line:** a horizontal row of nine blocks in the playfield.
 
@@ -163,7 +163,7 @@ Here's a glossary of terms used within the code. When editing code, try to use c
 
 **preroll:** a cutscene which precedes a puzzle.
 
-**puzzle:** a single block-dropping session with its own rules, setup and finish criteria. A level begins when a player hits 'Start' to start the timer, and concludes when the player wins or loses. 
+**puzzle:** a single block-dropping session, its preroll/postroll cutscenes and any other metadata. Also 'level'.
 
 **scenario:** a set of rules and end conditions for a puzzle. For example, a scenario might involve clearing 50 lines as fast as you can while new rows show up from the bottom.
 
