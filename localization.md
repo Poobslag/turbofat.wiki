@@ -25,7 +25,7 @@ To create a new messages file from the PO template:
 
 To update an existing messages file from the PO template:
 
-`msgmerge --update --backup=none project/assets/main/locale/es.po project/assets/main/locale/messages.pot`
+`msgmerge --update --backup=none -N project/assets/main/locale/es.po project/assets/main/locale/messages.pot`
 
 # Translating the message files
 
