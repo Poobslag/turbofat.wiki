@@ -2,4 +2,9 @@ Refactoring week occurs the week after a major milestone release. Milestone rele
 
 # Refactoring backlog
 
-* *(The refactoring backlog is empty, good job!)*
+- ChatLibrary currently has 'forced_level_id' which is sort of a relic, can we redesign this?
+- Utility/vocabulary for 'replace underscore with hyphens' and vice versa
+- ChattableManager shouldn't need to iterate over all nodes in group every frame; it could use a collision or a timer
+- Scrutinize code which iterates over all nodes in group; is there a faster way
+- PieceChunk and ActivePiece both have the idea of an "oriented piece" which could be pulled out
+- editor-json and blocks-start-rules both have code for populating a tilemap from json
