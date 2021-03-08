@@ -2,17 +2,4 @@ Refactoring week occurs the week after a major milestone release. Milestone rele
 
 # Refactoring backlog
 
-Significant refactorings get issues assigned to them (e.g [#110](https://github.com/Poobslag/turbofat/issues/110), [#60](https://github.com/Poobslag/turbofat/issues/60)) but smaller refactorings are important too. We don't generate issues for smaller refactorings but we collect them here where they can be reviewed during refactoring week. While the order isn't very important, especially fun/interesting/impactful refactorings should be at the top so they're worked first.
-
-* Remove 'talk-timer' stuff out of CreatureVisuals. This could instead be handled by some aspect of the overworld UI. If we have 10 creatures we shouldn't need 10 of these timers.
-* creature_id is assigned from NameUtils.short_name_to_id in many places. And, creature_short_name is assigned from creature_name in similarly many places. Maybe this behavior could be moved into a common place, such as CreatureEditor.
-
-----
-
-* Many places use 'get_node' or '$' in physics_process, we should avoid this
-
-----
-
-* Creature.orientation is sort of a strange field; it's used to set their initial orientation and then it's essentially ignored. Is there a cleaner way to handle this?
-* isometric-goo.shader uses different perlin noise from the rest of the game. Can we make it use a noise texture and still look OK?
-* Should main menu have separate scripts for its 'Play' and 'Create' panels, similar to the debug panel, or is this too fragmented?
+* *(The refactoring backlog is empty, good job!)*
