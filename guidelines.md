@@ -67,6 +67,26 @@ enum EndResult {
 
 Signals should include past-tense verbs like `ended` or `changed`. When a noun is needed to disambiguate the signal, it should precede the verb like `game_ended` or `score_changed` (not ended_game or changed_score)
 
+Avoid calling `get_node` or using the `$DollarSignOperator` multiple times in the same class. Store the value in an onready field.
+
+If a setter needs to reference an onready field, (such as `set_first_name` depending on the `_label` field) create a method named something like `_refresh_first_name` which checks for `not is_inside_tree` to avoid NPEs, which is called in the setter and `_ready` function. For example:
+```
+var _first_name: String
+onready var label: Label = $Label
+
+func _ready() -> void:
+    _refresh_first_name()
+
+func set_first_name(new_first_name: int) -> void:
+    _first_name = new_first_name
+    _refresh_first_name()
+
+func _refresh_first_name() -> void:
+    if not is_inside_tree():
+        return
+    label.text = _first_name
+```
+
 ### Comments
 
 All public classes, fields and functions with a non-trivial description should be documented. A 'trivial description' is one which can be discerned from the field's name or context. For example, a `Score.add_score(score_delta: int)` function would not warrant a comment.
