@@ -8,3 +8,5 @@ Refactoring week occurs the week after a major milestone release. Milestone rele
 - Scrutinize code which iterates over all nodes in group; is there a faster way
 - PieceChunk and ActivePiece both have the idea of an "oriented piece" which could be pulled out
 - editor-json and blocks-start-rules both have code for populating a tilemap from json
+- One piece of code (the rainbow logic?) still uses perlin noise; it should use OpenSimplexNoise
+- Add a script which empties the /export folder
