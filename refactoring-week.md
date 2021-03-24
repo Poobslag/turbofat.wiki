@@ -10,3 +10,7 @@ Refactoring week occurs the week after a major milestone release. Milestone rele
 - editor-json and blocks-start-rules both have code for populating a tilemap from json
 - One piece of code (the rainbow logic?) still uses perlin noise; it should use OpenSimplexNoise
 - Add a script which empties the /export folder
+- SceneTransition could use something more ambiguous than fading, like 'transitioning'. This is slightly more future proof since the transition won't always be a simple fade.
+- Creatures should fade in during scene transitions; currently they start out opaque and there are visual artifacts as their body parts become opaque.
+- Revisit the relationship between SceneTransition and Breadcrumb. Does this make sense? People call SceneTransition explicitly? Listeners exist on both?
+- Revisit the relationship between SceneTransition and SceneTransitionCover. Should it seek out SceneTransitionCover when the scene changes? Does it make sense for SceneTransition to fire these events instead of SceneTransitionCover?
