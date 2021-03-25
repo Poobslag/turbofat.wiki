@@ -176,6 +176,8 @@ Here's a glossary of terms used within the code. When editing code, try to use c
 
 **overworld:** the 3D part of the game where the player picks which levels to play.
 
+**pentomino:** a piece with five blocks.
+
 **piece:** a set of blocks that moves as a unit. 
 
 **player:** the person playing the game.
@@ -195,3 +197,5 @@ Here's a glossary of terms used within the code. When editing code, try to use c
 **squish move:** sliding a piece through an impossibly narrow gap by pressing or tapping the 'soft drop' key.
 
 **squish drop:** holding 'soft drop' and tapping 'hard drop' to quickly to the bottom of the playfield, past any pieces in the way.
+
+**tetromino:** a piece with four blocks.
