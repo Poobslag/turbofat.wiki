@@ -7,6 +7,11 @@ Run the `tests.tscn` scene to verify all of the tests pass. Most importantly, th
 
 Apply any community monster updates.
 
+Update the [PO templates and message files](https://github.com/Poobslag/turbofat/wiki/localization#updating-the-po-template):
+  * Run `LocalizalizationDemo.tscn` and click `Extract`
+  * Run `pybabel-extract.sh`
+  * Run `msgmerge --update --backup=none -N project/assets/main/locale/es.po project/assets/main/locale/messages.pot`
+
 Quit the Godot editor, and run the `generate_export_presets.sh` shell script to update the version number.
 
 ## Building the artifacts
