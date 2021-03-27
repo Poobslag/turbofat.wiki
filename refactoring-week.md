@@ -14,3 +14,4 @@ Refactoring week occurs the week after a major milestone release. Milestone rele
 - Creatures should fade in during scene transitions; currently they start out opaque and there are visual artifacts as their body parts become opaque.
 - Revisit the relationship between SceneTransition and Breadcrumb. Does this make sense? People call SceneTransition explicitly? Listeners exist on both?
 - Revisit the relationship between SceneTransition and SceneTransitionCover. Should it seek out SceneTransitionCover when the scene changes? Does it make sense for SceneTransition to fire these events instead of SceneTransitionCover?
+- The main menu and splash screen both have logic for launching the tutorial. Is this redundant? Can we reuse the logic?
