@@ -24,8 +24,6 @@ Run the `package-release.sh` script to assemble the export results into artifact
 
 Navigate to the [Turbo Fat releases page](https://github.com/Poobslag/turbofat/releases) and **Draft a new release**.
 
-Upload the Windows, Linux, Mac/OSX and Android releases to GitHub. This takes about 5-10 minutes for all of these files to upload, so start this process before filling out the description.
-
 Set the fields appropriately:
 
 | Field | Value |
@@ -34,6 +32,8 @@ Set the fields appropriately:
 | Target | master |
 | Release title | ?.???? |
 | Description | A few paragraphs about what changed in this release |
+
+Upload the Windows, Linux, Mac/OSX and Android releases to GitHub.
 
 Announce the release on Discord.
 
