@@ -15,3 +15,4 @@ Refactoring week occurs the week after a major milestone release. Milestone rele
 - Revisit the relationship between SceneTransition and Breadcrumb. Does this make sense? People call SceneTransition explicitly? Listeners exist on both?
 - Revisit the relationship between SceneTransition and SceneTransitionCover. Should it seek out SceneTransitionCover when the scene changes? Does it make sense for SceneTransition to fire these events instead of SceneTransitionCover?
 - The main menu and splash screen both have logic for launching the tutorial. Is this redundant? Can we reuse the logic?
+- Creature's ChatIconHook and CollisionShape2D have a creature_visuals_path which might not be the best design anymore. Can they listen for something like Creature.creature_visuals being assigned? Or can they just be assigned a creature_visuals directly?
