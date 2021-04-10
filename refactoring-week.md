@@ -19,3 +19,4 @@ Refactoring week occurs the week after a major milestone release. Milestone rele
 - FoodItems targeting logic currently runs a costly target point calculation once per-frame per-food. It would be better to cache this, or to distribute it to foods with a shared dictionary instead of a method call.
 - restaurant-view.gd has a lot of get_node calls. These should be cached in onready fields.
 - Can we reuse more logic between chat-letters.gd 'where is my head' and food-items.gd 'where is my mouth'?
+- Puzzle.tscn has some special 'don't load resources' thing going on; is it necessary? Can we remove it?
