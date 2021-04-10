@@ -17,3 +17,5 @@ Refactoring week occurs the week after a major milestone release. Milestone rele
 - The main menu and splash screen both have logic for launching the tutorial. Is this redundant? Can we reuse the logic?
 - Creature's ChatIconHook and CollisionShape2D have a creature_visuals_path which might not be the best design anymore. Can they listen for something like Creature.creature_visuals being assigned? Or can they just be assigned a creature_visuals directly?
 - FoodItems targeting logic currently runs a costly target point calculation once per-frame per-food. It would be better to cache this, or to distribute it to foods with a shared dictionary instead of a method call.
+- restaurant-view.gd has a lot of get_node calls. These should be cached in onready fields.
+- Can we reuse more logic between chat-letters.gd 'where is my head' and food-items.gd 'where is my mouth'?
