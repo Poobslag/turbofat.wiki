@@ -16,6 +16,8 @@ Refactoring week occurs the week after a major milestone release. Milestone rele
 - Revisit the relationship between SceneTransition and SceneTransitionCover. Should it seek out SceneTransitionCover when the scene changes? Does it make sense for SceneTransition to fire these events instead of SceneTransitionCover?
 - The main menu and splash screen both have logic for launching the tutorial. Is this redundant? Can we reuse the logic?
 - Creature's ChatIconHook and CollisionShape2D have a creature_visuals_path which might not be the best design anymore. Can they listen for something like Creature.creature_visuals being assigned? Or can they just be assigned a creature_visuals directly?
+- Creature/chat icon elevation should be a float, not an int
+- RestaurantView tries to conditionally scroll to a new creature when a puzzle starts. However, this conflicts with Puzzle._start_puzzle() which resets everyone's DNA.
 - FoodItems targeting logic currently runs a costly target point calculation once per-frame per-food. It would be better to cache this, or to distribute it to foods with a shared dictionary instead of a method call.
 - restaurant-view.gd has a lot of get_node calls. These should be cached in onready fields.
 - Can we reuse more logic between chat-letters.gd 'where is my head' and food-items.gd 'where is my mouth'?
