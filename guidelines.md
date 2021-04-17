@@ -67,6 +67,19 @@ enum EndResult {
 
 Signals should include past-tense verbs like `ended` or `changed`. When a noun is needed to disambiguate the signal, it should precede the verb like `game_ended` or `score_changed` (not ended_game or changed_score)
 
+Scripts which contain two or more nested classes should separate them with a row of hyphens:
+```
+class SomeClass:
+# snip
+
+# -----------------------------------------------------------------------------
+
+class SomeOtherClass:
+```
+
+
+
+
 ### Comments
 
 All public classes, fields and functions with a non-trivial description should be documented. A 'trivial description' is one which can be discerned from the field's name or context. For example, a `Score.add_score(score_delta: int)` function would not warrant a comment.
