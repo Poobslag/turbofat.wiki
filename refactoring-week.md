@@ -25,3 +25,4 @@ Refactoring week occurs the week after a major milestone release. Milestone rele
 - Replace 'dialog' chat_selector item with 'chat'
 - Exported creature shouldn't have empty chat_selectors
 - Centralize 'sensei doesn't gain weight' logic in one place. It could perhaps extend the metabolism logic.
+- Why is the ChatLibrary history key assigned separately from ChatscriptParser?
