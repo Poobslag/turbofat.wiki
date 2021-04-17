@@ -8,7 +8,7 @@ New wiki pages should be linked in [Home](https://github.com/Poobslag/turbofat/w
 
 # Code style
 
-Code follows the [GDScript style guide](https://docs.godotengine.org/en/latest/getting_started/scripting/gdscript/gdscript_styleguide.html) and [GDQuest best practices](https://www.gdquest.com/docs/guidelines/best-practices/godot-gdscript/).
+Code follows the [GDScript style guide](https://docs.godotengine.org/en/stable/getting_started/scripting/gdscript/gdscript_styleguide.html) and [GDQuest best practices](https://www.gdquest.com/docs/guidelines/best-practices/godot-gdscript/).
 
 A [delinter shell script](https://github.com/Poobslag/turbofat/blob/master/src/delint.sh) is included in the project. This should be run periodically to catch code which deviates from these guidelines.
 
