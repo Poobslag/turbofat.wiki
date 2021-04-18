@@ -32,7 +32,7 @@ This section is optional and defines the creatures in the scene, aliases, and sp
 
   * `<creature-id>`: The ID of a creature in a cutscene.
   * `<creature-alias>`: An abbreviated way to refer to the creature in dialog.
-  * `<spawn-id>`: The ID of the spawn location where this creature should spawn.
+  * `<spawn-id>`: (Optional) The ID of the spawn location where this creature should spawn. This is necessary for cutscenes, but not needed for regular conversations.
 
 # Dialog
 
