@@ -14,6 +14,7 @@ Welcome to the turbofat wiki!
 # For developers
 
   * [3D model details](https://github.com/Poobslag/turbofat/wiki/3d-model-details)
+  * [Chatscript](https://github.com/Poobslag/turbofat/wiki/chatscript)
   * [Guidelines](https://github.com/Poobslag/turbofat/wiki/guidelines)
   * [Localization](https://github.com/Poobslag/turbofat/wiki/localization)
   * [Refactoring Week](https://github.com/Poobslag/turbofat/wiki/refactoring-week)
