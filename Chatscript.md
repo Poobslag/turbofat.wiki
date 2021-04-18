@@ -1,3 +1,5 @@
+Turbo Fat's dialog is written in a custom format called Chatscript. Chatscript is intended to be concise, intuitive for non-programmer humans to read, and easy for humans to type in a text editor.
+
 # Header
 
 ```
