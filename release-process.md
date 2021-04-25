@@ -114,7 +114,13 @@ Exporting to android requires the creation of certificates and keystore files wh
 
    * In the Godot editor, navigate to Editor -> Editor Settings.
    * In the Editor Settings window, navigate to Export -> Android and set the Jarsigner path.
-     * Windows: `c:/Program Files/Java/jdk1.8.0_144/bin/jarsigner.exe`
+     * Windows: `c:/Program Files/AdoptOpenJDK/jdk-8.0.282.8-hotspot/bin/jarsigner.exe`
+
+1. Update your Android SDK path:
+
+  * In the Godot editor, navigate to Editor -> Editor Settings.
+  * In the Editor Settings window, navigate to Export -> Android and set the Android Sdk path.
+    * Windows: `c:/Users/<username>/AppData/Local/Android/Sdk`
 
 ### Troubleshooting
 
