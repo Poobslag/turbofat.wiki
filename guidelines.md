@@ -179,6 +179,8 @@ Here's a glossary of terms used within the code. When editing code, try to use c
 
 **initial das:** holding left, right or hard drop when a piece spawns to immediately spawn the piece in place.
 
+**initial rotation:** holding a rotate key when a piece spawns to immediately spawn the piece in a different orientation.
+
 **level:** a single block-dropping session, its preroll/postroll cutscenes and any other metadata. Also 'puzzle'.
 
 **line:** a horizontal row of nine blocks in the playfield.
