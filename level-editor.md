@@ -70,7 +70,7 @@ the player with the expectation of them getting 150 lines. That '150 lines' is t
     * **success_condition.value:** `5`, `60`, `1000`
     * **success_condition.lenient_value:** A marathon mode might end when the player clears 1,000 lines, but we only grade 
   * **triggers:** Triggers which cause strange things to happen during a level.
-    * **triggers.phase**: `pre-rotated_right`, `rotated_right`, `pre-rotated_left`, `rotated_left`, `pre-rotated_twice`, `rotated_twice`, `pre-initial_rotated_right`, `initial_rotated_right`, `pre-initial_rotated_left`, `initial_rotated_left`, `pre-initial_rotated_twice`, `initial_rotated_twice`
+    * **triggers.phase**: `rotated_right`, `rotated_left`, `rotated_twice`, `initial_rotated_right`, `initial_rotated_left`, `initial_rotated_twice`
     * **triggers.effect**: `rotate_next_pieces`
 ## Ideas
 
