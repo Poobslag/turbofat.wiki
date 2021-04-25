@@ -26,3 +26,9 @@ Refactoring week occurs the week after a major milestone release. Milestone rele
 - Exported creature shouldn't have empty chat_selectors
 - Centralize 'sensei doesn't gain weight' logic in one place. It could perhaps extend the metabolism logic.
 - Why is the ChatLibrary history key assigned separately from ChatscriptParser?
+- Change `match(foo)` and `match (foo)` to `match foo`. The parentheses were a holdover from java syntax, but you don't need them.
+- Now that all pieces have four rotation states, we may be able to simplify some of our logic which expects pieces to have more or fewer than four.
+- Our code inconsistently uses "rotate right", "rotate left", "rotate cw", "rotate ccw", "rotate flip", "rotate twice". Let's adhere to "rotate cw", "rotate ccw" and "rotate 180" everywhere we can.
+- Consider changing PuzzleScore's name or splitting it up. It does a lot more than track the score.
+- `test-backwards-compatibility.gd` has some copy/paste going on for its load_data functions.
+- `_piece_dict` is in two places -- a mapping from strings to piece types. This could be moved into PieceTypes.
