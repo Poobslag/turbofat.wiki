@@ -59,8 +59,9 @@ Scenarios are stored in json files which define things how you win, how you lose
   * **piece_types:** The selection of pieces provided to the player.
     * `ordered_start`: If true, the start pieces always appear in the same order instead of being shuffled.
     * `piece_j`, `piece_l`, `piece_o`: Pieces which provided during a scenario.
+    * `suppress_piece_rotation`, `suppress_piece_initial_rotation`: Prevents the player from rotating pieces, or from performing initial rotation
     * `start_piece_j`, `start_piece_l`, `start_piece_o`: Pieces provided at the start of a scenario. If multiple pieces are specified, they're shuffled.
-  * **rank:** Tweaks to rank calculation. `box_factor`, `combo_factor`, `customer_combo`, `hide_results`, `leftover_lines`, `top_out_penalty`, `success_bonus`, `unranked`
+  * **rank:** Tweaks to rank calculation. `box_factor`, `combo_factor`, `customer_combo`, `hide_results`, `leftover_lines`, `top_out_penalty`, `success_bonus`, `unranked`, `extra_seconds_per_piece`
   * **score:** Rules for scoring points. `veg_row 5`, `veg_row 15`, `snack_all 0`, `snack_all 1`, `cake_all 2`
   * **start_speed:** The speed the player starts on. `0`, `A5`, `FA`
 the player with the expectation of them getting 150 lines. That '150 lines' is the lenient value. `100`, `200`, `500`
@@ -68,6 +69,9 @@ the player with the expectation of them getting 150 lines. That '150 lines' is t
     * **success_condition.type:** `customers`, `lines`, `pieces`, `score`, `time_under`
     * **success_condition.value:** `5`, `60`, `1000`
     * **success_condition.lenient_value:** A marathon mode might end when the player clears 1,000 lines, but we only grade 
+  * **triggers:** Triggers which cause strange things to happen during a level.
+    * **triggers.phase**: `pre-rotated_right`, `rotated_right`, `pre-rotated_left`, `rotated_left`, `pre-rotated_twice`, `rotated_twice`, `pre-initial_rotated_right`, `initial_rotated_right`, `pre-initial_rotated_left`, `initial_rotated_left`, `pre-initial_rotated_twice`, `initial_rotated_twice`
+    * **triggers.effect**: `rotate_next_pieces`
 ## Ideas
 
   * **blocks_start:** `preset`
@@ -77,7 +81,7 @@ the player with the expectation of them getting 150 lines. That '150 lines' is t
     * **speed_ups.type:** `customers`, `pieces`, `score`
   * **lose_condition:** `block_grade 50`, `combo_grade 70`, `speed_grade 80`
   * **next_queue:** Behavior of the next queue. `untrust 10`, `untrust 50`, `double_l`, `nice_pair 80`
-  * **other:** `combo_start 10`, `blocks_visible_after_making_box`, `zwee_rotate_only`
+  * **other:** `combo_start 10`, `blocks_visible_after_making_box`
   * **piece_types:**
     * Other quadrominos, `piece_i`, `piece_s`, `piece_z`
     * Vegetable pieces, `veg_j`, `veg_o`, `veg_p`
