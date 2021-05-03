@@ -2,9 +2,6 @@ Refactoring week occurs the week after a major milestone release. Milestone rele
 
 # Refactoring backlog
 
-- restaurant-view.gd has a lot of get_node calls. These should be cached in onready fields.
-- _piece_dict is in two places -- a mapping from strings to piece types. This could be moved into PieceTypes.
-- Change match(foo) and match (foo) to match foo. The parentheses were a holdover from java syntax, but you don't need them.
 - Add a script which empties the /export folder
 - Creature's ChatIconHook and CollisionShape2D have a creature_visuals_path which might not be the best design anymore. Can they listen for something like Creature.creature_visuals being assigned? Or can they just be assigned a creature_visuals directly?
 - Now that all pieces have four rotation states, we may be able to simplify some of our logic which expects pieces to have more or fewer than four.
