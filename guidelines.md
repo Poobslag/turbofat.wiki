@@ -205,6 +205,8 @@ Here's a glossary of terms used within the code. When editing code, try to use c
 
 **puzzle:** a single block-dropping session, its preroll/postroll cutscenes and any other metadata. Also 'level'.
 
+**rotate:** to turn the active piece. Pieces can 'rotate clockwise', 'rotate counterclockwise', or 'rotate 180'. These can be alternatively referred to as 'rotate right', 'rotate left' and 'rotate flip' for contexts where long words or numbers cause problems.
+
 **scenario:** a set of rules and end conditions for a puzzle. For example, a scenario might involve clearing 50 lines as fast as you can while new rows show up from the bottom.
 
 **snack box:** a 3x3 square built from a pentomino and a quadromino. There are four types of snack boxes: jp, lq, ov, ut.
