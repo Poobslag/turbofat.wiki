@@ -2,13 +2,6 @@ Refactoring week occurs the week after a major milestone release. Milestone rele
 
 # Refactoring backlog
 
-- Add a script which empties the /export folder
-- Creature's ChatIconHook and CollisionShape2D have a creature_visuals_path which might not be the best design anymore. Can they listen for something like Creature.creature_visuals being assigned? Or can they just be assigned a creature_visuals directly?
-- Now that all pieces have four rotation states, we may be able to simplify some of our logic which expects pieces to have more or fewer than four.
-- test-backwards-compatibility.gd has some copy/paste going on for its load_data functions.
-
-- ---------
-
 - Replace 'dialog' chat_selector item with 'chat'
 - Centralize 'sensei doesn't gain weight' logic in one place. It could perhaps extend the metabolism logic.
 - Exported creature shouldn't have empty chat_selectors
