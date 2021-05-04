@@ -18,7 +18,7 @@ Quit the Godot editor, and run the `generate-export-presets.sh` shell script to 
 
 In the Export Presets Dialog select Export All -> Release
 
-Run the `package-release.sh` script to assemble the export results into artifacts suitable for uploading to GitHub and itch.io.
+Run the `package.sh` script to assemble the export results into artifacts suitable for uploading to GitHub and itch.io.
 
 ## Upload the files to GitHub
 
