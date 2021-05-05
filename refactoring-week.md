@@ -2,9 +2,7 @@ Refactoring week occurs the week after a major milestone release. Milestone rele
 
 # Refactoring backlog
 
-- Replace 'dialog' chat_selector item with 'chat'
 - Centralize 'sensei doesn't gain weight' logic in one place. It could perhaps extend the metabolism logic.
-- Exported creature shouldn't have empty chat_selectors
 - Creatures should fade in during scene transitions; currently they start out opaque and there are visual artifacts as their body parts become opaque.
 - One piece of code (the rainbow logic?) still uses perlin noise; it should use OpenSimplexNoise
 - PieceChunk and ActivePiece both have the idea of an "oriented piece" which could be pulled out
