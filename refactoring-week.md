@@ -2,8 +2,6 @@ Refactoring week occurs the week after a major milestone release. Milestone rele
 
 # Refactoring backlog
 
-- Centralize 'sensei doesn't gain weight' logic in one place. It could perhaps extend the metabolism logic.
-- Creatures should fade in during scene transitions; currently they start out opaque and there are visual artifacts as their body parts become opaque.
 - One piece of code (the rainbow logic?) still uses perlin noise; it should use OpenSimplexNoise
 - PieceChunk and ActivePiece both have the idea of an "oriented piece" which could be pulled out
 - Utility/vocabulary for 'replace underscore with hyphens' and vice versa
@@ -12,8 +10,6 @@ Refactoring week occurs the week after a major milestone release. Milestone rele
 - RestaurantView tries to conditionally scroll to a new creature when a puzzle starts. However, this conflicts with Puzzle._start_puzzle() which resets everyone's DNA.
 - Why is the ChatLibrary history key assigned separately from ChatscriptParser?
 - Can we reuse more logic between chat-letters.gd 'where is my head' and food-items.gd 'where is my mouth'?
-- Puzzle.tscn has some special 'don't load resources' thing going on; is it necessary? Can we remove it?
-- The main menu and splash screen both have logic for launching the tutorial. Is this redundant? Can we reuse the logic?
 - Consider changing PuzzleScore's name or splitting it up. It does a lot more than track the score.
 
 - ---------
