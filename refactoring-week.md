@@ -2,9 +2,6 @@ Refactoring week occurs the week after a major milestone release. Milestone rele
 
 # Refactoring backlog
 
-- One piece of code (the rainbow logic?) still uses perlin noise; it should use OpenSimplexNoise
-- PieceChunk and ActivePiece both have the idea of an "oriented piece" which could be pulled out
-- Utility/vocabulary for 'replace underscore with hyphens' and vice versa
 - FoodItems targeting logic currently runs a costly target point calculation once per-frame per-food. It would be better to cache this, or to distribute it to foods with a shared dictionary instead of a method call.
 - editor-json and blocks-start-rules both have code for populating a tilemap from json
 - RestaurantView tries to conditionally scroll to a new creature when a puzzle starts. However, this conflicts with Puzzle._start_puzzle() which resets everyone's DNA.
