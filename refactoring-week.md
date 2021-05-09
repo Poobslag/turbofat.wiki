@@ -2,12 +2,6 @@ Refactoring week occurs the week after a major milestone release. Milestone rele
 
 # Refactoring backlog
 
-- Why is the ChatLibrary history key assigned separately from ChatscriptParser?
-- Can we reuse more logic between chat-letters.gd 'where is my head' and food-items.gd 'where is my mouth'?
-- Consider changing PuzzleScore's name or splitting it up. It does a lot more than track the score.
-
-- ---------
-
 - Scrutinize code which iterates over all nodes in group; is there a faster way
 - Revisit the relationship between SceneTransition and SceneTransitionCover. Should it seek out SceneTransitionCover when the scene changes? Does it make sense for SceneTransition to fire these events instead of SceneTransitionCover?
 - ChattableManager shouldn't need to iterate over all nodes in group every frame; it could use a collision or a timer
