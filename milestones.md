@@ -18,7 +18,7 @@ Later milestones represent steps necessary to truly call the game "complete" and
 
 ✅ **(v0.23) Cutscene Framework:** Initial framework for cutscenes. New scripting logic, creature behavior and visual cues necessary to facilitate storytelling.
 
-**(v0.24) Performance Improvements:** Performance improvements. The game should be playable at a good frame rate on mobile devices and desktop PCs. The game should be able to handle anywhere from 5-50 creatures at once. It should be able to handle large sprawling worlds with tons of creatures, scenery and terrain.
+✅ **(v0.24) Performance Improvements:** Performance improvements. The game should be playable at a good frame rate on mobile devices and desktop PCs. The game should be able to handle anywhere from 5-50 creatures at once. It should be able to handle large sprawling worlds with tons of creatures, scenery and terrain.
 
 **(v0.26) First progression gate, January 2021:** First draft of a completed progression gate, complete with an overworld, environment, cutscenes, characters and story. This also includes about 8 fully fleshed-out characters, with different personality archetypes and vocal quirks. 
 
@@ -92,3 +92,7 @@ We'll hire some streamers on Twitch to try out our game on stream and provide fe
   - Mailing list?
   - Website? (turbo-fat.com? poobslag.com/turbofat? aporter.org/turbofat?)
   - Trailer (post on youtube, elsewhere? hire video editor from fiverr.com?)
+
+## Giving back to Godot
+
+  - Upload reusable shaders to https://godotshaders.com/
