@@ -32,16 +32,6 @@ Later milestones represent steps necessary to truly call the game "complete" and
 
 **(v1.00) 1.0, November 2021:** Additional bugfixes, refactoring, performance improvements, polish, improved assets, improved dialog, additional music. Building/interacting with community, adding requested 'nice to have' features.
 
-## Current milestone (v0.23)
-
-### Goals:
-
-  * [Stories for Milestone v0.23](https://github.com/Poobslag/turbofat/milestone/7)
-
-### Stretch goals:
-
-  * *(none yet!)*
-
 # Community milestones
 
 A community can't develop around a game that doesn't exist, so the first priority is getting the game to a playable state. But once that's established, we need to be proactive about getting people interested in the game.
