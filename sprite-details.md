@@ -8,6 +8,8 @@ Paint Tool SAI is used for painting sprites.
 
 Clip Studio Paint is used for painting sprites, as well as animation.
 
+Overworld assets are inked in CSP with a 5-pixel brush. Large static assets (buildings, trees) have their canvas size rounded up to the nearest 50x50 pixel increment.
+
 # Aseprite
 
 Aseprite generates the sprite sheets and inserts padding and extrusion.
