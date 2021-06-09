@@ -14,31 +14,25 @@ Overworld assets are inked in CSP with a 5-pixel brush. Large static assets (bui
 
 Aseprite generates the sprite sheets and inserts padding and extrusion.
 
-## Exporting Sprites
+## Customer Sprites, Sprite Sheets
 
-Sprites larger than 1000x1000 should always be packed using Aseprite, with the following settings:
+Sprite sheets larger than 1000x1000 should always be packed using Aseprite, with the following settings:
 
   * layout: packed
   * borders: spacing=5, trim_cels=yes
   * output: json_data=yes, type=array, metadata=none
 
-Sprites smaller than 1000x1000 can be packed or left in a grid layout. Enable extrusion as necessary and add 1 px of spacing.
-
-Some seaming is still occasionally visible when large textures do not conform to even powers of 2. For example, a background with a size of 1748x250 had a visible seam along its bottom edge, even though its bottom edge had an alpha component of '0'. Changing its size to 1748x256 removed the seam.
+Sprite sheets smaller than 1000x1000 can be packed or left in a grid layout. Enable extrusion as necessary and add 1 px of spacing.
 
 Most customer sprites can be drawn facing forwards or backwards. When this is a consideration, frame [0] in the sprite sheet should be empty, frame [1] should be forward, and frame [2] should be backward. This allows animations or code to be written more consistently.
 
 Customer sprites are drawn in four colors: black, red, green and blue. Black corresponds to an outline, red corresponds to the character's primary color. Green and blue correspond to other colors, such as the color of their horns or eyes. These colors are recolored during the game using a special shader.
 
-## Importing Sprites
+## Other Textures
 
-Customer sprites in Aseprite can be imported using the following values:
+For **tile textures**, they should be manually extruded by 2 pixels in all directions to avoid seaming. However, the outside edges of the tile's linework should not be extruded, otherwise there will be bumps where the lines overlap.
 
-| field | value |
-| - | - |
-| x, y | 1, 1 |
-| width, height | 1024, 1024 |
-| padding | 3, 3 |
+For **large textures**, some seaming is still occasionally visible when they do not conform to even powers of 2. For example, a background with a size of 1748x250 had a visible seam along its bottom edge, even though its bottom edge had an alpha component of '0'. Changing its size to 1748x256 removed the seam.
 
 ## Troubleshooting
 
