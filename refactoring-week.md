@@ -6,3 +6,4 @@ Refactoring week occurs the week after a major milestone release. Milestone rele
 - ChatBoolParser's 'end' field is redundant -- it can be calculated with 'start' and the token length
 - ChatBoolParser uses a lot of recursion and indirection; can it be rewritten to avoid so many nested calls?
 - Replace `= !` references with `= not`... And, other exclamation point references too
+- Rename `locked_until` to `unlocked_if` for consistency with other `skip_if` type conditions
