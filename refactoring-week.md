@@ -9,3 +9,6 @@ Refactoring week occurs the week after a major milestone release. Milestone rele
 - Rename `locked_until` to `unlocked_if` for consistency with other `skip_if` type conditions
 - Consider changing `unlocked_if`, `locked_until`, `prioritized_if` to present tense: `unlock_if`, `lock_until`, `prioritize_if`
 - Write a command line script which sorts all connection signals (in `delint.sh`?), to prevent unnecessary/obscured `.tcsn` changes
+- Add an easy way to enable/disable chat flags in the CutsceneDemo.
+- CutsceneDemo needs a way to avoid retyping the cutscene name over and over
+- `reset creature` should also reset stuff like EmoteGlow's rotation, EmoteBrain's position -- anything which changes after randomizing the creature and playing with some moods
