@@ -12,3 +12,11 @@ Refactoring week occurs the week after a major milestone release. Milestone rele
 - Add an easy way to enable/disable chat flags in the CutsceneDemo.
 - CutsceneDemo needs a way to avoid retyping the cutscene name over and over
 - `reset creature` should also reset stuff like EmoteGlow's rotation, EmoteBrain's position -- anything which changes after randomizing the creature and playing with some moods
+- chat-advancer.gd has to translate between 'link choices' and 'chat choices' which is awkward. Can we do something different?
+- Grep statements should provide context: Long lines, bad whitespace, missing type hints, etc. Something like this:
+```
+if grep -R -n "[foo]" --include="*.chat" project/assets
+then
+  echo " (sanitized non-ascii characters)"
+fi
+```
