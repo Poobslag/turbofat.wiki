@@ -161,3 +161,4 @@ Here is a comprehensive list of metadata items supported by the Chatscript parse
   * `(john exits)` - The creature with an id of `john` fades out of the scene.
   * `(john mood ^O^)` - The creature with an id of `john` changes their mood.
   * `(say_if chat_finished chat/boatricia/hi)` - The preceding line is only spoken if the condition is met.
+  * `(link_if chat_finished chat/boatricia/hi)` - The preceding dialog choice is only available if the condition is met.
