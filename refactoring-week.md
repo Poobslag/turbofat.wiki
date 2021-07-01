@@ -20,3 +20,4 @@ then
   echo " (sanitized non-ascii characters)"
 fi
 ```
+- Does OverworldCamera need to react to so many OverworldUi events? Could it maybe just have one signal for something like 'the camera needs to move?'
