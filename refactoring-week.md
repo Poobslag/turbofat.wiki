@@ -21,3 +21,7 @@ then
 fi
 ```
 - Does OverworldCamera need to react to so many OverworldUi events? Could it maybe just have one signal for something like 'the camera needs to move?'
+- Can `level-select.gd` reference its LevelButtons instance with a NodePath?
+- Is the second argument in `ChatLibrary.chat_tree_for_creature_id()` still used?
+- Change miscellaneous_settings to misc_settings
+- Opening scenes (MainMenu.tscn, TutorialMenu.tscn) is changing their whitespace. Can we open every .tscn (or at least the common ones) to get these changes out of the way?
