@@ -25,3 +25,4 @@ fi
 - Is the second argument in `ChatLibrary.chat_tree_for_creature_id()` still used?
 - Change miscellaneous_settings to misc_settings
 - Opening scenes (MainMenu.tscn, TutorialMenu.tscn) is changing their whitespace. Can we open every .tscn (or at least the common ones) to get these changes out of the way?
+- need a less clunky/separated way of handling cutscene state... currently it's manipulated by puzzle.gd, and by set_launched_level. places like level-buttons.gd, puzzle.gd and overworld-ui.gd all need to check 'is this cutscene skipped'. it should be simpler and more centralized
