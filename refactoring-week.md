@@ -6,7 +6,6 @@ Refactoring week occurs the week after a major milestone release. Milestone rele
 - ChatBoolParser's 'end' field is redundant -- it can be calculated with 'start' and the token length
 - ChatBoolParser uses a lot of recursion and indirection; can it be rewritten to avoid so many nested calls?
 - Replace `= !` references with `= not`... And, other exclamation point references too
-- Write a command line script which sorts all connection signals (in `delint.sh`?), to prevent unnecessary/obscured `.tcsn` changes
 - Add an easy way to enable/disable chat flags in the CutsceneDemo.
 - CutsceneDemo needs a way to avoid retyping the cutscene name over and over
 - `reset creature` should also reset stuff like EmoteGlow's rotation, EmoteBrain's position -- anything which changes after randomizing the creature and playing with some moods
@@ -22,5 +21,4 @@ fi
 - Can `level-select.gd` reference its LevelButtons instance with a NodePath?
 - Is the second argument in `ChatLibrary.chat_tree_for_creature_id()` still used?
 - Change miscellaneous_settings to misc_settings
-- Opening scenes (MainMenu.tscn, TutorialMenu.tscn) is changing their whitespace. Can we open every .tscn (or at least the common ones) to get these changes out of the way?
 - need a less clunky/separated way of handling cutscene state... currently it's manipulated by puzzle.gd, and by set_launched_level. places like level-buttons.gd, puzzle.gd and overworld-ui.gd all need to check 'is this cutscene skipped'. it should be simpler and more centralized
