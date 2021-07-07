@@ -5,10 +5,8 @@ Refactoring week occurs the week after a major milestone release. Milestone rele
 - Replace special IDs in tilemaps (impassible tiles, countertop tiles) with blatantly unique IDs (87160, 32691). This will reduce the likelihood of other tiles randomly overlapping our IDs, and will make them easier to CTRL+F
 - ChatBoolParser's 'end' field is redundant -- it can be calculated with 'start' and the token length
 - ChatBoolParser uses a lot of recursion and indirection; can it be rewritten to avoid so many nested calls?
-- Replace `= !` references with `= not`... And, other exclamation point references too
 - Add an easy way to enable/disable chat flags in the CutsceneDemo.
 - CutsceneDemo needs a way to avoid retyping the cutscene name over and over
-- `reset creature` should also reset stuff like EmoteGlow's rotation, EmoteBrain's position -- anything which changes after randomizing the creature and playing with some moods
 - chat-advancer.gd has to translate between 'link choices' and 'chat choices' which is awkward. Can we do something different?
 - Grep statements should provide context: Long lines, bad whitespace, missing type hints, etc. Something like this:
 ```
@@ -18,7 +16,5 @@ then
 fi
 ```
 - Does OverworldCamera need to react to so many OverworldUi events? Could it maybe just have one signal for something like 'the camera needs to move?'
-- Can `level-select.gd` reference its LevelButtons instance with a NodePath?
-- Is the second argument in `ChatLibrary.chat_tree_for_creature_id()` still used?
 - Change miscellaneous_settings to misc_settings
 - need a less clunky/separated way of handling cutscene state... currently it's manipulated by puzzle.gd, and by set_launched_level. places like level-buttons.gd, puzzle.gd and overworld-ui.gd all need to check 'is this cutscene skipped'. it should be simpler and more centralized
