@@ -3,8 +3,6 @@ Refactoring week occurs the week after a major milestone release. Milestone rele
 # Refactoring backlog
 
 - Replace special IDs in tilemaps (impassible tiles, countertop tiles) with blatantly unique IDs (87160, 32691). This will reduce the likelihood of other tiles randomly overlapping our IDs, and will make them easier to CTRL+F
-- ChatBoolParser's 'end' field is redundant -- it can be calculated with 'start' and the token length
-- ChatBoolParser uses a lot of recursion and indirection; can it be rewritten to avoid so many nested calls?
 - chat-advancer.gd has to translate between 'link choices' and 'chat choices' which is awkward. Can we do something different?
 - Grep statements should provide context: Long lines, bad whitespace, missing type hints, etc. Something like this:
 ```
