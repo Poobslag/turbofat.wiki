@@ -88,8 +88,11 @@ Non-trivial parameters should be documented as well. If the documentation spans 
 
 ```
 """
-Here is an example description. The description should wrap if it is more than 120 characters long. This comment is
-long enough to wrap, so it is wrapped at 120 characters.
+Here is an example description.
+
+The first line should succinctly describe the method's purpose. It can be supplemented with a more detailed description
+afterwards. The description should wrap if it is more than 120 characters long. This comment is long enough to wrap, so
+it is wrapped at 120 characters.
 
 Parameters:
 	'param_foo': Description of parameter foo, indented with a single tab.
@@ -97,6 +100,9 @@ Parameters:
 	'param_bar': Description of parameter bar. The description should wrap to a newline prefixed with two tabs
 		if it is more than 120 characters long. This line is long enough to wrap, so it is wrapped at 120
 		characters.
+
+Returns:
+	Description of the method's return type and purpose, if the response isn't obvious.
 """
 ```
 
