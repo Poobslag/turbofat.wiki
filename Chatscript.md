@@ -23,7 +23,7 @@ This section is optional and defines the location for a cutscene. It's unnecessa
 [characters]
 player, p1, restaurant-1
 sensei, s1, restaurant-4
-bones, b, restaurant-8
+bones, b, !restaurant-8
 ```
 
 This section is optional and defines the creatures in the scene, aliases, and spawn IDs. It's used for cutscenes which need to define which characters are present and where they appear. It's unnecessary for regular conversations.
@@ -33,6 +33,7 @@ This section is optional and defines the creatures in the scene, aliases, and sp
   * `<creature-id>`: The ID of a creature in a cutscene.
   * `<creature-alias>`: An abbreviated way to refer to the creature in dialog.
   * `<spawn-id>`: (Optional) The ID of the spawn location where this creature should spawn. This is necessary for cutscenes, but not needed for regular conversations.
+    * If preceded with `!`, the creature will spawn invisible. This is useful for creatures which appear mid-cutscene.
 
 # Dialog
 
@@ -162,3 +163,4 @@ Here is a comprehensive list of metadata items supported by the Chatscript parse
   * `(john mood ^O^)` - The creature with an id of `john` changes their mood.
   * `(say_if chat_finished chat/boatricia/hi)` - The preceding line is only spoken if the condition is met.
   * `(link_if chat_finished chat/boatricia/hi)` - The preceding dialog choice is only available if the condition is met.
+  * `(john faces right)` - The creature with an id of 'john' turns to face right. Supported directions include `left`, `right`, `se`, `sw`, `nw` and `ne`
