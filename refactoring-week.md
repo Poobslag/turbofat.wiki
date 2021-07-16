@@ -2,4 +2,4 @@ Refactoring week occurs the week after a major milestone release. Milestone rele
 
 # Refactoring backlog
 
-- _Hooray! The refactoring backlog is empty!_
+- `old-save.gd` alternates between `save_item["value"]` and `save_item.value`. It should be consistent
