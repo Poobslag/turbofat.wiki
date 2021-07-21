@@ -21,9 +21,9 @@ This section is optional and defines the location for a cutscene. It's unnecessa
 
 ```
 [characters]
-player, p1, restaurant-1
-sensei, s1, restaurant-4
-bones, b, !restaurant-8
+player, p1, restaurant_1
+sensei, s1, restaurant_4
+bones, b, !restaurant_8
 ```
 
 This section is optional and defines the creatures in the scene, aliases, and spawn IDs. It's used for cutscenes which need to define which characters are present and where they appear. It's unnecessary for regular conversations.
@@ -66,9 +66,9 @@ The dialog section begins with the default dialog branch, which does not have a 
 
 ```
 b: /._. Ohhh. Actually, I really gotta work out tonight. I already missed two nights this week. I can't miss a third night.
-[you-need-exercise] Yeah, you're looking a little chunky
-[yay-exercise] That's some good discipline!
-[boo-exercise] Well, can we hang out tomorrow?
+[you_need_exercise] Yeah, you're looking a little chunky
+[yay_exercise] That's some good discipline!
+[boo_exercise] Well, can we hang out tomorrow?
 ```
 
 Dialog can end in a list of one or more choices. If there is only one branch provided, this dialog branch will automatically redirect to that branch. If there are two or more branches, the player will be offered a choice.
@@ -83,7 +83,7 @@ Dialog can end in a list of one or more choices. If there is only one branch pro
 ## Additional dialog branches
 
 ```
-[you-need-exercise]
+[you_need_exercise]
 p1: /._. Heh yeah, I thought you were looking a little chunky around the middle.
 b: .__.; W-what!?!
 ```
@@ -163,5 +163,5 @@ Here is a comprehensive list of metadata items supported by the Chatscript parse
   * **faces** `(john faces right)` The creature with an id of 'john' turns to face right. Supported directions include `left`, `right`, `se`, `sw`, `nw` and `ne`
   * **link_if** `(link_if chat_finished chat/boatricia/hi)` The preceding dialog choice is only available if the condition is met.
   * **mood** `(john mood ^O^)` The creature with an id of `john` changes their mood.
-  * **next scene** `(next scene chat/boatricia/hi)` Schedule another cutscene to play immediately after this cutscene.
+  * **next_scene** `(next_scene chat/boatricia/hi)` Schedule another cutscene to play immediately after this cutscene.
   * **say_if** `(say_if chat_finished chat/boatricia/hi)` The preceding line is only spoken if the condition is met.
