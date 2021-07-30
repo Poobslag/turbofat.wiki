@@ -13,3 +13,5 @@ Refactoring week occurs the week after a major milestone release. Milestone rele
 - ObjectSpawner/CreatureSpawner's overworld_world_path should default to "../..". This would prevent us from needing to assign it as much, and cut down on cruft in Overworld.tscn
 - Is there a way to reuse the common stuff from OldPlayerSave and OldSystemSave? or PlayerSave and SystemSave? They have some common code.
 - The backwards-compatibility 'convert' functions are almost the same, except for what they do with each save item. They could maybe be rewritten to use a common function which takes a callback, e.g `upgrade_save_items("process_1873")`
+- Settings scripts and scenes should have their own folder; `main/ui/settings`?
+- ChatHistory's 'prefix' logic is slightly nonsensical. For a chat like `level/marsh/pulling_for_bones_100`, it is checking the counts for something nonsensical like `level/marsh`
