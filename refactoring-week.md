@@ -7,3 +7,9 @@ Refactoring week occurs the week after a major milestone release. Milestone rele
 - Remove unused 'next_chat_tree' field. This was used before 'preroll' and 'postroll' cutscenes were a thing.
 - Replace chat_path with chat_key. Instead of creatures/chattables referencing full chat_paths like 'res://assets/main/chat/meet-the-competition.chat' we should be able to reference chat_keys like 'chat/meet-the-competition'
 - Move/rename ChatHistory.path_from_history_key. It's not history specific, it should be something like 'path_from_chat_key' and should be somewhere else.
+- tutorial_module_scene and creature_outline_scene should use names like 'TutorialModuleScene' and 'CreatureOutlineScene'. TargetPackedScene and CreaturePackedScene should use names like 'TargetScene' and 'CreatureScene'. This naming convention should be in our guidelines.
+- If `overworld-world.gd`'s `add_creature()` method was replaced with something like `process_spawned_creature()`, perhaps `creature-spawner.gd` and `obstacle-spawner.gd` could be more similar
+- The delint script should seek/fix spaces at the end of lines. (Tabs are OK.)
+- ObjectSpawner/CreatureSpawner's overworld_world_path should default to "../..". This would prevent us from needing to assign it as much, and cut down on cruft in Overworld.tscn
+- Is there a way to reuse the common stuff from OldPlayerSave and OldSystemSave? or PlayerSave and SystemSave? They have some common code.
+- The backwards-compatibility 'convert' functions are almost the same, except for what they do with each save item. They could maybe be rewritten to use a common function which takes a callback, e.g `upgrade_save_items("process_1873")`
