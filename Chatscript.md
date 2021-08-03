@@ -165,3 +165,4 @@ Here is a comprehensive list of metadata items supported by the Chatscript parse
   * **mood** `(john mood ^O^)` The creature with an id of `john` changes their mood.
   * **next_scene** `(next_scene chat/boatricia/hi)` Schedule another cutscene to play immediately after this cutscene.
   * **say_if** `(say_if chat_finished chat/boatricia/hi)` The preceding line is only spoken if the condition is met.
+  * **start_if** `(start_if chat_finished chat/boatricia/hi)` The scene will start with this branch if the condition is met. If a scene has multiple `start_if` conditions, they should be mutually exclusive.
