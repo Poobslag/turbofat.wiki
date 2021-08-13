@@ -15,7 +15,16 @@ This section is optional, and defines the cutscript format version and any other
 outdoors
 ```
 
-This section is optional and defines the location for a cutscene. It's unnecessary for regular conversations.
+This section is optional and defines the location for a cutscene. It's unnecessary for non-cutscene conversations.
+
+# Destination
+
+```
+[destination]
+outdoors
+```
+
+This section is optional and defines where the player ends up after a cutscene. It's unnecessary for non-cutscene conversations.
 
 # Characters
 
@@ -177,3 +186,5 @@ Here is a comprehensive list of metadata items supported by the Chatscript parse
   * **next_scene** `(next_scene chat/boatricia/hi)` Schedule another cutscene to play immediately after this cutscene.
   * **say_if** `(say_if chat_finished chat/boatricia/hi)` The preceding line is only spoken if the condition is met.
   * **start_if** `(start_if chat_finished chat/boatricia/hi)` The scene will start with this branch if the condition is met. If a scene has multiple `start_if` conditions, they should be mutually exclusive.
+  * **start_walking** Makes stopped creatures continue walking during prologue/epilogue scenes.
+  * **stop_walking** Makes creatures stop walking during prologue/epilogue scenes.
