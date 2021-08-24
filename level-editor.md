@@ -70,9 +70,11 @@ the player with the expectation of them getting 150 lines. That '150 lines' is t
     * **success_condition.type:** `customers`, `lines`, `pieces`, `score`, `time_under`
     * **success_condition.value:** `5`, `60`, `1000`
     * **success_condition.lenient_value:** A marathon mode might end when the player clears 1,000 lines, but we only grade 
+  * **timers:** Timers which cause strange things to happen during a level.
+    * **timers.interval**: How frequently the timer should fire, measured in seconds.
   * **triggers:** Triggers which cause strange things to happen during a level.
     * **triggers.phase**: `rotated_right`, `rotated_left`, `rotated_twice`, `initial_rotated_right`, `initial_rotated_left`, `initial_rotated_twice`
-    * **triggers.effect**: `rotate_next_pieces`
+    * **triggers.effect**: `rotate_next_pieces`, `insert_line`
 ## Ideas
 
   * **blocks_start:** `preset`
