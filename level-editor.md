@@ -57,6 +57,7 @@ Scenarios are stored in json files which define things how you win, how you lose
     * `start_scenario ultra_normal`: When the scenario is started, a different scenario is swapped in instead. Used for tutorials.
     * `no_clear_on_finish`: When finishing the level, don't do the usual final all_clear animation.
     * `enhance_combo_fx`: Makes the combo visuals more noticable. Used in combo-centric tutorials so that the player can more easily tell when they need to maintain a combo.
+    * `tile_set veggie`
   * **piece_types:** The selection of pieces provided to the player.
     * `ordered_start`: If true, the start pieces always appear in the same order instead of being shuffled.
     * `piece_j`, `piece_l`, `piece_o`: Pieces which provided during a scenario.
