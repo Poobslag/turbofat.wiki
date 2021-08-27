@@ -18,3 +18,7 @@ Refactoring week occurs the week after a major milestone release. Milestone rele
 - Currently, the player's definition is handled in a convoluted way. It's not loaded in Creature.gd, and instead the Player.gd and WalkingBuddy.gd scripts have special steps for loading it. Is there a reason it needs to be handled this way? Either change it so it's handled like everything else, or leave a comment clarifying why it needs to be handled weird.
 - Multiple places have logic saying, 'If we're not playing chill bgm and not fading in, then do this.' This could be centralized in MusicPlayer
 - NarrationLinePanel and ChatLinePanel share a lot of common logic and copy/paste code. The 'calculate pauses' and 'show some characters' logic could be extracted or reused.
+- Extract RankResult.BEST_RANK constant for use in rank calculator, rank result
+- level_key_from_path should work OK for file paths like 'C:\'
+- LevelEditor's 'level_name' should really be 'level_id'
+- puzzle.gd sets 'ShadowMap.piece_tile_map' which looks out of place. Can we do this a better way?
