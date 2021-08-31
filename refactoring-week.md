@@ -2,7 +2,6 @@ Refactoring week occurs the week after a major milestone release. Milestone rele
 
 # Refactoring backlog
 
-- `old-save.gd` alternates between `save_item["value"]` and `save_item.value`. It should be consistent
 - The delint script should seek/fix spaces at the end of .gd, .chat files. (Tabs are OK.)
 - Extract RankResult.BEST_RANK constant for use in rank calculator, rank result
 - Move/rename ChatHistory.path_from_history_key. It's not history specific, it should be something like 'path_from_chat_key' and should be somewhere else.
@@ -21,9 +20,7 @@ Refactoring week occurs the week after a major milestone release. Milestone rele
 
 ----
 
-- The backwards-compatibility 'convert' functions are almost the same, except for what they do with each save item. They could maybe be rewritten to use a common function which takes a callback, e.g `upgrade_save_items("process_1873")`
 - If `overworld-world.gd`'s `add_creature()` method was replaced with something like `process_spawned_creature()`, perhaps `creature-spawner.gd` and `obstacle-spawner.gd` could be more similar
 - level_key_from_path should work OK for file paths like 'C:\'; LevelEditor's 'level_name' should really be 'level_id'
-- Is there a way to reuse the common stuff from OldPlayerSave and OldSystemSave? or PlayerSave and SystemSave? They have some common code.
 - ChatHistory's 'prefix' logic is slightly nonsensical. For a chat like `level/marsh/pulling_for_bones_100`, it is checking the counts for something nonsensical like `level/marsh`
 - puzzle.gd sets 'ShadowMap.piece_tile_map' which looks out of place. Can we do this a better way?
