@@ -2,7 +2,6 @@ Refactoring week occurs the week after a major milestone release. Milestone rele
 
 # Refactoring backlog
 
-- Settings scripts and scenes should have their own folder; `main/ui/settings`?
 - tutorial_module_scene and creature_outline_scene should use names like 'TutorialModuleScene' and 'CreatureOutlineScene'. TargetPackedScene and CreaturePackedScene should use names like 'TargetScene' and 'CreatureScene'. This naming convention should be in our guidelines.
 - Remove unused 'next_chat_tree' field. This was used before 'preroll' and 'postroll' cutscenes were a thing.
 - ObjectSpawner/CreatureSpawner's overworld_world_path should default to "../..". This would prevent us from needing to assign it as much, and cut down on cruft in Overworld.tscn
