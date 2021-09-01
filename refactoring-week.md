@@ -2,8 +2,6 @@ Refactoring week occurs the week after a major milestone release. Milestone rele
 
 # Refactoring backlog
 
-- Extract RankResult.BEST_RANK constant for use in rank calculator, rank result
-- Move/rename ChatHistory.path_from_history_key. It's not history specific, it should be something like 'path_from_chat_key' and should be somewhere else.
 - Settings scripts and scenes should have their own folder; `main/ui/settings`?
 - tutorial_module_scene and creature_outline_scene should use names like 'TutorialModuleScene' and 'CreatureOutlineScene'. TargetPackedScene and CreaturePackedScene should use names like 'TargetScene' and 'CreatureScene'. This naming convention should be in our guidelines.
 - Remove unused 'next_chat_tree' field. This was used before 'preroll' and 'postroll' cutscenes were a thing.
@@ -14,7 +12,6 @@ Refactoring week occurs the week after a major milestone release. Milestone rele
 
 - Extract constants classes for scripts where import order matters, such as creature constants, overworld constants, and creature orientation. These should be separated into classes which have nothing but constants, which can be imported first.
 - Currently, the player's definition is handled in a convoluted way. It's not loaded in Creature.gd, and instead the Player.gd and WalkingBuddy.gd scripts have special steps for loading it. Is there a reason it needs to be handled this way? Either change it so it's handled like everything else, or leave a comment clarifying why it needs to be handled weird.
-- Replace chat_path with chat_key. Instead of creatures/chattables referencing full chat_paths like 'res://assets/main/chat/meet-the-competition.chat' we should be able to reference chat_keys like 'chat/meet-the-competition'
 - NarrationLinePanel and ChatLinePanel share a lot of common logic and copy/paste code. The 'calculate pauses' and 'show some characters' logic could be extracted or reused.
 
 ----
