@@ -2,7 +2,6 @@ Refactoring week occurs the week after a major milestone release. Milestone rele
 
 # Refactoring backlog
 
-- The delint script should seek/fix spaces at the end of .gd, .chat files. (Tabs are OK.)
 - Extract RankResult.BEST_RANK constant for use in rank calculator, rank result
 - Move/rename ChatHistory.path_from_history_key. It's not history specific, it should be something like 'path_from_chat_key' and should be somewhere else.
 - Settings scripts and scenes should have their own folder; `main/ui/settings`?
