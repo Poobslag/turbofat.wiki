@@ -2,13 +2,6 @@ Refactoring week occurs the week after a major milestone release. Milestone rele
 
 # Refactoring backlog
 
-- tutorial_module_scene and creature_outline_scene should use names like 'TutorialModuleScene' and 'CreatureOutlineScene'. TargetPackedScene and CreaturePackedScene should use names like 'TargetScene' and 'CreatureScene'. This naming convention should be in our guidelines.
-- Remove unused 'next_chat_tree' field. This was used before 'preroll' and 'postroll' cutscenes were a thing.
-- ObjectSpawner/CreatureSpawner's overworld_world_path should default to "../..". This would prevent us from needing to assign it as much, and cut down on cruft in Overworld.tscn
-- Multiple places have logic saying, 'If we're not playing chill bgm and not fading in, then do this.' This could be centralized in MusicPlayer
-
-----
-
 - Extract constants classes for scripts where import order matters, such as creature constants, overworld constants, and creature orientation. These should be separated into classes which have nothing but constants, which can be imported first.
 - Currently, the player's definition is handled in a convoluted way. It's not loaded in Creature.gd, and instead the Player.gd and WalkingBuddy.gd scripts have special steps for loading it. Is there a reason it needs to be handled this way? Either change it so it's handled like everything else, or leave a comment clarifying why it needs to be handled weird.
 - NarrationLinePanel and ChatLinePanel share a lot of common logic and copy/paste code. The 'calculate pauses' and 'show some characters' logic could be extracted or reused.
