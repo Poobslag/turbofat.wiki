@@ -8,7 +8,5 @@ Refactoring week occurs the week after a major milestone release. Milestone rele
 
 ----
 
-- If `overworld-world.gd`'s `add_creature()` method was replaced with something like `process_spawned_creature()`, perhaps `creature-spawner.gd` and `obstacle-spawner.gd` could be more similar
-- level_key_from_path should work OK for file paths like 'C:\'; LevelEditor's 'level_name' should really be 'level_id'
 - ChatHistory's 'prefix' logic is slightly nonsensical. For a chat like `level/marsh/pulling_for_bones_100`, it is checking the counts for something nonsensical like `level/marsh`
 - puzzle.gd sets 'ShadowMap.piece_tile_map' which looks out of place. Can we do this a better way?
