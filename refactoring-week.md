@@ -3,3 +3,5 @@ Refactoring week occurs the week after a major milestone release. Milestone rele
 # Refactoring backlog
 
 - range(0, x) is redundant, and can just be range(x)
+- Maybe 'starseed' can be a parent scene with a star and a seed child sprite. This would let us get rid of the goofy 'base scale' property for animating things.
+- 'piece_changed' could use a less misleading name. The phrase piece_changed sounds like it refers to the piece changing into a new piece. (I have no idea what that new name should be.)
