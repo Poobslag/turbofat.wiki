@@ -2,4 +2,4 @@ Refactoring week occurs the week after a major milestone release. Milestone rele
 
 # Refactoring backlog
 
-- The backlog is empty! Hooray!
+- range(0, x) is redundant, and can just be range(x)
