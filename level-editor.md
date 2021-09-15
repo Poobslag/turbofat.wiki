@@ -36,7 +36,6 @@ Scenarios are stored in json files which define things how you win, how you lose
 
 ## Current implementation
 
-  * **blocks_start:** Blocks/boxes which begin on the playfield. `tiles`
   * **blocks_during:** Blocks/boxes which appear or disappear while the game is going on. `clear_on_top_out`
     * **blocks_during.line_clear_type:** Whether lines drop when the player clears a line. `default`, `float`, `float_fall`
   * **combo_break:** Things that disrupt the player's combo. `veg_row`
@@ -45,10 +44,6 @@ Scenarios are stored in json files which define things how you win, how you lose
     * **finish_condition.type:** `customers`, `lines`, `pieces`, `score`, `time_over`
     * **finish_condition.value:** `5`, `60`, `1000`
   * **input_replay:** A set of computer-controlled piece inputs. This is used to steer pieces around during tutorials, and will prevent the player from controlling the piece.
-  * **speed_ups:** Requirements to speed up and make the game harder.
-    * **speed_ups.type:** `lines`, `time_over`
-    * **speed_ups.value:** `5`, `60`, `1000`
-    * **speed_ups.speed:** `1`, `A6`, `FB`
   * **lose_condition:** How the player loses. For some scenarios, the player might lose in the middle of a level if they don't make enough blocks, or don't play quickly enough.
     * `top_out 1`, `top_out 999999`: Player loses if they top out too many times. _(Default: top_out 3)_
     * `finish_on_lose`: If the player loses, the 'finish' screen is shown and it is not recorded as a loss. Used for sandbox modes.
@@ -65,12 +60,18 @@ Scenarios are stored in json files which define things how you win, how you lose
     * `start_piece_j`, `start_piece_l`, `start_piece_o`: Pieces provided at the start of a scenario. If multiple pieces are specified, they're shuffled.
   * **rank:** Tweaks to rank calculation. `box_factor`, `combo_factor`, `customer_combo`, `hide_results`, `leftover_lines`, `top_out_penalty`, `success_bonus`, `unranked`, `extra_seconds_per_piece`
   * **score:** Rules for scoring points. `veg_row 5`, `veg_row 15`, `snack_all 0`, `snack_all 1`, `cake_all 2`
+  * **speed_ups:** Requirements to speed up and make the game harder.
+    * **speed_ups.type:** `lines`, `time_over`
+    * **speed_ups.value:** `5`, `60`, `1000`
+    * **speed_ups.speed:** `1`, `A6`, `FB`
   * **start_speed:** The speed the player starts on. `0`, `A5`, `FA`
 the player with the expectation of them getting 150 lines. That '150 lines' is the lenient value. `100`, `200`, `500`
   * **success_condition:** How the player succeeds. When the player succeeds, there's a big fanfare and celebration, it should be used for accomplishments such as surviving 10 minutes or getting 1,000 points.
     * **success_condition.type:** `customers`, `lines`, `pieces`, `score`, `time_under`
     * **success_condition.value:** `5`, `60`, `1000`
     * **success_condition.lenient_value:** A marathon mode might end when the player clears 1,000 lines, but we only grade 
+  * **tiles/start:** Sets of blocks which are shown initially, or appear during the game.
+    * **tiles.start**: A set of blocks which is shown initially.
   * **timers:** Timers which cause strange things to happen during a level.
     * **timers.interval**: How frequently the timer should fire, measured in seconds.
   * **triggers:** Triggers which cause strange things to happen during a level.
@@ -81,8 +82,6 @@ the player with the expectation of them getting 150 lines. That '150 lines' is t
   * **blocks_start:** `preset`
   * **blocks_during:** Blocks/boxes which appear or disappear while the game is going on. ...stuff which fills empty rows from the top, or from the bottom. `fill_columns_sss000sss`, `fill_columns_000sss000`, `dig_rows 8`, `clear_on_combo_break`
   * **combo_break:** `snack_row`, `cake_row`, `seconds 60`
-  * **speed_ups:** Requirements to level up and make the game harder.
-    * **speed_ups.type:** `customers`, `pieces`, `score`
   * **lose_condition:** `block_grade 50`, `combo_grade 70`, `speed_grade 80`
   * **next_queue:** Behavior of the next queue. `untrust 10`, `untrust 50`, `double_l`, `nice_pair 80`
   * **other:** `combo_start 10`, `blocks_visible_after_making_box`
