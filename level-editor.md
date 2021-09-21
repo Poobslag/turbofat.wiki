@@ -38,6 +38,7 @@ Scenarios are stored in json files which define things how you win, how you lose
 
   * **blocks_during:** Blocks/boxes which appear or disappear while the game is going on. `clear_on_top_out`
     * **blocks_during.line_clear_type:** Whether lines drop when the player clears a line. `default`, `float`, `float_fall`
+    * **blocks_during.pickup_type:** Whether pickups move with blocks. `default`, `float`, `float_regen`
   * **combo_break:** Things that disrupt the player's combo. `veg_row`
     * `pieces 0`, `pieces 1`, `pieces 999999`: Combo breaks if you drop this many pieces without continuing your combo. A value of '0' means you can't build combos. _(Default: pieces 2)_
   * **finish_condition:** How the player finishes. When the player finishes, they can't play anymore, and the level just ends. It should be used for limits such as serving 5 customers or clearing 10 lines.
