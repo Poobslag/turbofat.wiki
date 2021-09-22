@@ -59,7 +59,9 @@ Scenarios are stored in json files which define things how you win, how you lose
     * `piece_j`, `piece_l`, `piece_o`: Pieces which provided during a scenario.
     * `suppress_piece_rotation`, `suppress_piece_initial_rotation`: Prevents the player from rotating pieces, or from performing initial rotation
     * `start_piece_j`, `start_piece_l`, `start_piece_o`: Pieces provided at the start of a scenario. If multiple pieces are specified, they're shuffled.
-  * **rank:** Tweaks to rank calculation. `box_factor`, `combo_factor`, `customer_combo`, `hide_results`, `leftover_lines`, `top_out_penalty`, `success_bonus`, `unranked`, `extra_seconds_per_piece`
+  * **rank:** Tweaks to rank calculation. `box_factor`, `combo_factor`, `customer_combo`, `extra_seconds_per_piece`, `hide_results`, `leftover_lines`, `master_pickup_score`, `master_pickup_score_per_line` `top_out_penalty`, `success_bonus`, `unranked`
+    * **rank.show_pickups_rank**: Show the player's rating for collecting pickups on the end-of-level results screen. Also available are `show_boxes_rank`, `show_combos_rank`, `show_lines_rank`, `show_pickups_rank`, `show_pieces_rank`, `show_speed_rank`
+    * **rank.hide_boxes_rank**: Hide the player's rating for making boxes on the end-of-level results screen. Also available are `hide_boxes_rank`, `hide_combos_rank`, `hide_lines_rank`, `hide_pickups_rank`, `hide_pieces_rank`, `hide_speed_rank`
   * **score:** Rules for scoring points. `veg_row 5`, `veg_row 15`, `snack_all 0`, `snack_all 1`, `cake_all 2`
   * **speed_ups:** Requirements to speed up and make the game harder.
     * **speed_ups.type:** `lines`, `time_over`
@@ -71,8 +73,9 @@ the player with the expectation of them getting 150 lines. That '150 lines' is t
     * **success_condition.type:** `customers`, `lines`, `pieces`, `score`, `time_under`
     * **success_condition.value:** `5`, `60`, `1000`
     * **success_condition.lenient_value:** A marathon mode might end when the player clears 1,000 lines, but we only grade 
-  * **tiles/start:** Sets of blocks which are shown initially, or appear during the game.
+  * **tiles:** Sets of blocks which are shown initially, or appear during the game.
     * **tiles.start**: A set of blocks which is shown initially.
+    * **tiles.0**, **tiles.1**: Alternate set of blocks appear during the game.
   * **timers:** Timers which cause strange things to happen during a level.
     * **timers.interval**: How frequently the timer should fire, measured in seconds.
   * **triggers:** Triggers which cause strange things to happen during a level.
