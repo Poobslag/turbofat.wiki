@@ -10,3 +10,5 @@ Refactoring week occurs the week after a major milestone release. Milestone rele
 - Globally change 'push_warning', 'push_error' handling. 'push_warning' should log something and continue. 'push_error' should log something and return (like an exception).
 - 'blocks_during' should be something different now that it handles pickups too
 - RuleParser could report unparsed rules with an extra call at the end, 'verify_no_more_rules' or something like that
+- Level settings conversion logic is repeated, but SaveConverter's logic only runs once. SaveConverter's logic should be repeated too.
+- SaveConverter should be SaveUpgrader. All references to 'transform' and 'convert' related to this class should be changed to 'upgrade'.
