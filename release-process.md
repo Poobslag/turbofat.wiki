@@ -8,7 +8,7 @@ Run the `Tests.tscn` scene to verify all of the tests pass. Most importantly, th
 Apply any community monster updates.
 
 Update the [PO templates and message files](https://github.com/Poobslag/turbofat/wiki/localization#updating-the-po-template):
-  * Run `LocalizationDemo.tscn` and click `Extract`
+  * Run `ReleaseToolkit.tscn` and click `Extract Localizables`
   * Run `pybabel-extract.sh`
   * Run `msgmerge --update --backup=none -N project/assets/main/locale/es.po project/assets/main/locale/messages.pot`
 
