@@ -24,7 +24,7 @@ Later milestones represent steps necessary to truly call the game "complete" and
 
 ✅ **(v0.30) Solidify gameplay and levels, Aug-Oct 2021:** Improve core gameplay loop. Make it easier to find where to go, who to talk to. Add a chapter intro/outro, and dress up the results screen. Generate more level ideas and fill out the first progression gate with more interesting levels.
 
-**(v0.32) Performance, Story Mode Redesign, Oct-Dec 2021:** Improve performance to where everyone can run the game on browsers or on their phone. Redesign story mode to be more 'puzzle centric'.
+**(v0.32) Performance, Story Mode Redesign, Oct-Dec 2021:** Improve performance (again) to where everyone can run the game on browsers or on their phone. Redesign story mode to be more 'puzzle centric'.
 
 **(v0.36) Solidify new-player experience, Feb-Apr 2021:** Design the first 30 minutes of the game: additional tutorials, first progression gate, dialog, story. This could be looked at as a demo. This would be a good time to show off the game to people who haven't played before to see if the tutorial stands on its own.
 
