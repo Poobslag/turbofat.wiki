@@ -22,15 +22,17 @@ Later milestones represent steps necessary to truly call the game "complete" and
 
 ✅ **(v0.28) First progression gate, Apr-Aug 2021:** First draft of a completed progression gate, complete with an overworld, environment, cutscenes, characters and story. This also includes about 8 fully fleshed-out characters, with different personality archetypes and vocal quirks. 
 
-**(v0.30) Solidify gameplay and levels, Aug-Oct 2021:** Improve core gameplay loop. Make it easier to find where to go, who to talk to. Add a chapter intro/outro, and dress up the results screen. Generate more level ideas and fill out the first progression gate with more interesting levels.
+✅ **(v0.30) Solidify gameplay and levels, Aug-Oct 2021:** Improve core gameplay loop. Make it easier to find where to go, who to talk to. Add a chapter intro/outro, and dress up the results screen. Generate more level ideas and fill out the first progression gate with more interesting levels.
 
-**(v0.32) Solidify new-player experience, Oct-Dec 2021:** Design the first 30 minutes of the game: additional tutorials, first progression gate, dialog, story. This could be looked at as a demo. This would be a good time to show off the game to people who haven't played before to see if the tutorial stands on its own.
+**(v0.32) Performance, Story Mode Redesign, Oct-Dec 2021:** Improve performance to where everyone can run the game on browsers or on their phone. Redesign story mode to be more 'puzzle centric'.
 
-**(v0.56) First Alpha, Dec-Jun 2022:** Finish the remaining "main line" progression gates: opening a restaurant, hiring staff, opening additional restaurants, becoming the ultimate chef. Add a 'tower of trials' where experienced players can climb in rank. Main game should be feature complete from tutorial to credits.
+**(v0.36) Solidify new-player experience, Feb-Apr 2021:** Design the first 30 minutes of the game: additional tutorials, first progression gate, dialog, story. This could be looked at as a demo. This would be a good time to show off the game to people who haven't played before to see if the tutorial stands on its own.
 
-**(v0.70) First Beta, Jun-Oct 2022:** Implement alternate "expert" progression gates, and very hard levels. Add features for skipping the starting levels, skipping dialog, making the game more appealing for people who've played it before or mastered it. Post-game should be complete from tutorial to alternate ending, through both paths (the newgame+ path and the elite player path).
+**(v0.60) First Alpha, Apr-Jun 2022:** Finish the remaining "main line" progression gates: opening a restaurant, hiring staff, opening additional restaurants, becoming the ultimate chef. Add a 'tower of trials' where experienced players can climb in rank. Main game should be feature complete from tutorial to credits.
 
-**(v0.82) Publishing, Hype, Oct-Feb 2023:** Porting to different platforms, app stores. Achievements, pricing, licensing. Bugfixes, refactoring, performance improvements, polish, improved assets, improved dialog, additional music. Developing gameplay trailers, building buzz. Building/interacting with community, adding requested 'nice to have' features.
+**(v0.74) First Beta, Jun-Oct 2022:** Implement alternate "expert" progression gates, and very hard levels. Add features for skipping the starting levels, skipping dialog, making the game more appealing for people who've played it before or mastered it. Post-game should be complete from tutorial to alternate ending, through both paths (the newgame+ path and the elite player path).
+
+**(v0.86) Publishing, Hype, Oct-Feb 2023:** Porting to different platforms, app stores. Achievements, pricing, licensing. Bugfixes, refactoring, performance improvements, polish, improved assets, improved dialog, additional music. Developing gameplay trailers, building buzz. Building/interacting with community, adding requested 'nice to have' features.
 
 **(v1.00) 1.0, Feb-Jun 2023:** Additional bugfixes, refactoring, performance improvements, polish, improved assets, improved dialog, additional music. Building/interacting with community, adding requested 'nice to have' features.
 
