@@ -16,3 +16,5 @@ Refactoring week occurs the week after a major milestone release. Milestone rele
 - More places can use Utils.enum_from_snake_case functions. LevelTrigger.PHASE_INTS_BY_STRING, BlocksDuringRules.LINE_CLEAR_TYPES_BY_NAME, BlocksDuringRules.PICKUP_TYPES_BY_NAME
 - Tests should have simpler (or no) class comments, unless they are testing something unusual.
 - RankRules.success_bonus is a float, but RankRules.top_out_penalty is an int. They should both be floats.
+- Change "Creature Graphics" node name and scripts to "Creature Detail" to match UI
+- Change "CheckboxButton" nodes, signals in SettingsMenu (and elsewhere?) to "CheckBox". This matches Godot's naming convention; Godot has "CheckBox" and "CheckButton" but "CheckboxButton" is ambiguous.
