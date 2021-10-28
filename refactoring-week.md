@@ -18,3 +18,4 @@ Refactoring week occurs the week after a major milestone release. Milestone rele
 - RankRules.success_bonus is a float, but RankRules.top_out_penalty is an int. They should both be floats.
 - Change "Creature Graphics" node name and scripts to "Creature Detail" to match UI
 - Change "CheckboxButton" nodes, signals in SettingsMenu (and elsewhere?) to "CheckBox". This matches Godot's naming convention; Godot has "CheckBox" and "CheckButton" but "CheckboxButton" is ambiguous.
+- Change timing code to use 'msec' instead of 'usec'. Microseconds are unnecessarily specific, and other similar code such as Gut uses msec.
