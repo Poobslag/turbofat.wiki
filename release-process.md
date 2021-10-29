@@ -78,11 +78,14 @@ Milestone releases are less frequent and involve some extra steps.
 
 # Configuring your system to export
 
-## Release script prerequisites
+## Exporting to Windows
 
-The release scripts have some prerequisites which must be installed.
+1. Install [Gnu On Windows](https://github.com/bmatzelle/gow/releases). Turbo Fat's release scripts depend on the unix `zip` command, which must be available on your path. Other 'unix on windows' solutions such as Cygwin should work fine as well.
+1. Update your Rcedit path:
 
-1. (Windows) Install [Gnu On Windows](https://github.com/bmatzelle/gow/releases). Turbo Fat's release scripts depend on the unix `zip` command, which must be available on your path. Other 'unix on windows' solutions such as Cygwin should work fine as well.
+   * In the Godot editor, navigate to Editor -> Editor Settings.
+   * In the Editor Settings window, navigate to Export -> Windows and set the Rcedit path.
+     * Windows: `C:/Program Files/rcedit/rcedit-x64.exe`
 
 ## Exporting to Android
 
