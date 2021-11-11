@@ -82,28 +82,28 @@ class SomeOtherClass:
 
 ### Comments
 
-All public classes, fields and functions with a non-trivial description should be documented. A 'trivial description' is one which can be discerned from the field's name or context. For example, a `Score.add_score(score_delta: int)` function would not warrant a comment.
+All public classes, fields and functions with a non-trivial description should be documented. A 'trivial description' is one which can be discerned from the field's name or context. For example, a `Score.compute_score(level_stats: Dictionary)` would warrant a comment, but a `Score.add_score(score_delta: int)` function would not.
 
-Non-trivial parameters should be documented as well. If the documentation spans multiple lines, it should be indented with a single tab.
+If a method includes any non-trivial parameters or return values, then all parameters/return values should be documented as well.
+
+Comments should follow Godot 4.0's proposed [documentation comment syntax](https://docs.godotengine.org/en/latest/tutorials/scripting/gdscript/gdscript_documentation_comments.html#gdscript-documentation-comments), prefixing each line with a double hash symbol `##`.
 
 ```
-"""
-Here is an example description.
-
-The first line should succinctly describe the method's purpose. It can be supplemented with a more detailed description
-afterwards. The description should wrap if it is more than 120 characters long. This comment is long enough to wrap, so
-it is wrapped at 120 characters.
-
-Parameters:
-	'param_foo': Description of parameter foo, indented with a single tab.
-
-	'param_bar': Description of parameter bar. The description should wrap to a newline prefixed with two tabs
-		if it is more than 120 characters long. This line is long enough to wrap, so it is wrapped at 120
-		characters.
-
-Returns:
-	Description of the method's return type and purpose, if the response isn't obvious.
-"""
+## Here is an example description.
+## 
+## The first line should succinctly describe the method's purpose. It can be supplemented with a more detailed description
+## afterwards. The description should wrap if it is more than 120 characters long. This comment is long enough to wrap, so
+## it is wrapped at 120 characters.
+## 
+## Parameters:
+## 	'param_foo': Description of parameter foo, indented with a single tab.
+## 
+## 	'param_bar': Description of parameter bar. The description should wrap to a newline prefixed with two tabs
+## 		if it is more than 120 characters long. This line is long enough to wrap, so it is wrapped at 120
+## 		characters.
+## 
+## Returns:
+## 	Description of the method's return type and purpose, if the response isn't obvious.
 ```
 
 Some properties are decorated with getters/setters but deliberately avoid assigning the property's value. In those cases, add a comment `# virtual property; value is only exposed through getters/setters` to avoid misleading developers who expect the property to hold a value.
@@ -127,16 +127,12 @@ JSON keys and values should use `snake_case` to separate words. This is for cons
 In Godot 3.2.1, get_class() and is_class() do not return the class_name. Inject the following boilerplate as a workaround:
 
 ```
-"""
-Workaround for Godot #21789 to make get_class return class_name
-"""
+## Workaround for Godot #21789 to make get_class return class_name
 func get_class() -> String:
 	return "ExampleClass"
 
 
-"""
-Workaround for Godot #21789 to make is_class match class_name
-"""
+## Workaround for Godot #21789 to make is_class match class_name
 func is_class(name: String) -> bool:
 	return name == "ExampleClass" or .is_class(name)
 ```
