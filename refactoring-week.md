@@ -2,4 +2,4 @@ Refactoring week occurs the week after a major milestone release. Milestone rele
 
 # Refactoring backlog
 
-- *The backlog is empty! Hooray!*
+- `puzzle-messages.gd` should store nodes in onready fields
