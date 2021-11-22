@@ -3,3 +3,4 @@ Refactoring week occurs the week after a major milestone release. Milestone rele
 # Refactoring backlog
 
 - `puzzle-messages.gd` should store nodes in onready fields
+- Career mode's level select buttons should mirror `LevelSelectPanel`'s buttons, where it starts with an empty container and adds them one at a time.
