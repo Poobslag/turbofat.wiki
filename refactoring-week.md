@@ -5,3 +5,5 @@ Refactoring week occurs the week after a major milestone release. Milestone rele
 - `puzzle-messages.gd` should store nodes in onready fields
 - Career mode's level select buttons should mirror `LevelSelectPanel`'s buttons, where it starts with an empty container and adds them one at a time.
 - step meter should reuse rank milestones from puzzle.gd
+- Move moods into Creatures.Mood or Moods.Mood or somewhere else. They're not specifically for chat events, sometimes characters just emote
+- Consolidate 'Suppress SFX' mechanisms. There's currently no way to suppress mood noises, and there's a few mechanisms for 'suppress walking noises', 'suppress one kind of noise just for one frame', but these should all be the same
