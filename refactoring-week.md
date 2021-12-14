@@ -7,3 +7,4 @@ Refactoring week occurs the week after a major milestone release. Milestone rele
 - step meter should reuse rank milestones from puzzle.gd
 - Move moods into Creatures.Mood or Moods.Mood or somewhere else. They're not specifically for chat events, sometimes characters just emote
 - Consolidate 'Suppress SFX' mechanisms. There's currently no way to suppress mood noises, and there's a few mechanisms for 'suppress walking noises', 'suppress one kind of noise just for one frame', but these should all be the same
+- Money icon should have a control with a nested sprite to avoid UI issues with scaled controls
