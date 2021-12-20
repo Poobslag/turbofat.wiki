@@ -9,3 +9,4 @@ Refactoring week occurs the week after a major milestone release. Milestone rele
 - Consolidate 'Suppress SFX' mechanisms. There's currently no way to suppress mood noises, and there's a few mechanisms for 'suppress walking noises', 'suppress one kind of noise just for one frame', but these should all be the same
 - Money icon should have a control with a nested sprite to avoid UI issues with scaled controls
 - ObstacleManager could have an 'add_obstacle' method, or ways of interacting with the _obstacles node
+- `settings-menu.gd` references some long paths for things like `$Window/UiArea/Bottom/HBoxContainer/VBoxContainer3/Spacer`. These should be handled by the child component (`Bottom`?) and initialized in an `onready` variable.
