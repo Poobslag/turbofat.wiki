@@ -10,3 +10,4 @@ Refactoring week occurs the week after a major milestone release. Milestone rele
 - Money icon should have a control with a nested sprite to avoid UI issues with scaled controls
 - ObstacleManager could have an 'add_obstacle' method, or ways of interacting with the _obstacles node
 - `settings-menu.gd` references some long paths for things like `$Window/UiArea/Bottom/HBoxContainer/VBoxContainer3/Spacer`. These should be handled by the child component (`Bottom`?) and initialized in an `onready` variable.
+- delint script should check gut 'tests' string (this was merged by mistake with a bad value)
