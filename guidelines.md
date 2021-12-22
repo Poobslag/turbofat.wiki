@@ -103,7 +103,8 @@ Comments should follow Godot 4.0's proposed [documentation comment syntax](https
 ## 		characters.
 ## 
 ## Returns:
-## 	Description of the method's return type and purpose, if the response isn't obvious.
+## 	Description of the method's return type and purpose, if the response isn't obvious. If the value is long
+## 	enough that it is forced to wrap, the following lines are indented as well.
 ```
 
 Some properties are decorated with getters/setters but deliberately avoid assigning the property's value. In those cases, add a comment `# virtual property; value is only exposed through getters/setters` to avoid misleading developers who expect the property to hold a value.
