@@ -13,3 +13,4 @@ Refactoring week occurs the week after a major milestone release. Milestone rele
 - delint script should check gut 'tests' string (this was merged by mistake with a bad value)
 - A few places use `## Key:` in comments, which is inconsistent
 - The name `AfterLinesClearedPhaseCondition` should be singular; it's incongruent with the json `after_line_cleared` config string
+- `project/src/main/puzzle/level/phase-conditions.gd` has some returns in the middle of long methods, for error/warning conditions.
