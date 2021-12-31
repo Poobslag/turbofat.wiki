@@ -14,3 +14,9 @@ Refactoring week occurs the week after a major milestone release. Milestone rele
 - A few places use `## Key:` in comments, which is inconsistent
 - The name `AfterLinesClearedPhaseCondition` should be singular; it's incongruent with the json `after_line_cleared` config string
 - `project/src/main/puzzle/level/phase-conditions.gd` has some returns in the middle of long methods, for error/warning conditions.
+- CareerWin could push some logic into children -- specifically to avoid absurd node paths like `$Chalkboard/VBoxContainer/ServedStepsRow/HBoxContainer/Served/HBoxContainer/Control/TextureRect`
+- ScrewportTexRect should be its own scene, so configuration like "Mouse.Filter -> Ignore" can be specified in one place instead of three places
+- Reimplement menu-world-mover.gd using a Camera2D
+- Prefer Vector2.ZERO where possible, instead of Vector2(0, 0)
+- The circles in career mode's chalkboard map could just be another landmark type. This would prevent some edge cases which currently have to do special things for the first landmark.
+- Map data shouldn't be hard-coded in the chalkboard map. It should be parsed from the career json.
