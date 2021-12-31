@@ -10,8 +10,6 @@ Clip Studio Paint is used for painting sprites, as well as animation.
 
 Overworld assets are inked in CSP with a 5-pixel brush. Large static assets (buildings, trees) have their canvas size rounded up to the nearest 50x50 pixel increment.
 
-Chalkboard assets are drawn using CSP's `Real G-Pen` with the brush density set to 40%.
-
 # Aseprite
 
 Aseprite generates the sprite sheets and inserts padding and extrusion.
