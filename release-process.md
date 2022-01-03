@@ -95,11 +95,13 @@ The steps in the Godot documentation for [Exporting for Android](https://docs.go
 
 The Android Studio instructions are out-of-date and difficult (or possibly impossible) to follow. They indicate non-existent menus such as `Tools > SDK Manager`, and non-selectable versions such as `Android SDK Build-Tools version 30.0.3`. It is possible there is a way to repair Android Studio to make these menu items and versions available, but it is easier to just use the command line tools.
 
+### Install OpenJDK 11
+
+Deceptively, Godot's Android SDK installation instructions are listed before the OpenJDK 11 instructions. However, Android Studio's command line tools error out if you do not have a JDK installed. You must actually install OpenJDK 11 before installing the Android SDK.
+
 ### Download and install the Android SDK
 
 The Android SDK installation instructions incorrectly indicate indicate `To open the SDK Manager from Android Studio, click Tools > SDK Manager`. These instructions are incorrect. The SDK can instead be launched from the Android Studio launcher under `Configure > SDK Manager`.
-
-### Install OpenJDK 11
 
 ### Create a debug keystore and release keystore
 
