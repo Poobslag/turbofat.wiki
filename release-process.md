@@ -156,6 +156,14 @@ C:/Users/Aaron/Appdata/Local/Android/Sdk/platform-tools/adb.exe install export/a
 
 Make sure to monitor Godot's console output when generating the .apk. Important warning and error messages are logged to the console which are not relayed to the UI.
 
+#### 'apksigner' returned with error #1
+
+No additional diagnostic information is available.
+
+Uninstall OpenJDK 11 and Android Studio (if it is installed). Delete all files from `%USER_HOME%\appdata\Local\Android\Sdk`. Repeat the installation instructions listed above.
+
+This removes older versions of Android SDK packages. The apksigner can fail if you have older build-tools versions installed.
+
 ## Generating export presets
 
 The `export_presets.cfg` file contains keystore passwords and cannot be kept in version control. Run the `generate_export_presets.sh` shell script to generate the `export_presets.cfg` file. If you need to share changes to your `export_presets.cfg` file with other developers, modify the `export_presets.cfg.template` file.
