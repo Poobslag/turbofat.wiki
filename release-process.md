@@ -91,9 +91,15 @@ Milestone releases are less frequent and involve some extra steps.
 
 ### Installation
 
-Follow the steps in the Godot documentation for [Exporting for Android](https://docs.godotengine.org/en/stable/getting_started/workflow/export/exporting_for_android.html), specifically:
-  * Download and install the Android SDK
-  * Install OpenJDK 11
+The steps in the Godot documentation for [Exporting for Android](https://docs.godotengine.org/en/stable/getting_started/workflow/export/exporting_for_android.html) indicade two options: installing the Android SDK using Android Studio version 4.1 or later, or using the command line tools.
+
+The Android Studio instructions are out-of-date and difficult (or possibly impossible) to follow. They indicate non-existent menus such as `Tools > SDK Manager`, and non-selectable versions such as `Android SDK Build-Tools version 30.0.3`. It is possible there is a way to repair Android Studio to make these menu items and versions available, but it is easier to just use the command line tools.
+
+### Download and install the Android SDK
+
+The Android SDK installation instructions incorrectly indicate indicate `To open the SDK Manager from Android Studio, click Tools > SDK Manager`. These instructions are incorrect. The SDK can instead be launched from the Android Studio launcher under `Configure > SDK Manager`.
+
+### Install OpenJDK 11
 
 ### Create a debug keystore and release keystore
 
