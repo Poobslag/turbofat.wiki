@@ -20,6 +20,7 @@ Welcome to the turbofat wiki!
   * [Refactoring Week](https://github.com/Poobslag/turbofat/wiki/refactoring-week)
   * [Sprite details](https://github.com/Poobslag/turbofat/wiki/sprite-details)
   * [Sound/music details](https://github.com/Poobslag/turbofat/wiki/sound-music-details)
+  * [Workstation Setup](https://github.com/Poobslag/turbofat/wiki/workstation-setup)
 
 # For managers
 
