@@ -89,11 +89,15 @@ Milestone releases are less frequent and involve some extra steps.
 
 ## Exporting to Android
 
+### Installation
+
 Follow the steps in the Godot documentation for [Exporting for Android](https://docs.godotengine.org/en/stable/getting_started/workflow/export/exporting_for_android.html), specifically:
   * Download and install the Android SDK
   * Install OpenJDK 11
 
-Exporting to android requires the creation of certificates and keystore files which are stored in a `/secrets` folder. This folder contains keystores and passwords and cannot be kept in version control. It also requires changing some settings in the Godot editor.
+### Create a debug keystore and release keystore
+
+Exporting to android requires the creation of certificates and keystore files which are stored in a `/secrets` folder. This folder contains keystores and passwords and cannot be kept in version control.
 
 1. Generate a debug keystore:
     ```
@@ -111,6 +115,10 @@ Exporting to android requires the creation of certificates and keystore files wh
     ```
     For the keystore properties, I used `CN=Aaron Pieper, OU=Poobslag Software, O=Poobslag Software, L=Clifton, ST=VA, C=US`
 
+### Setting it up in Godot
+
+Exporting to Android requires changing some settings in the Godot editor.
+
 1. Update your ADB path:
 
    * In the Godot editor, navigate to Editor -> Editor Settings.
@@ -121,7 +129,7 @@ Exporting to android requires the creation of certificates and keystore files wh
 
    * In the Godot editor, navigate to Editor -> Editor Settings.
    * In the Editor Settings window, navigate to Export -> Android and set the Jarsigner path.
-     * Windows: `c:/Program Files/AdoptOpenJDK/jdk-8.0.282.8-hotspot/bin/jarsigner.exe`
+     * Windows: `c:/program files/Eclipse Adoptium/jdk-11.0.13.8-hotspot/bin/jarsigner.exe`
 
 1. Update your Android SDK path:
 
