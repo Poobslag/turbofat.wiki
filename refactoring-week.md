@@ -20,3 +20,4 @@ Refactoring week occurs every two months. It's good for code to have time to res
 - Prefer Vector2.ZERO where possible, instead of Vector2(0, 0)
 - The circles in career mode's chalkboard map could just be another landmark type. This would prevent some edge cases which currently have to do special things for the first landmark.
 - Map data shouldn't be hard-coded in the chalkboard map. It should be parsed from the career json.
+- avoid raw '= json.get(' calls; cast to int explicitly
