@@ -3,7 +3,6 @@ Refactoring week occurs every two months. It's good for code to have time to res
 # Refactoring backlog
 
 - Map data shouldn't be hard-coded in the chalkboard map. It should be parsed from the career json.
-- settings-menu.gd references some long paths for things like $Window/UiArea/Bottom/HBoxContainer/VBoxContainer3/Spacer. These should be handled by the child component (Bottom?) and initialized in an onready variable. (and) CareerWin could push some logic into children -- specifically to avoid absurd node paths like $Chalkboard/VBoxContainer/ServedStepsRow/HBoxContainer/Served/HBoxContainer/Control/TextureRect
 - ScrewportTexRect should be its own scene, so configuration like "Mouse.Filter -> Ignore" can be specified in one place instead of three places
 - Move moods into Creatures.Mood or Moods.Mood or somewhere else. They're not specifically for chat events, sometimes characters just emote
 
