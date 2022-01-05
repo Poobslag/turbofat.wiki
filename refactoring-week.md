@@ -2,11 +2,8 @@ Refactoring week occurs every two months. It's good for code to have time to res
 
 # Refactoring backlog
 
-- project/src/main/puzzle/level/phase-conditions.gd has some returns in the middle of long methods, for error/warning conditions.
 - A few places use ## Key: in comments, which is inconsistent
 - avoid raw '= json.get(' calls; cast to int explicitly
-- The name AfterLinesClearedPhaseCondition should be singular; it's incongruent with the json after_line_cleared config string
-- puzzle-messages.gd should store nodes in onready fields
 - Prefer Vector2.ZERO where possible, instead of Vector2(0, 0)
 
 ----------
