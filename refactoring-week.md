@@ -2,7 +2,6 @@ Refactoring week occurs every two months. It's good for code to have time to res
 
 # Refactoring backlog
 
-- Reimplement menu-world-mover.gd using a Camera2D
 - Money icon should have a control with a nested sprite to avoid UI issues with scaled controls
 - ObstacleManager could have an 'add_obstacle' method, or ways of interacting with the _obstacles node
 - step meter should reuse rank milestones from puzzle.gd
