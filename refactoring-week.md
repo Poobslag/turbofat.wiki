@@ -2,4 +2,4 @@ Refactoring week occurs every two months. It's good for code to have time to res
 
 # Refactoring backlog
 
-- _(The backlog is empty! Hooray!)_
+* Avoid copy/paste _refresh_environment_scene code. Maybe with inheritance?
