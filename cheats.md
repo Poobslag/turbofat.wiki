@@ -10,7 +10,7 @@
 | ------ | ------------- |
 | CUTSIO | Force a cutscene |
 
-# Puzzle Mode Cheats
+# Puzzle mode cheats
 
 | Cheat  | Effect        |
 | ------ | ------------- |
