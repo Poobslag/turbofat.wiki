@@ -4,6 +4,12 @@
 | ------ | ------------- |
 | BIGFPS | Show/hide frames per second |
 
+# Career mode cheats
+
+| Cheat  | Effect        |
+| ------ | ------------- |
+| CUTSIO | Force a cutscene |
+
 # Puzzle Mode Cheats
 
 | Cheat  | Effect        |
