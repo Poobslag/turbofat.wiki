@@ -1,4 +1,4 @@
-# Overworld Cheats
+# Overworld cheats
 
 | Cheat  | Effect        |
 | ------ | ------------- |
