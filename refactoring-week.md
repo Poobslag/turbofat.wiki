@@ -4,3 +4,6 @@ Refactoring week occurs every two months. It's good for code to have time to res
 
 * Avoid copy/paste _refresh_environment_scene code. Maybe with inheritance?
 * CutsceneManager could be called something like "CutsceneQueue". Its behavior is definitely just, 'here's a bunch of cutscenes to play before and after a level'.
+* Split OverworldUi from CutsceneUi
+* cutscene-world.gd has code saying stuff like "disable the player's input, and disable sensei's following logic". This could be done in a more generic way -- maybe a class could be responsible for preparing the cutscene and disabling the input, or maybe the player/sensei could have a generic 'disable_overworld_movement' or 'immobilize_for_cutscene' method which varies from implementation to implementation
+* CutsceneCamera and OverworldCamera have lots of shared code
