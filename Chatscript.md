@@ -6,7 +6,12 @@ Turbo Fat's dialog is written in a custom format called Chatscript. Chatscript i
 {"version": "2476", "filler": true}
 ```
 
-This section is optional, and defines the cutscript format version and any other metadata fields for the conversation.
+This section is optional, and defines the chatscript format version and any other metadata fields for the conversation.
+
+  * `version`: The version of the chatscript file format.
+  * `fixed_zoom`: For cutscenes with moving characters or where background details are important, the `fixed_zoom` parameter locks the camera at a specific zoom level.
+  * `skip_if`: An expression which causes a cutscene to be skipped if true. This avoids playing cutscenes which wouldn't make sense in certain circumstances.
+  * `filler`: In story mode, creatures will space out long involved conversations with short filler conversations. This flag denotes a short filler conversation for story mode's business logic.
 
 # Location
 
