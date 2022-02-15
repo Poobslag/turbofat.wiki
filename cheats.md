@@ -9,6 +9,7 @@
 | Cheat  | Effect        |
 | ------ | ------------- |
 | CUTSIO | Force a cutscene |
+| BOSSIO | Force a boss level |
 
 # Puzzle mode cheats
 
