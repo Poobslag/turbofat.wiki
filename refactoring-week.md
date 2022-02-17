@@ -7,3 +7,5 @@ Refactoring week occurs every two months. It's good for code to have time to res
 * Split OverworldUi from CutsceneUi
 * cutscene-world.gd has code saying stuff like "disable the player's input, and disable sensei's following logic". This could be done in a more generic way -- maybe a class could be responsible for preparing the cutscene and disabling the input, or maybe the player/sensei could have a generic 'disable_overworld_movement' or 'immobilize_for_cutscene' method which varies from implementation to implementation
 * CutsceneCamera and OverworldCamera have lots of shared code
+* CareerData is getting too big, and currently handles 3-4 things: storing the player's career data, advancing the clock, advancing the calendar, and deciding which career cutscenes should play. Some of these things could be split out into their own classes, like a 'CareerClock' class or something like that.
+* Comments should be in third-person present tense. Open a bunch of random source files and see what you can do.
