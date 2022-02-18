@@ -8,8 +8,9 @@
 
 | Cheat  | Effect        |
 | ------ | ------------- |
-| CUTSIO | Force a cutscene |
 | BOSSIO | Force a boss level |
+| CUTSIO | Force a cutscene |
+| EPILIO | Force an epilogue cutscene |
 
 # Puzzle mode cheats
 
