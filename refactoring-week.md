@@ -9,3 +9,6 @@ Refactoring week occurs every two months. It's good for code to have time to res
 * CutsceneCamera and OverworldCamera have lots of shared code
 * CareerData is getting too big, and currently handles 3-4 things: storing the player's career data, advancing the clock, advancing the calendar, and deciding which career cutscenes should play. Some of these things could be split out into their own classes, like a 'CareerClock' class or something like that.
 * Comments should be in third-person present tense. Open a bunch of random source files and see what you can do.
+* Improve symmetry between LevelHistory's methods and ChatHistory's methods. I'm fine with either simple names like 'add' 'delete' or verbose names like 'add_history_item' and slightly leaning towards the latter, they just need to be consistent.
+* PlayerData has intricate logic about 'when the last cutscene is played...' which should be in a more granular class
+* CareerCutsceneLibrary.find_chat_key_pairs() accepts a very specific dictionary parameter, but could accept an object which would be less error prone (no misnamed keys, invalid types, etc)
