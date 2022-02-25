@@ -37,15 +37,16 @@ This section is optional and defines where the player ends up after a cutscene. 
 [characters]
 player, p1, restaurant_1
 sensei, s1, restaurant_4
-bones, b, !restaurant_8
+(chef) bones, b, !restaurant_8
 ```
 
 This section is optional and defines the creatures in the scene, aliases, and spawn IDs. It's used for cutscenes which need to define which characters are present and where they appear. It's unnecessary for regular conversations.
 
-`<creature-id>, <creature-alias>, <spawn-id>`
+`(<role>) <creature-id>, <creature-alias>, <spawn-id>`
 
+  * `(<role>)`: The role of a creature in a cutscene, either `chef` or `customer`. This metadata ensures cutscenes are paired with appropriate levels.
   * `<creature-id>`: The ID of a creature in a cutscene.
-  * `<creature-alias>`: An abbreviated way to refer to the creature in dialog.
+  * `<creature-alias>`: (Optional) An abbreviated way to refer to the creature in dialog.
   * `<spawn-id>`: (Optional) The ID of the spawn location where this creature should spawn. This is necessary for cutscenes, but not needed for regular conversations.
     * If preceded with `!`, the creature will spawn invisible. This is useful for creatures which appear mid-cutscene.
 
