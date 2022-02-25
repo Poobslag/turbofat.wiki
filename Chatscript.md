@@ -44,7 +44,7 @@ This section is optional and defines the creatures in the scene, aliases, and sp
 
 `(<role>) <creature-id>, <creature-alias>, <spawn-id>`
 
-  * `(<role>)`: The role of a creature in a cutscene, either `chef` or `customer`. This metadata ensures cutscenes are paired with appropriate levels.
+  * `(<role>)`: The role of a creature in a cutscene, either `(chef)` or `(customer)`. This metadata ensures cutscenes are paired with appropriate levels.
   * `<creature-id>`: The ID of a creature in a cutscene.
   * `<creature-alias>`: (Optional) An abbreviated way to refer to the creature in dialog.
   * `<spawn-id>`: (Optional) The ID of the spawn location where this creature should spawn. This is necessary for cutscenes, but not needed for regular conversations.
