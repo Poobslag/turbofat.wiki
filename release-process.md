@@ -14,7 +14,7 @@ Update the [PO templates and message files](https://github.com/Poobslag/turbofat
 
 Quit the Godot editor, and run the `generate-export-presets.sh` shell script to update the version number.
 
-Add and push the resulting changes to GitHub with a comment like `Updating version number to 0.4112`.
+Add and push the resulting changes to GitHub with a comment like `Update version to 0.4300`.
 
 ## Building the artifacts
 
