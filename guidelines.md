@@ -88,7 +88,7 @@ If a method includes any non-trivial parameters or return values, then all param
 
 Comments should follow Godot 4.0's proposed [documentation comment syntax](https://docs.godotengine.org/en/latest/tutorials/scripting/gdscript/gdscript_documentation_comments.html#gdscript-documentation-comments), prefixing each line with a double hash symbol `##`.
 
-Comments should be written in third person present tense, like `Removes the last character from a String`, not `Remove the last character...` or `Will remove the last character...`
+Method and class comments should be written in third person present tense, like `Removes the last character from a String`, not `Remove the last character...` or `Will remove the last character...`
 
 ```
 ## Here is an example description.
