@@ -2,8 +2,6 @@ Refactoring week occurs every two months. It's good for code to have time to res
 
 # Refactoring backlog
 
-  * Avoid copy/paste _refresh_environment_scene code. Maybe with inheritance? (OverworldWorld, FreeRoamWorld)
-  * ChatScript lets you specify multiple customers -- but the game logic only uses one. Should ChatScript only use one customer as well?
   * PlayerData has intricate logic about 'when the last cutscene is played...' which should be in a more granular class
 ----
   * CareerData is getting too big, and currently handles 3-4 things: storing the player's career data, advancing the clock, advancing the calendar, and deciding which career cutscenes should play. Some of these things could be split out into their own classes, like a 'CareerClock' class or something like that.
