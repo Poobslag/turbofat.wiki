@@ -2,7 +2,6 @@ Refactoring week occurs every two months. It's good for code to have time to res
 
 # Refactoring backlog
 
-  * CareerData is getting too big, and currently handles 3-4 things: storing the player's career data, advancing the clock, advancing the calendar, and deciding which career cutscenes should play. Some of these things could be split out into their own classes, like a 'CareerClock' class or something like that.
   * Split OverworldUi from CutsceneUi -- A new CutsceneUi scene could be massively stripped down, and allow us to delete OverworldUi when we no longer need things like a 'talk button'
   * cutscene-world.gd has code saying stuff like "disable the player's input, and disable sensei's following logic". This could be done in a more generic way -- maybe a class could be responsible for preparing the cutscene and disabling the input, or maybe the player/sensei could have a generic 'disable_overworld_movement' or 'immobilize_for_cutscene' method which varies from implementation to implementation
   * ChatLibrary should cache parsed chat trees to reduce the amount of times you're reading resources form disk and parsing them as json
