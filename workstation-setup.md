@@ -1,3 +1,10 @@
+# Configuring your system to build and run Turbo Fat
+
+1. Copy the Gut config templates so that you can run unit tests:
+    ```
+    cp project/gut_editor_config.json.template project/.gut_editor_config.json
+    ```
+
 # Configuring your system to export
 
 ## Exporting to Windows
