@@ -3,3 +3,4 @@ Refactoring week occurs every two months. It's good for code to have time to res
 # Refactoring backlog
 
   * Separate Merrymellow Marsh, Lemony Thicket assets into their own subfolders
+  * CareerWorld._loaded_environment_path is perhaps generic enough to pull up into overworld-world
