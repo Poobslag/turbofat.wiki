@@ -4,3 +4,4 @@ Refactoring week occurs every two months. It's good for code to have time to res
 
   * Separate Merrymellow Marsh, Lemony Thicket assets into their own subfolders
   * CareerWorld._loaded_environment_path is perhaps generic enough to pull up into overworld-world
+  * TileMap code should use `set_cellv` instead of `set_cell` if a vector is already available
