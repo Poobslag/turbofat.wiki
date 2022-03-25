@@ -8,3 +8,4 @@ Refactoring week occurs every two months. It's good for code to have time to res
   * Reconcile conflict between 'goop' and 'frosting' in terminology. Goop is shorter and more generic.
   * Move corner covers into their own tilemaps.
   * If FoodType defined a FoodType.NONE enum, EditorPickups.get_food_type() could return 'FoodType.NONE' instead of the magic number '-1'
+  * Lemon/Marsh groundmaps, tilemaps should use a consistent tile order
