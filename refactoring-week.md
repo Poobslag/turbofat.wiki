@@ -12,3 +12,4 @@ Refactoring week occurs every two months. It's good for code to have time to res
   * Overworld frosting sprite names and scripts should consistently use words like 'no-frost/some-frost/all-frost' instead of 'block/midfrost/frost'.
   * Instead of 'lemon/lemon-obstacle' for resource names, it should be 'lemon-ground/lemon-obstacle'. This is less ambiguous
   * Utilize new 'Reset' animation on animation players
+  * Editing the LemonTree's properties in the editor should have an immediate effect.
