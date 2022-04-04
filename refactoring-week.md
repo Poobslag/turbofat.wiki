@@ -13,3 +13,4 @@ Refactoring week occurs every two months. It's good for code to have time to res
   * Instead of 'lemon/lemon-obstacle' for resource names, it should be 'lemon-ground/lemon-obstacle'. This is less ambiguous
   * Utilize new 'Reset' animation on animation players
   * Editing the LemonTree's properties in the editor should have an immediate effect.
+  * Delint script should find and report 'Environment2' nodes
