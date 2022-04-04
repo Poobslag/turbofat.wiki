@@ -3,7 +3,7 @@ It would be nice to automate more of this. But, we don't want to waste time auto
 # Weekly Releases
 ## Before releasing
 
-Run the `Tests.tscn` scene to verify all of the tests pass. Most importantly, the backwards compatibility tests for save data, but the other tests are important too.
+Ensure all Gut tests pass. Most importantly, the backwards compatibility tests for save data, but the other tests are important too.
 
 Apply any community monster updates.
 
