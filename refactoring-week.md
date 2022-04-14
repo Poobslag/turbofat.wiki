@@ -15,3 +15,5 @@ Refactoring week occurs every two months. It's good for code to have time to res
   * Editing the LemonTree's properties in the editor should have an immediate effect.
   * Delint script should find and report 'Environment2' nodes
   * FreeRoamWorld initializes the breadcrumb trail. Is this appropriate? Shouldn't this be done by the top-level FreeRoam scene?
+  * Overworld scene background should be defined in one place and reused. Right now we have to define two similar backgrounds in RestaurantView.
+  * All demos should be nodes, not controls or Node2Ds.
