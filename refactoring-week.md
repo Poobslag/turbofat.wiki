@@ -17,3 +17,4 @@ Refactoring week occurs every two months. It's good for code to have time to res
   * FreeRoamWorld initializes the breadcrumb trail. Is this appropriate? Shouldn't this be done by the top-level FreeRoam scene?
   * Overworld scene background should be defined in one place and reused. Right now we have to define two similar backgrounds in RestaurantView.
   * All demos should be nodes, not controls or Node2Ds.
+  * Extract scene for overworld shadows. Everyone seems to do the same thing, and it's tedious having to adjust things like the shadow opacity 10-15 times
