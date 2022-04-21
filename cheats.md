@@ -9,8 +9,10 @@
 | Cheat  | Effect        |
 | ------ | ------------- |
 | BOSSIO | Force a boss level |
+| CAMBRA | Move the camera freely with the arrow keys |
 | CUTSIO | Force a cutscene |
 | EPILIO | Force an epilogue cutscene |
+| MOVEME | Advance the player with the left/right arrow keys |
 
 # Puzzle mode cheats
 
