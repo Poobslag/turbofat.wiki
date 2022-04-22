@@ -19,3 +19,4 @@ Refactoring week occurs every two months. It's good for code to have time to res
   * All demos should be nodes, not controls or Node2Ds.
   * Extract scene for overworld shadows. Everyone seems to do the same thing, and it's tedious having to adjust things like the shadow opacity 10-15 times
   * Extract utility method for 'region.distance + region.length-1' which is used in many places.
+  * 'Stool' and 'ButtercupStool' seem the same, can we merge them?
