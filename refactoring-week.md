@@ -22,3 +22,4 @@ Refactoring week occurs every two months. It's good for code to have time to res
   * 'Stool' and 'ButtercupStool' seem the same, can we merge them?
   * Two places reference 'Puzzle/Hud/HudUi/TutorialHud' and could probably do this in a simpler way.
   * Centralize 'project_resolution' field -- many places want it, it could be in 'Global'
+  * PuzzleState.before_level_changed signal no longer needs a parameter
