@@ -2,11 +2,9 @@ Refactoring week occurs every two months. It's good for code to have time to res
 
 # Refactoring backlog
 
-  * Separate Merrymellow Marsh, Lemony Thicket assets into their own subfolders
   * CareerWorld._loaded_environment_path is perhaps generic enough to pull up into overworld-world
   * TileMap code should use `set_cellv` instead of `set_cell` if a vector is already available
   * Reconcile conflict between 'goop' and 'frosting' in terminology. Goop is shorter and more generic.
-  * Move corner covers into their own tilemaps.
   * If FoodType defined a FoodType.NONE enum, EditorPickups.get_food_type() could return 'FoodType.NONE' instead of the magic number '-1'
   * Lemon/Marsh groundmaps, tilemaps should use a consistent tile order
   * Overworld frosting sprite names and scripts should consistently use words like 'no-frost/some-frost/all-frost' instead of 'block/midfrost/frost'.
@@ -22,4 +20,3 @@ Refactoring week occurs every two months. It's good for code to have time to res
   * 'Stool' and 'ButtercupStool' seem the same, can we merge them?
   * Two places reference 'Puzzle/Hud/HudUi/TutorialHud' and could probably do this in a simpler way.
   * Centralize 'project_resolution' field -- many places want it, it could be in 'Global'
-  * PuzzleState.before_level_changed signal no longer needs a parameter
