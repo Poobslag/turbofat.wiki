@@ -182,6 +182,8 @@ Here's a glossary of terms used within the code. When editing code, try to use c
 
 **customer:** an inhabitant of the world (including Turbo, at the moment.)
 
+**goop:** frosting which appears on pieces, and which covers terrain on the overworld
+
 **initial das:** holding left, right or hard drop when a piece spawns to immediately spawn the piece in place.
 
 **initial rotation:** holding a rotate key when a piece spawns to immediately spawn the piece in a different orientation.
