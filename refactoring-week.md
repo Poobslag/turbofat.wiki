@@ -2,7 +2,6 @@ Refactoring week occurs every two months. It's good for code to have time to res
 
 # Refactoring backlog
 
-  * Overworld frosting sprite names and scripts should consistently use words like 'no-frost/some-frost/all-frost' instead of 'block/midfrost/frost'.
   * If FoodType defined a FoodType.NONE enum, EditorPickups.get_food_type() could return 'FoodType.NONE' instead of the magic number '-1'
   * Centralize 'project_resolution' field -- many places want it, it could be in 'Global', called 'Global.display_window_size' or something like that
   * Two places reference 'Puzzle/Hud/HudUi/TutorialHud' and could probably do this in a simpler way.
@@ -16,7 +15,6 @@ Refactoring week occurs every two months. It's good for code to have time to res
   * Overworld scene background should be defined in one place and reused. Right now we have to define two similar backgrounds in RestaurantView.
 ----
   * Lemon/Marsh groundmaps, tilemaps should use a consistent tile order
-  * Reconcile conflict between 'goop' and 'frosting' in terminology. Goop is shorter and more generic.
   * FreeRoamWorld initializes the breadcrumb trail. Is this appropriate? Shouldn't this be done by the top-level FreeRoam scene?
   * Delint script should find and report 'Environment2' nodes
 ----
