@@ -2,8 +2,6 @@ Refactoring week occurs every two months. It's good for code to have time to res
 
 # Refactoring backlog
 
-  * Extract utility method for 'region.distance + region.length-1' which is used in many places.
-  * TileMap code should use `set_cellv` instead of `set_cell` if a vector is already available
   * Overworld frosting sprite names and scripts should consistently use words like 'no-frost/some-frost/all-frost' instead of 'block/midfrost/frost'.
   * If FoodType defined a FoodType.NONE enum, EditorPickups.get_food_type() could return 'FoodType.NONE' instead of the magic number '-1'
   * Centralize 'project_resolution' field -- many places want it, it could be in 'Global', called 'Global.display_window_size' or something like that
