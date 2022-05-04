@@ -2,8 +2,6 @@ Refactoring week occurs every two months. It's good for code to have time to res
 
 # Refactoring backlog
 
-  * If FoodType defined a FoodType.NONE enum, EditorPickups.get_food_type() could return 'FoodType.NONE' instead of the magic number '-1'
-  * Centralize 'project_resolution' field -- many places want it, it could be in 'Global', called 'Global.display_window_size' or something like that
   * Two places reference 'Puzzle/Hud/HudUi/TutorialHud' and could probably do this in a simpler way.
 ----
   * Extract scene for overworld shadows. Everyone seems to do the same thing, and it's tedious having to adjust things like the shadow opacity 10-15 times
