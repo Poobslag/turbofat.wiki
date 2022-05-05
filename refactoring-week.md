@@ -2,8 +2,6 @@ Refactoring week occurs every two months. It's good for code to have time to res
 
 # Refactoring backlog
 
-  * Two places reference 'Puzzle/Hud/HudUi/TutorialHud' and could probably do this in a simpler way.
-----
   * Extract scene for overworld shadows. Everyone seems to do the same thing, and it's tedious having to adjust things like the shadow opacity 10-15 times
   * All demos should be nodes, not controls or Node2Ds.
   * Editing the LemonTree's properties in the editor should have an immediate effect.
