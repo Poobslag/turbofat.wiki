@@ -7,3 +7,6 @@ Refactoring week occurs every two months. It's good for code to have time to res
   * Delint script should find and report 'Environment2' nodes
 ----
   * Utilize new 'Reset' animation on animation players
+  * Add range to 'int' fields in editor: export (int, foo, bar)
+  * Change OverworldWorld.set_environment_scene to something else -- everyone is always calling load() with a resource, this could be centralized in the superclass
+  * Fix MarshIndoors so it doesn't update its tile_data every time it's loaded
