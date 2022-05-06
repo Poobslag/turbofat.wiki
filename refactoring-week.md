@@ -2,11 +2,6 @@ Refactoring week occurs every two months. It's good for code to have time to res
 
 # Refactoring backlog
 
-  * Instead of 'lemon' and 'lemon-obstacle' for resource names, it should be 'lemon-ground' and 'lemon-obstacle'. This is less ambiguous
-  * 'Stool' and 'ButtercupStool' seem the same, can we merge them?
-  * CareerWorld._loaded_environment_path is perhaps generic enough to pull up into overworld-world. Its comment 'The path of the environment scene current' makes no sense.
-  * Overworld scene background should be defined in one place and reused. Right now we have to define two similar backgrounds in RestaurantView.
-----
   * Lemon/Marsh groundmaps, tilemaps should use a consistent tile order
   * FreeRoamWorld initializes the breadcrumb trail. Is this appropriate? Shouldn't this be done by the top-level FreeRoam scene?
   * Delint script should find and report 'Environment2' nodes
