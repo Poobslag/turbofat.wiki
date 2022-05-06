@@ -2,8 +2,6 @@ Refactoring week occurs every two months. It's good for code to have time to res
 
 # Refactoring backlog
 
-  * All demos should be nodes, not controls or Node2Ds.
-  * Editing the LemonTree's properties in the editor should have an immediate effect.
   * Instead of 'lemon' and 'lemon-obstacle' for resource names, it should be 'lemon-ground' and 'lemon-obstacle'. This is less ambiguous
   * 'Stool' and 'ButtercupStool' seem the same, can we merge them?
   * CareerWorld._loaded_environment_path is perhaps generic enough to pull up into overworld-world. Its comment 'The path of the environment scene current' makes no sense.
