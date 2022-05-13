@@ -13,6 +13,7 @@
 | CUTSIO | Force a cutscene |
 | EPILIO | Force an epilogue cutscene |
 | MOVEME | Advance the player with the left/right arrow keys |
+| CYCLIO | Change the selection of levels |
 
 # Puzzle mode cheats
 
