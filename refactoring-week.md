@@ -2,4 +2,4 @@ Refactoring week occurs every two months. It's good for code to have time to res
 
 # Refactoring backlog
 
-  * _The backlog is empty! Woo hoo!_
+  * Should this 'LevelPosse' class be a part of CareerLevel? It could be tacked onto an existing object somewhere instead of being its own thing.
