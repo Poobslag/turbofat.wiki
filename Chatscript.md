@@ -44,7 +44,7 @@ This section is optional and defines the creatures in the scene, aliases, and sp
 
 `(<role>) <creature-id>, <creature-alias>, <spawn-id>`
 
-  * `(<role>)`: The role of a creature in a cutscene, either `(chef)` or `(customer)`. This metadata ensures cutscenes are paired with appropriate levels.
+  * `(<role>)`: The role of a creature in a cutscene, either `(chef)`, `(customer)` or `(observer)`. This metadata ensures cutscenes are paired with appropriate levels. Chefs and customers appear during levels. Observers only appear on the map screen and during cutscenes but not during levels. Thematically, observers represent people like health inspectors or teachers who don't actually cook or eat food.
   * `<creature-id>`: The ID of a creature in a cutscene.
   * `<creature-alias>`: (Optional) An abbreviated way to refer to the creature in dialog.
   * `<spawn-id>`: (Optional) The ID of the spawn location where this creature should spawn. This is necessary for cutscenes, but not needed for regular conversations.
