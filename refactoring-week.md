@@ -7,3 +7,5 @@ Refactoring week occurs every two months. It's good for code to have time to res
   * Change `Engine.is_editor_hint()` to `Engine.editor_hint` globally
   * CareerCutsceneLibrary and CareerLevelLibrary both have the idea of 'is this chat tree a nonquirky chat tree' AND perform the computation over and over. This calculation should be shared, and perhaps cached when the chat tree is initially loaded
   * The delint script should catch unusual hyphens in chatscript files, such as the kind that were fixed in [#1435](https://github.com/Poobslag/turbofat/pull/1435)
+  * Extract 'population' class for a region. This could encompass the special chefs, customers, observers, and demographic data.
+  * Reuse logic for 'if it's career mode, consult the current region for a creature type'. This whols `PlayerData.career.current_region().demographic_data.random_creature_type()` thing is very verbose.
