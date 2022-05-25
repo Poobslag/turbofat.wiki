@@ -40,6 +40,7 @@ Scenarios are stored in json files which define things how you win, how you lose
     * **blocks_during.line_clear_type:** Whether lines drop when the player clears a line. `default`, `float`, `float_fall`
     * **blocks_during.pickup_type:** Whether pickups move with blocks. `default`, `float`, `float_regen`
     * **blocks_during.random_tiles_start:** If true, inserted lines start from a random row in the source tiles instead of the top row.
+    * **blocks_during.refresh_on_top_out:** If true, the playfield is restored to its initial state when the player tops out.
     * **blocks_during.shuffle_filled_lines:** `bag`, `none`, `slice`
     * **blocks_during.shuffle_inserted_lines:** `bag`, `none`, `slice`
     * **fill_lines 0:** If assigned, blank lines will be filled from the specified tile set.
