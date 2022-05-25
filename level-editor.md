@@ -63,6 +63,7 @@ Scenarios are stored in json files which define things how you win, how you lose
     * `ordered_start`: If true, the start pieces always appear in the same order instead of being shuffled.
     * `piece_j`, `piece_l`, `piece_o`: Pieces which provided during a scenario.
     * `suppress_piece_rotation`, `suppress_piece_initial_rotation`: Prevents the player from rotating pieces, or from performing initial rotation
+    * `suppress_repeat_piece`, `no_suppress_repeat_piece`: Enables/disables the behavior where the bag algorithm avoids repeat pieces. This behavior is enabled by default.
     * `start_piece_j`, `start_piece_l`, `start_piece_o`: Pieces provided at the start of a scenario. If multiple pieces are specified, they're shuffled.
   * **rank:** Tweaks to rank calculation. `box_factor`, `combo_factor`, `customer_combo`, `extra_seconds_per_piece`, `hide_results`, `leftover_lines`, `master_pickup_score`, `master_pickup_score_per_line`, 'preplaced_pieces', `top_out_penalty`, `success_bonus`, `unranked`
     * **rank.show_pickups_rank**: Show the player's rating for collecting pickups on the end-of-level results screen. Also available are `show_boxes_rank`, `show_combos_rank`, `show_lines_rank`, `show_pickups_rank`, `show_pieces_rank`, `show_speed_rank`
