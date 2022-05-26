@@ -87,6 +87,8 @@ the player with the expectation of them getting 150 lines. That '150 lines' is t
   * **triggers:** Triggers which cause strange things to happen during a level.
     * **triggers.phase**: `after_piece_written n=1,3,5...`, `rotated_right`, `rotated_left`, `rotated_twice`, `initial_rotated_right`, `initial_rotated_left`, `initial_rotated_twice`, `timer_0`
     * **triggers.effect**: `rotate_next_pieces`, `insert_line`
+    * **triggers.effect.rotate_next_pieces**: `cw`, `ccw 0 0`
+    * **triggers.effect.insert_line**: `tiles_key=0`, `tiles_keys=1,2,3`
 ## Ideas
 
   * **blocks_start:** `preset`
