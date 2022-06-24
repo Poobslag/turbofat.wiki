@@ -2,10 +2,6 @@ Refactoring week occurs every two months. It's good for code to have time to res
 
 # Refactoring backlog
 
-  * Maybe move the "CareerData region completion" logic somewhere. This script is already ~500 lines long, and this is 100 lines which is doing a specific sort of niche thing.
-  * Rename spawns from `SpawnFoo` to just `Foo`. They're grouped under a 'Spawns' node so the existing naming convention is redundant.
-  * Extract 'population' class for a region. This could encompass the special chefs, customers, observers, and demographic data.
-----
   * CareerCutsceneLibrary and CareerLevelLibrary both have the idea of 'is this chat tree a nonquirky chat tree' AND perform the computation over and over. This calculation should be shared, and perhaps cached when the chat tree is initially loaded
   * ReleaseToolkit should catch unusual hyphens in chatscript files, such as the kind that were fixed in [#1435](https://github.com/Poobslag/turbofat/pull/1435)
   * There is some copy/paste code between "Hookable Region Grade Label" and "Hookable Level Grade Label", particularly around how the text is decorated.
