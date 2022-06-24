@@ -2,14 +2,9 @@ Refactoring week occurs every two months. It's good for code to have time to res
 
 # Refactoring backlog
 
-  * Change `Engine.is_editor_hint()` to `Engine.editor_hint` globally
-  * 'MAX_DISTANCE_TRAVELLED' conflicts with 'max_distance_travelled'. We should rename one of these two 'furthest_distance_travelled' or 'best_distance_travelled'.
-  * `RankResult.from_json_dict` references 999.0, but could reference WORST_RANK instead.
-----
   * Maybe move the "CareerData region completion" logic somewhere. This script is already ~500 lines long, and this is 100 lines which is doing a specific sort of niche thing.
   * Rename spawns from `SpawnFoo` to just `Foo`. They're grouped under a 'Spawns' node so the existing naming convention is redundant.
   * Extract 'population' class for a region. This could encompass the special chefs, customers, observers, and demographic data.
-  * There is some copy/paste `result.seconds_rank if result.compare == "seconds"` code.
 ----
   * CareerCutsceneLibrary and CareerLevelLibrary both have the idea of 'is this chat tree a nonquirky chat tree' AND perform the computation over and over. This calculation should be shared, and perhaps cached when the chat tree is initially loaded
   * ReleaseToolkit should catch unusual hyphens in chatscript files, such as the kind that were fixed in [#1435](https://github.com/Poobslag/turbofat/pull/1435)
