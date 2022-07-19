@@ -13,3 +13,5 @@ Refactoring week occurs every two months. It's good for code to have time to res
   * Scrutinize `## key:` entries to ensure they have type hints
   * Instead of hard-coding the rank mode's button colors in code, levels could have an optional button color property
   * Maybe a centralized place for grade colors. Right now the green and yellow grade colors are copy/pasted
+  * Extract a method in LevelHistory for 'is_level_successful', we already do it in RegionInfoPanel and PagedRegionButtons
+  * Extract a common node for Tutorial's level panel and PracticeMenu's level panel
