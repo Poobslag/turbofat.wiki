@@ -19,3 +19,4 @@ Refactoring week occurs every two months. It's good for code to have time to res
   * OverworldEnvironment.find_creature() is redundant with CreatureManager.get_creature_by_id
   * Some stuff like the 'FreeRoamUi' should be under the `/src/demo/ui` folder, right? It's inconsistent whether things like "Puzzle UI" stuff are under `/ui`/ or `/puzzle`
   * The chat history save item currently has an unnecessary extra layer of 'data structure' to it. It used to store history items, counts and filler_counts but now it only stores one thing, so we can simplify it.
+  * Creatures are currently split between 'primary' and 'secondary' but this is artificial, and also incorrect. We should have a script (possibly in ReleaseToolkit) which moves characters to the correct location.
