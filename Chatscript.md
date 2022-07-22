@@ -22,15 +22,6 @@ outdoors
 
 This section is optional and defines the location for a cutscene. It's unnecessary for non-cutscene conversations.
 
-# Destination
-
-```
-[destination]
-outdoors
-```
-
-This section is optional and defines where the player ends up after a cutscene. It's unnecessary for non-cutscene conversations.
-
 # Characters
 
 ```
