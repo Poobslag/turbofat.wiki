@@ -15,3 +15,7 @@ Refactoring week occurs every two months. It's good for code to have time to res
   * Maybe a centralized place for grade colors. Right now the green and yellow grade colors are copy/pasted
   * Extract a method in LevelHistory for 'is_level_successful', we already do it in RegionInfoPanel and PagedRegionButtons
   * Extract a common node for Tutorial's level panel and PracticeMenu's level panel
+  * CreatureManager is small and could possibly be merged into something else
+  * OverworldEnvironment.find_creature() is redundant with CreatureManager.get_creature_by_id
+  * Some stuff like the 'FreeRoamUi' should be under the `/src/demo/ui` folder, right? It's inconsistent whether things like "Puzzle UI" stuff are under `/ui`/ or `/puzzle`
+  * The chat history save item currently has an unnecessary extra layer of 'data structure' to it. It used to store history items, counts and filler_counts but now it only stores one thing, so we can simplify it.
