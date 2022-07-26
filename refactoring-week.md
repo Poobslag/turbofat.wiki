@@ -20,3 +20,5 @@ Refactoring week occurs every two months. It's good for code to have time to res
   * Some stuff like the 'FreeRoamUi' should be under the `/src/demo/ui` folder, right? It's inconsistent whether things like "Puzzle UI" stuff are under `/ui`/ or `/puzzle`
   * The chat history save item currently has an unnecessary extra layer of 'data structure' to it. It used to store history items, counts and filler_counts but now it only stores one thing, so we can simplify it.
   * Creatures are currently split between 'primary' and 'secondary' but this is artificial, and also incorrect. We should have a script (possibly in ReleaseToolkit) which moves characters to the correct location.
+  * All 'rotated_cw', 'rotated_180', 'piece_dropped' etc signals should take the piece as a parameter. This would let SpinMoveDetector (and perhaps other places) not need a reference to the PieceManager
+  * Combo bursts and spin move bursts should use the same color constants.
