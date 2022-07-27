@@ -22,3 +22,4 @@ Refactoring week occurs every two months. It's good for code to have time to res
   * Creatures are currently split between 'primary' and 'secondary' but this is artificial, and also incorrect. We should have a script (possibly in ReleaseToolkit) which moves characters to the correct location.
   * All 'rotated_cw', 'rotated_180', 'piece_dropped' etc signals should take the piece as a parameter. This would let SpinMoveDetector (and perhaps other places) not need a reference to the PieceManager
   * Combo bursts and spin move bursts should use the same color constants.
+  * SceneTransition can be a singleton canvas node as described by [TheShaggyDev's YouTube Video](https://www.youtube.com/watch?v=yZQStB6nHuI)
