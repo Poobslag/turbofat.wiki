@@ -26,15 +26,15 @@ Later milestones represent steps necessary to truly call the game "complete" and
 
 ✅ **(v0.32) Performance, Story Mode Redesign, Oct-Jan 2021:** Improve performance (again) to where everyone can run the game on browsers or on their phone. Redesign story mode to be more 'puzzle centric'.
 
-**(v0.38) Solidify new-player experience, Jan-May 2021:** Design the first 30 minutes of the game: additional tutorials, first progression gate, dialog, story. This could be looked at as a demo. This would be a good time to show off the game to people who haven't played before to see if the tutorial stands on its own.
+**(v0.38) Solidify new-player experience, Jan-Sep 2021:** Design the first 30 minutes of the game: additional tutorials, first progression gate, dialog, story. This could be looked at as a demo. This would be a good time to show off the game to people who haven't played before to see if the tutorial stands on its own.
 
-**(v0.62) First Alpha, May-Aug 2022:** Finish the remaining "main line" progression gates: opening a restaurant, hiring staff, opening additional restaurants, becoming the ultimate chef. Add a 'tower of trials' where experienced players can climb in rank. Main game should be feature complete from tutorial to credits.
+**(v0.62) First Alpha, Sep-Dec 2022:** Finish the remaining "main line" progression gates: opening a restaurant, hiring staff, opening additional restaurants, becoming the ultimate chef. Add a 'tower of trials' where experienced players can climb in rank. Main game should be feature complete from tutorial to credits.
 
-**(v0.76) First Beta, Aug-Dec 2022:** Implement alternate "expert" progression gates, and very hard levels. Add features for skipping the starting levels, skipping dialog, making the game more appealing for people who've played it before or mastered it. Post-game should be complete from tutorial to alternate ending, through both paths (the newgame+ path and the elite player path).
+**(v0.76) First Beta, Dec-Apr 2023:** Implement alternate "expert" progression gates, and very hard levels. Add features for skipping the starting levels, skipping dialog, making the game more appealing for people who've played it before or mastered it. Post-game should be complete from tutorial to alternate ending, through both paths (the newgame+ path and the elite player path).
 
-**(v0.88) Publishing, Hype, Dec-Apr 2023:** Porting to different platforms, app stores. Achievements, pricing, licensing. Bugfixes, refactoring, performance improvements, polish, improved assets, improved dialog, additional music. Developing gameplay trailers, building buzz. Building/interacting with community, adding requested 'nice to have' features.
+**(v0.88) Publishing, Hype, Apr-Aug 2023:** Porting to different platforms, app stores. Achievements, pricing, licensing. Bugfixes, refactoring, performance improvements, polish, improved assets, improved dialog, additional music. Developing gameplay trailers, building buzz. Building/interacting with community, adding requested 'nice to have' features.
 
-**(v1.00) 1.0, Apr-Aug 2023:** Additional bugfixes, refactoring, performance improvements, polish, improved assets, improved dialog, additional music. Building/interacting with community, adding requested 'nice to have' features.
+**(v1.00) 1.0, Aug-Dec 2023:** Additional bugfixes, refactoring, performance improvements, polish, improved assets, improved dialog, additional music. Building/interacting with community, adding requested 'nice to have' features.
 
 # Community milestones
 
