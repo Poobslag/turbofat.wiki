@@ -25,3 +25,4 @@ Refactoring week occurs every two months. It's good for code to have time to res
   * SceneTransition can be a singleton canvas node as described by [TheShaggyDev's YouTube Video](https://www.youtube.com/watch?v=yZQStB6nHuI)
   * Can we replace the clumsy "tilemap corner cover" approach by just cutting our puzzle tile size in half?
   * PieceSquisher uses `=` in const instead of `:=`... this should be caught by delint
+  * Make use of new Godot 3.5 tween features
