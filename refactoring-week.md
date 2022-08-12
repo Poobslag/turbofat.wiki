@@ -26,3 +26,7 @@ Refactoring week occurs every two months. It's good for code to have time to res
   * Can we replace the clumsy "tilemap corner cover" approach by just cutting our puzzle tile size in half?
   * PieceSquisher uses `=` in const instead of `:=`... this should be caught by delint
   * Make use of new Godot 3.5 tween features
+  * Move 'restaurant' assets from `project/assets/main/world/restaurant` into `project/assets/main/world/environment/restaurant`
+  * Move 'chef' assets from `project/assets/main/world/chef` into `project/assets/main/world/creature` (and maybe separate voices from creature voices?)
+  * Move MarshIndoorsEnvironment and DecoratedIndoorsEnvironment out of marsh directory. Rename `MarshIndoorsEnvironment` to something like `DecoratedIndoorsEnvironment`
+  * Change comments referencing 'circular reference' to 'cyclic reference' to match godot's terminology
