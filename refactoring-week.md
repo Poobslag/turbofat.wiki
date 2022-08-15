@@ -30,3 +30,4 @@ Refactoring week occurs every two months. It's good for code to have time to res
   * Move 'chef' assets from `project/assets/main/world/chef` into `project/assets/main/world/creature` (and maybe separate voices from creature voices?)
   * Move MarshIndoorsEnvironment and DecoratedIndoorsEnvironment out of marsh directory. Rename `MarshIndoorsEnvironment` to something like `DecoratedIndoorsEnvironment`
   * Change comments referencing 'circular reference' to 'cyclic reference' to match godot's terminology
+  * Multiple scripts have logic for "Is The Restaurant Decorated" which could be centralized
