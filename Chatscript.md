@@ -184,6 +184,20 @@ Here is a comprehensive list of metadata items supported by the Chatscript parse
   * **mood** `(john mood ^O^)` The creature with an id of `john` changes their mood.
   * **next_scene** `(next_scene chat/boatricia/hi)` Schedule another cutscene to play immediately after this cutscene.
   * **say_if** `(say_if chat_finished chat/boatricia/hi)` The preceding line is only spoken if the condition is met.
+  * **set_flag** Sets a flag. Flags store player choices so that later cutscenes can branch based on decisions from earlier cutscenes.
+    * `(set_flag foo)` Sets the 'foo' flag to 'true'.
+    * `(set_flag foo bar)` Sets the 'foo' flag to 'bar'.
+  * **set_phrase** `(set_phrase bad_restaurant_name Junjorito)` Sets the `bad_restaurant_name` phrase to `Junjorito`. This response can be injected in later cutscenes: `Remember when you wanted to name our restaurant #bad_restaurant_name#?`
   * **start_if** `(start_if chat_finished chat/boatricia/hi)` The scene will start with this branch if the condition is met. If a scene has multiple `start_if` conditions, they should be mutually exclusive.
   * **start_walking** Makes stopped creatures continue walking during prologue/epilogue scenes.
   * **stop_walking** Makes creatures stop walking during prologue/epilogue scenes.
+  * **unset_flag** `unset_flag foo` Unsets the 'foo' flag. Flags store player choices so that later conversations can branch based on decisions from earlier conversations.
+
+# Boolean conditions
+
+Here is a comprehensive list of boolean conditions supported by the chatscript parser.
+
+  * **chat_finished** `chat_finished marsh/20_end` True if the player has seen the `marsh/20_end` cutscene.
+  * **has_flag** `has_flag dirty_kitchen` True if the `dirty_kitchen` flag was set using a `set_flag` statement.
+  * **is_flag** `is_flag sensei_gender female` True if the `sensei_gender` flag was set to `female` using a `set_flag` statement.
+  * **level_finished** `level_finished career/one_step_ahead` True if the player has cleared the `career/one_step_ahead` level.
