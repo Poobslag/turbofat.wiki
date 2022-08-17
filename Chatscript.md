@@ -181,6 +181,7 @@ Most moods have varying intensities. `cry1` for example is a more intense versio
 
 Here is a comprehensive list of metadata items supported by the Chatscript parser.
 
+  * **default_phrase** `(default_phrase bad_restaurant_name Junjorito)` Sets the `bad_restaurant_name` phrase to `Junjorito` if it is not already set. This is useful to avoid the player seeing `#bad_restaurant_name#` if they somehow sequence broke to a later part of the game.
   * **enters** `(john enters)` The creature with an id of `john` fades into the scene.
   * **exits** `(john exits)` The creature with an id of `john` fades out of the scene.
   * **faces** `(john faces right)` The creature with an id of 'john' turns to face right. Supported directions include `left`, `right`, `se`, `sw`, `nw` and `ne`
@@ -203,5 +204,6 @@ Here is a comprehensive list of boolean conditions supported by the chatscript p
 
   * **chat_finished** `chat_finished marsh/20_end` True if the player has seen the `marsh/20_end` cutscene.
   * **has_flag** `has_flag dirty_kitchen` True if the `dirty_kitchen` flag was set using a `set_flag` statement.
+  * **has_phrase** `has_phrase restaurant_name` True if the `restaurant_name` phrase was set to a non-empty value using a `set_phrase` statement.
   * **is_flag** `is_flag sensei_gender female` True if the `sensei_gender` flag was set to `female` using a `set_flag` statement.
   * **level_finished** `level_finished career/one_step_ahead` True if the player has cleared the `career/one_step_ahead` level.
