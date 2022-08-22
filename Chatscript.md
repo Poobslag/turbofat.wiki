@@ -172,8 +172,9 @@ Most moods have varying intensities. `cry1` for example is a more intense versio
 | sweat1 | `.__.;` | `-__-;` |  |
 | think0 | `/._.` |  |  |
 | think1 | `@_@` |  |  |
-| wave0 | `^_^/` |  |  |
-| wave1 | `^__^/` |  |  |
+| wave0 | `._./` |  |  |
+| wave1 | `^_^/` |  |  |
+| wave2 | `^__^/` |  |  |
 | yes0 | `^y^` |  |  |
 | yes1 | `^Y^` |  |  |
 
