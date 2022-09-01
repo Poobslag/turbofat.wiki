@@ -32,3 +32,4 @@ Refactoring week occurs every two months. It's good for code to have time to res
   * Change comments referencing 'circular reference' to 'cyclic reference' to match godot's terminology
   * Multiple scripts have logic for "Is The Restaurant Decorated" which could be centralized
   * Reorganize piece kicks like [Techmino](https://github.com/26F-Studio/Techmino/blob/main/parts/RSlist.lua#L114), this is so pretty!
+  * If we break up Puzzle.tscn and load it last, will it avoid that weird loading hiccup?
