@@ -1,9 +1,3 @@
-# Overworld cheats
-
-| Cheat  | Effect        |
-| ------ | ------------- |
-| BIGFPS | Show/hide frames per second |
-
 # Career mode cheats
 
 | Cheat  | Effect        |
@@ -16,6 +10,12 @@
 | CYCLIO | Change the selection of levels |
 | EPILIO | Force an epilogue cutscene |
 | MOVEME | Advance the player with the left/right arrow keys |
+
+# Cutscene cheats
+
+| Cheat  | Effect        |
+| ------ | ------------- |
+| BIGFPS | Show/hide frames per second |
 
 # Puzzle mode cheats
 
