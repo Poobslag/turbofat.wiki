@@ -10,6 +10,8 @@
 | ------ | ------------- |
 | BOSSIO | Force a boss level |
 | CAMBRA | Move the camera freely with the arrow keys |
+| CHAP01 | Reset the player's progress to the start of Chapter 1's story |
+| CHAP02 | Reset the player's progress to the start of Chapter 2's story |
 | CUTSIO | Force a cutscene |
 | CYCLIO | Change the selection of levels |
 | EPILIO | Force an epilogue cutscene |
