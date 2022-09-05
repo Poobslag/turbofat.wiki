@@ -2,8 +2,6 @@ Refactoring week occurs every two months. It's good for code to have time to res
 
 # Refactoring backlog
 
-  * Rename OtherRegions and LevelLibrary to be in sync with each other
-  * Region buttons have name text but level buttons have level title. These are the same thing and should have similar names.
   * Change comments referencing 'circular reference' to 'cyclic reference' to match godot's terminology
   * Move level-lock/level-library/others out of UI folder. They are not UI related.
   * PieceSquisher uses = in const instead of :=... this should be caught by delint
