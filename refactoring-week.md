@@ -2,7 +2,6 @@ Refactoring week occurs every two months. It's good for code to have time to res
 
 # Refactoring backlog
 
-  * Move level-lock/level-library/others out of UI folder. They are not UI related.
   * PieceSquisher uses = in const instead of :=... this should be caught by delint
   * Some stuff like the 'FreeRoamUi' should be under the /src/demo/ui folder, right? It's inconsistent whether things like "Puzzle UI" stuff are under /ui/ or /puzzle
   * OverworldEnvironment.find_creature() is redundant with CreatureManager.get_creature_by_id
