@@ -170,7 +170,7 @@ Here's a glossary of terms used within the code. When editing code, try to use c
 
 **box:** a 3x3, 3x4 or 3x5 rectangle built from intact pieces.
 
-**block:** a solid element occupying one cell of the playfield.
+**block:** a solid element occupying one cell of the playfield. Specific pieces are referred to with names like T-Block or P-Block, but the term 'block' should not be used when referring to pieces more generally.
 
 **cake box:** a 4x3 or 5x3 rectangle built from either three pentominos or three quadrominos. There are eight types of cake boxes: jjo, jlo, jtt, llo, ltt, pqv, pvu, qvu.
 
@@ -181,6 +181,8 @@ Here's a glossary of terms used within the code. When editing code, try to use c
 **creature:** an inhabitant of the game world or puzzle.
 
 **customer:** an inhabitant of the world (including Turbo, at the moment.)
+
+**ghost piece:** a representation of where a piece will land if allowed to drop into the playfield.
 
 **goop:** frosting which appears on pieces, and which covers terrain on the overworld
 
@@ -200,7 +202,7 @@ Here's a glossary of terms used within the code. When editing code, try to use c
 
 **pentomino:** a piece with five blocks.
 
-**piece:** a set of blocks that moves as a unit. 
+**piece:** a set of blocks that moves as a unit. Specific pentominos and quadrominos are referred to with names like T-Block or P-Block, but the term 'piece' is still used when referring to pentominos and quadrominos more generally.
 
 **player:** the person playing the game.
 
