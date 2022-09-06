@@ -2,11 +2,8 @@ Refactoring week occurs every two months. It's good for code to have time to res
 
 # Refactoring backlog
 
-  * Change comments referencing 'circular reference' to 'cyclic reference' to match godot's terminology
   * Move level-lock/level-library/others out of UI folder. They are not UI related.
   * PieceSquisher uses = in const instead of :=... this should be caught by delint
-  * Scrutinize usage of user in comments. Do we mean player in some of these places?
-  * Scrutinize ## key: entries to ensure they have type hints
   * Some stuff like the 'FreeRoamUi' should be under the /src/demo/ui folder, right? It's inconsistent whether things like "Puzzle UI" stuff are under /ui/ or /puzzle
   * OverworldEnvironment.find_creature() is redundant with CreatureManager.get_creature_by_id
   * Move 'chef' assets from project/assets/main/world/chef into project/assets/main/world/creature (and maybe separate voices from creature voices?)
