@@ -2,9 +2,7 @@ Refactoring week occurs every two months. It's good for code to have time to res
 
 # Refactoring backlog
 
-  * PieceSquisher uses = in const instead of :=... this should be caught by delint
   * Some stuff like the 'FreeRoamUi' should be under the /src/demo/ui folder, right? It's inconsistent whether things like "Puzzle UI" stuff are under /ui/ or /puzzle
-  * OverworldEnvironment.find_creature() is redundant with CreatureManager.get_creature_by_id
   * Move 'chef' assets from project/assets/main/world/chef into project/assets/main/world/creature (and maybe separate voices from creature voices?)
   * Move 'restaurant' assets from project/assets/main/world/restaurant into project/assets/main/world/environment/restaurant
   * There is a copy/pasted speed_matrix in two places. This could be moved to PieceSpeeds.
@@ -28,3 +26,4 @@ Refactoring week occurs every two months. It's good for code to have time to res
 ----
   * Can we replace the clumsy "tilemap corner cover" approach by just cutting our puzzle tile size in half?
   * If we break up Puzzle.tscn and load it last, will it avoid that weird loading hiccup?
+  * Reuse 'ui_pressed_dir' in loading screen and player.gd (and maybe other places?)
