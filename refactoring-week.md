@@ -2,10 +2,6 @@ Refactoring week occurs every two months. It's good for code to have time to res
 
 # Refactoring backlog
 
-  * Some stuff like the 'FreeRoamUi' should be under the /src/demo/ui folder, right? It's inconsistent whether things like "Puzzle UI" stuff are under /ui/ or /puzzle
-  * Move 'chef' assets from project/assets/main/world/chef into project/assets/main/world/creature (and maybe separate voices from creature voices?)
-  * Move 'restaurant' assets from project/assets/main/world/restaurant into project/assets/main/world/environment/restaurant
-  * There is a copy/pasted speed_matrix in two places. This could be moved to PieceSpeeds.
   * The level_started signal for the PracticeMenu's level select panel is a poor choice of names. It needs to differentiate between clicking the level once to select it, and clicking it twice to "select it select it" -- but maybe words like highlighted and chosen, or selected and picked or something like that
   * Extract a method in LevelHistory for 'is_level_successful', we already do it in RegionInfoPanel and PagedRegionButtons
   * Move MarshIndoorsEnvironment and DecoratedIndoorsEnvironment out of marsh directory. Rename MarshIndoorsEnvironment to something like DecoratedIndoorsEnvironment
