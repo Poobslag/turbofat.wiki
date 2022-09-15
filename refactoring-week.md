@@ -2,10 +2,6 @@ Refactoring week occurs every two months. It's good for code to have time to res
 
 # Refactoring backlog
 
-  * The level_started signal for the PracticeMenu's level select panel is a poor choice of names. It needs to differentiate between clicking the level once to select it, and clicking it twice to "select it select it" -- but maybe words like highlighted and chosen, or selected and picked or something like that
-  * Extract a method in LevelHistory for 'is_level_successful', we already do it in RegionInfoPanel and PagedRegionButtons
-  * Move MarshIndoorsEnvironment and DecoratedIndoorsEnvironment out of marsh directory. Rename MarshIndoorsEnvironment to something like DecoratedIndoorsEnvironment
-----
   * CreatureManager is small and could possibly be merged into something else
   * Combine LevelSelectButton.level_column_width and LevelSelectButton.rect_min_size.x. They do the same thing.
   * The chat history save item currently has an unnecessary extra layer of 'data structure' to it. It used to store history items, counts and filler_counts but now it only stores one thing, so we can simplify it.
