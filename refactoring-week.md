@@ -2,8 +2,6 @@ Refactoring week occurs every two months. It's good for code to have time to res
 
 # Refactoring backlog
 
-  * The chat history save item currently has an unnecessary extra layer of 'data structure' to it. It used to store history items, counts and filler_counts but now it only stores one thing, so we can simplify it.
-  * Creatures are currently split between 'primary' and 'secondary' but this is artificial, and also incorrect. We should have a script (possibly in ReleaseToolkit) which reports characters in the wrong location.
   * Maybe a centralized place for grade colors. Right now the green and yellow grade colors are copy/pasted
   * Combo bursts and spin move bursts should use the same color constants.
   * All 'rotated_cw', 'rotated_180', 'piece_dropped' etc signals should take the piece as a parameter. This would let SpinMoveDetector (and perhaps other places) not need a reference to the PieceManager
