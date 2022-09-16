@@ -2,8 +2,6 @@ Refactoring week occurs every two months. It's good for code to have time to res
 
 # Refactoring backlog
 
-  * CreatureManager is small and could possibly be merged into something else
-  * Combine LevelSelectButton.level_column_width and LevelSelectButton.rect_min_size.x. They do the same thing.
   * The chat history save item currently has an unnecessary extra layer of 'data structure' to it. It used to store history items, counts and filler_counts but now it only stores one thing, so we can simplify it.
   * Creatures are currently split between 'primary' and 'secondary' but this is artificial, and also incorrect. We should have a script (possibly in ReleaseToolkit) which reports characters in the wrong location.
   * Maybe a centralized place for grade colors. Right now the green and yellow grade colors are copy/pasted
@@ -19,3 +17,4 @@ Refactoring week occurs every two months. It's good for code to have time to res
   * Can we replace the clumsy "tilemap corner cover" approach by just cutting our puzzle tile size in half?
   * If we break up Puzzle.tscn and load it last, will it avoid that weird loading hiccup?
   * Reuse 'ui_pressed_dir' in loading screen and player.gd (and maybe other places?)
+  * CreatureManager is small and could possibly be merged into something else
