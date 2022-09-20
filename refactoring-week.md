@@ -2,10 +2,6 @@ Refactoring week occurs every two months. It's good for code to have time to res
 
 # Refactoring backlog
 
-  * Extract a common node for Tutorial's level panel and PracticeMenu's level panel
-  * Think of a better design for the chapter cheats. Maybe CareerRewinder can be a scene which accepts a cheat code path, and wires up all of the chapter cheats automatically. This would avoid duplication.
-  * Instead of hard-coding the rank mode's button colors in code, levels could have an optional button color property
-----
   * Make use of new Godot 3.5 tween features
   * SceneTransition can be a singleton canvas node as described by TheShaggyDev's YouTube Video
 ----
