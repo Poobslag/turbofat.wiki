@@ -44,6 +44,7 @@ Scenarios are stored in json files which define things how you win, how you lose
     * **blocks_during.shuffle_filled_lines:** `bag`, `none`, `slice`
     * **blocks_during.shuffle_inserted_lines:** `bag`, `none`, `slice`
     * **fill_lines 0:** If assigned, blank lines will be filled from the specified tile set.
+  * **color_string:** Level button color. This is usually random, but for rank mode we use specific colors. `red`, `blue`.
   * **combo_break:** Things that disrupt the player's combo. `veg_row`
     * `pieces 0`, `pieces 1`, `pieces 999999`: Combo breaks if you drop this many pieces without continuing your combo. A value of '0' means you can't build combos. _(Default: pieces 2)_
   * **finish_condition:** How the player finishes. When the player finishes, they can't play anymore, and the level just ends. It should be used for limits such as serving 5 customers or clearing 10 lines.
