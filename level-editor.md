@@ -85,6 +85,7 @@ the player with the expectation of them getting 150 lines. That '150 lines' is t
     * **tiles.0**, **tiles.1:** Alternate set of blocks appear during the game.
   * **timers:** Timers which cause strange things to happen during a level.
     * **timers.interval:** How frequently the timer should fire, measured in seconds.
+    * **timers.initial_interval:** How long the timer should wait to fire the first time, measured in seconds.
   * **triggers:** Triggers which cause strange things to happen during a level.
     * **triggers.phase:** `after_piece_written n=1,3,5...`, `rotated_right`, `rotated_left`, `rotated_twice`, `initial_rotated_right`, `initial_rotated_left`, `initial_rotated_twice`, `timer_0`
     * **triggers.effect:** `rotate_next_pieces`, `insert_line`
