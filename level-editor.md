@@ -81,15 +81,20 @@ the player with the expectation of them getting 150 lines. That '150 lines' is t
     * **success_condition.value:** `5`, `60`, `1000`
     * **success_condition.lenient_value:** A marathon mode might end when the player clears 1,000 lines, but we only grade 
   * **tiles:** Sets of blocks which are shown initially, or appear during the game.
-    * **tiles.start**: A set of blocks which is shown initially.
-    * **tiles.0**, **tiles.1**: Alternate set of blocks appear during the game.
+    * **tiles.start:** A set of blocks which is shown initially.
+    * **tiles.0**, **tiles.1:** Alternate set of blocks appear during the game.
   * **timers:** Timers which cause strange things to happen during a level.
-    * **timers.interval**: How frequently the timer should fire, measured in seconds.
+    * **timers.interval:** How frequently the timer should fire, measured in seconds.
   * **triggers:** Triggers which cause strange things to happen during a level.
-    * **triggers.phase**: `after_piece_written n=1,3,5...`, `rotated_right`, `rotated_left`, `rotated_twice`, `initial_rotated_right`, `initial_rotated_left`, `initial_rotated_twice`, `timer_0`
-    * **triggers.effect**: `rotate_next_pieces`, `insert_line`
-    * **triggers.effect.rotate_next_pieces**: `cw`, `ccw 0 0`
-    * **triggers.effect.insert_line**: `tiles_key=0`, `tiles_keys=1,2,3`
+    * **triggers.phase:** `after_piece_written n=1,3,5...`, `rotated_right`, `rotated_left`, `rotated_twice`, `initial_rotated_right`, `initial_rotated_left`, `initial_rotated_twice`, `timer_0`
+    * **triggers.effect:** `rotate_next_pieces`, `insert_line`
+    * **triggers.effect.rotate_next_pieces:** `cw`, `ccw 0 0`
+    * **triggers.effect.insert_line:** `tiles_key=0`, `tiles_keys=1,2,3`
+    * **triggers.effect.add_moles:** `count=2`, `dig_duration=5`, `home=surface`, `reward=seed`, `x=0-2,6-8`, `y=0-6`
+    * **triggers.effect.add_moles.home:** `any`, `veg`, `box`, `cake`, `surface`, `hole`
+    * **triggers.effect.add_moles.reward:** `seed`, `star`
+    * **triggers.effect.advance_moles**
+    * **triggers.effect.insert_line:** `tiles_key=0`, `tiles_keys=1,2,3`
 ## Ideas
 
   * **blocks_start:** `preset`
