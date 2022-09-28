@@ -87,7 +87,7 @@ the player with the expectation of them getting 150 lines. That '150 lines' is t
     * **timers.interval:** How frequently the timer should fire, measured in seconds.
     * **timers.initial_interval:** How long the timer should wait to fire the first time, measured in seconds.
   * **triggers:** Triggers which cause strange things to happen during a level.
-    * **triggers.phase:** `after_piece_written n=1,3,5...`, `rotated_right`, `rotated_left`, `rotated_twice`, `initial_rotated_right`, `initial_rotated_left`, `initial_rotated_twice`, `timer_0`
+    * **triggers.phase:** `after_line_cleared y=0-2`, `after_piece_written n=1,3,5...`, `initial_rotated_right`, `initial_rotated_left`, `initial_rotated_180`, `rotated_right`, `rotated_left`, `rotated_180`, `initial_rotated_right`, `initial_rotated_left`, `initial_rotated_twice`, `timer_0`, `timer_1`, `timer_2`
     * **triggers.effect:** `rotate_next_pieces`, `insert_line`
     * **triggers.effect.rotate_next_pieces:** `cw`, `ccw 0 0`
     * **triggers.effect.insert_line:** `tiles_key=0`, `tiles_keys=1,2,3`
