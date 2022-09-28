@@ -2,6 +2,7 @@ Refactoring week occurs every two months. It's good for code to have time to res
 
 # Refactoring backlog
 
+  * LineClearer and LineFiller both have an internal 'topping out' field. This should probably just be tracked in PuzzleState.
   * Investigate orphaned nodes in Puzzle.tscn. There are about 150 orphaned nodes upon launching the scene. My best guess is that these are from replacing the restaurant environment scene.
   * pickups.gd mentions rows that are 'deleted, but not erased'. Is this true? Is it talking about levels with the `float_fall` line clear type? Make these comments about 'deleted, but not erased' more explicit. We use similar logic when writing new critters, and it's important to understand how these mechanics will interact.
   * Consider using 'polyphony audiostream player' from https://godotengine.org/qa/42869/play-multiple-sounds-in-quick-succession
