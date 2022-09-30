@@ -8,6 +8,7 @@ Refactoring week occurs every two months. It's good for code to have time to res
   * Consider using 'polyphony audiostream player' from https://godotengine.org/qa/42869/play-multiple-sounds-in-quick-succession
   * Replace OS.get_ticks_msec with Time.get_ticks_msec. (Also other similar calls with Time equivalents)
   * LineInserter uses 'tiles_keys arrays' as a key to its dictionaries, which is very flaky and will break if we do very sensible things like duplicate the arrays before passing them in. We should think of a more resilient approach.
+  * 'unlock' cheat should also temporarily unlock all regions
 
 ## Incomplete items from previous sprints
 
