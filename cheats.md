@@ -17,6 +17,12 @@
 | ------ | ------------- |
 | BIGFPS | Show/hide frames per second |
 
+# Practice menu cheats
+
+| Cheat  | Effect        |
+| ------ | ------------- |
+| UNLOCK | Unlock all levels within a region |
+
 # Puzzle mode cheats
 
 | Cheat  | Effect        |
