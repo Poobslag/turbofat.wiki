@@ -21,7 +21,7 @@
 
 | Cheat  | Effect        |
 | ------ | ------------- |
-| UNLOCK | Unlock all levels within a region |
+| UNLOCK | Temporarily unlock all levels within a region |
 
 # Puzzle mode cheats
 
