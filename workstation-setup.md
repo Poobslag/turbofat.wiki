@@ -1,6 +1,26 @@
+# Opening and Running the Turbo Fat project for the first time
+
+If you want to tinker with the project locally, you just need to run Godot and tell it where the game files are. Here is what you need to get started:
+
+1. Install Godot. You'll need the latest stable version of the Godot Engine, available either through [their website](https://godotengine.org/download/) or through [Steam](https://store.steampowered.com/app/404790/Godot_Engine/).
+
+1. Download the Turbo Fat source code. You can [download a Zip file](https://github.com/Poobslag/turbofat/archive/refs/heads/main.zip) or clone the repo through Git or SVN: `https://github.com/Poobslag/turbofat.git`
+
+1. Launch Godot.
+
+1. Add the Turbo Fat project to the Godot Project Manager. In Godot's Project Manager, click `Import` and locate Turbo Fat's `project/project.godot` file, or `.zip` file.
+
+1. Open the Turbo Fat project. Select the `Turbo Fat` project and click `Edit`.
+
+1. The project should take a few seconds to open. To run the game, click the play button in the upper right corner.
+
+![image](https://user-images.githubusercontent.com/5902413/193579100-70eee80b-55cf-452c-9889-f20bdbe7f188.png)
+
+**You're done!** If you want to do something more complex like run unit tests or put the game on your phone, then the rest of these instructions are for you.
+
 # Configuring your system to build and run Turbo Fat
 
-1. Copy the Gut config templates so that you can run unit tests:
+1. (Optional) If you want to run the unit tests, copy the Gut config templates:
     ```
     cp project/gut_editor_config.json.template project/.gut_editor_config.json
     ```
@@ -20,7 +40,7 @@
 
 ### Installation
 
-The steps in the Godot documentation for [Exporting for Android](https://docs.godotengine.org/en/stable/getting_started/workflow/export/exporting_for_android.html) indicade two options: installing the Android SDK using Android Studio version 4.1 or later, or using the command line tools.
+The steps in the Godot documentation for [Exporting for Android](https://docs.godotengine.org/en/stable/getting_started/workflow/export/exporting_for_android.html) indicate two options: installing the Android SDK using Android Studio version 4.1 or later, or using the command line tools.
 
 The Android Studio instructions are out-of-date and difficult (or possibly impossible) to follow. They indicate non-existent menus such as `Tools > SDK Manager`, and non-selectable versions such as `Android SDK Build-Tools version 30.0.3`. It is possible there is a way to repair Android Studio to make these menu items and versions available, but it is easier to just use the command line tools.
 
