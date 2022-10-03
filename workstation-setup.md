@@ -27,6 +27,10 @@ If you want to tinker with the project locally, you just need to run Godot and t
 
 # Configuring your system to export
 
+## Generating export presets
+
+The `export_presets.cfg` file contains keystore passwords and cannot be kept in version control. Run the `generate_export_presets.sh` shell script to generate the `export_presets.cfg` file. If you need to share changes to your `export_presets.cfg` file with other developers, modify the `export_presets.cfg.template` file.
+
 ## Exporting to Windows
 
 1. Install [Gnu On Windows](https://github.com/bmatzelle/gow/releases). Turbo Fat's release scripts depend on the unix `zip` command, which must be available on your path. Other 'unix on windows' solutions such as Cygwin should work fine as well.
@@ -112,7 +116,3 @@ No additional diagnostic information is available.
 Uninstall OpenJDK 11 and Android Studio (if it is installed). Delete all files from `%USER_HOME%\appdata\Local\Android\Sdk`. Repeat the installation instructions listed above.
 
 This removes older versions of Android SDK packages. The apksigner can fail if you have older build-tools versions installed.
-
-## Generating export presets
-
-The `export_presets.cfg` file contains keystore passwords and cannot be kept in version control. Run the `generate_export_presets.sh` shell script to generate the `export_presets.cfg` file. If you need to share changes to your `export_presets.cfg` file with other developers, modify the `export_presets.cfg.template` file.
