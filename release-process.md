@@ -35,7 +35,7 @@ Set the fields appropriately:
 | Release title | ?.???? |
 | Description | A few paragraphs about what changed in this release |
 
-Upload the Windows, Linux, Mac/OSX and Android releases to GitHub.
+Upload the Windows, Linux, Android and HTML5 releases to GitHub.
 
 Announce the release on Discord.
 
@@ -61,7 +61,7 @@ Monthly releases are less frequent and involve some extra steps.
       * Post Youtube link to Twitter, Discord, Reddit
   * Test out the HTML5 release locally; Waterfox works OK (Chrome and FireFox can not run HTML5 games locally.)
   * Perform a 'Weekly Release', as described above.
-  * Upload the Windows, Linux, Mac/OSX, Android and HTML5 releases to itch.io.
+  * Upload the Windows, Linux, Android and HTML5 releases to itch.io.
 
 Announce the release on Discord and Twitter.
 
