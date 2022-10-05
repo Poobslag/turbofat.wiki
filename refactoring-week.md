@@ -10,7 +10,8 @@ Refactoring week occurs every two months. It's good for code to have time to res
   * LineInserter uses 'tiles_keys arrays' as a key to its dictionaries, which is very flaky and will break if we do very sensible things like duplicate the arrays before passing them in. We should think of a more resilient approach.
   * 'unlock' cheat should also temporarily unlock all regions
   * Some triggers use ConfigStringUtils.string_from_ints, but others store the string temporarily. This string_from_ints function will do bad things if it is passed in an ellipsis. We should resolve this so that all triggers do this the same way, possibly by expanding string_from_ints.
-  * Pickups has some export variables `_piece_manager_path` that start with underscores. Other places probably do, too.
+  * Pickups had some export variables `_piece_manager_path` that started with underscores. Other places probably do, too.
+  * The '_refresh_xxx_path' methods in different places should work when the path is null; they should unhook listeners and set the reference to null. `Pickups._refresh_piece_manager_path` is a good example.
 
 ## Incomplete items from previous sprints
 
