@@ -14,6 +14,7 @@ Refactoring week occurs every two months. It's good for code to have time to res
   * The '_refresh_xxx_path' methods in different places should work when the path is null; they should unhook listeners and set the reference to null. `Pickups._refresh_piece_manager_path` is a good example.
   * Maybe LineFiller should somehow which lines have been erased and just fill those, instead of filling ALL empty lines.
   * It's easy to make levels with unusual pickups/combos/boxes scoring but forget the 'hide_boxes_rank' options. ReleaseToolkit could check for this. Or, maybe hide_boxes_rank could be calculated automatically?
+  * Fix code which uses `export(type)` with no separating space.
 
 ## Incomplete items from previous sprints
 
