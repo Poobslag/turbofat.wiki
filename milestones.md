@@ -24,9 +24,9 @@ Later milestones represent steps necessary to truly call the game "complete" and
 
 ✅ **(v0.30) Solidify gameplay and levels, Aug-Oct 2021:** Improve core gameplay loop. Make it easier to find where to go, who to talk to. Add a chapter intro/outro, and dress up the results screen. Generate more level ideas and fill out the first progression gate with more interesting levels.
 
-✅ **(v0.42) Performance, Story Mode Redesign, Oct-Feb 2021:** Improve performance (again) to where everyone can run the game on browsers or on their phone. Redesign story mode to be more 'puzzle centric'.
+✅ **(v0.42) Performance, Story Mode Redesign, Oct-Feb 2022:** Improve performance (again) to where everyone can run the game on browsers or on their phone. Redesign story mode to be more 'puzzle centric'.
 
-**(v0.51) Solidify new-player experience, Feb-Nov 2021:** Design the first 30 minutes of the game: additional tutorials, first progression gate, dialog, story. This could be looked at as a demo. This would be a good time to show off the game to people who haven't played before to see if the tutorial stands on its own.
+**(v0.51) Solidify new-player experience, Feb-Nov 2022:** Design the first 30 minutes of the game: additional tutorials, first progression gate, dialog, story. This could be looked at as a demo. This would be a good time to show off the game to people who haven't played before to see if the tutorial stands on its own.
 
 **(v0.74) First Alpha, Nov-Apr 2023:** Finish the remaining "main line" progression gates: opening a restaurant, hiring staff, opening additional restaurants, becoming the ultimate chef. Add a 'tower of trials' where experienced players can climb in rank. Main game should be feature complete from tutorial to credits.
 
@@ -62,6 +62,14 @@ After the HTML5 pre-alpha is in place (itch.io, newgrounds, elsewhere), we can s
 
 Be very up-front, the full game will be free and open-source, and the full game will be for sale on Steam.
 
+## Steam
+
+It costs $100 to set up a steam page; you should do this early. (Ideally November 2022, after you've designed the first 30 minutes of the game)
+
+Get steam keys, so that you can give them out to your community.
+
+You will be giving away the game on other platforms and selling it on steam. Ideally, people on Steam will get other benefits -- achievements, trading cards, and maybe something where like, other platforms have 'v0.9' but steam gets 'v1.0' or something.
+
 ## Porting to app stores
 
 A few months prior to 1.0, we'll port the game to various app stores (Apple store, Play store, Steam) to solicit feedback and fix any portability bugs.
@@ -76,6 +84,8 @@ We'll hire some people on fiverr (or somewhere) to edit together some game trail
 ## Twitch
 
 We'll hire some streamers on Twitch to try out our game on stream and provide feedback. This will be very difficult for me to watch. I hope I don't watch it. But, I probably should.
+
+We can hire streamers ourselves or reach out to a PR firm.
 
 ## Other stuff to build a community
 
