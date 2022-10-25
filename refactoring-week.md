@@ -16,6 +16,7 @@ Refactoring week occurs every two months. It's good for code to have time to res
   * It's easy to make levels with unusual pickups/combos/boxes scoring but forget the 'hide_boxes_rank' options. ReleaseToolkit could check for this. Or, maybe hide_boxes_rank could be calculated automatically?
   * Fix code which uses `export(type)` with no separating space.
   * Lots of places check if "region.length == CareerData.MAX_DISTANCE_TRAVELLED", this could be a utility method
+  * Rename, genericize 'Frying Pan Shader'. It's really something like a 'smooth outline shader'
 
 ## Incomplete items from previous sprints
 
