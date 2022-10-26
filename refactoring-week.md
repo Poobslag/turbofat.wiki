@@ -18,6 +18,7 @@ Refactoring week occurs every two months. It's good for code to have time to res
   * Lots of places check if "region.length == CareerData.MAX_DISTANCE_TRAVELLED", this could be a utility method
   * Rename, genericize 'Frying Pan Shader'. It's really something like a 'smooth outline shader'
   * Replace instances of `Vector2(1, 1)` with `Vector2.ONE`
+  * TestLevelTriggerEffects has some redundant `to_json` tests which seem exactly like the `get_config` tests.
 
 ## Incomplete items from previous sprints
 
