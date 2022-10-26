@@ -92,12 +92,16 @@ the player with the expectation of them getting 150 lines. That '150 lines' is t
   * **triggers:** Triggers which cause strange things to happen during a level.
     * **triggers.phase:** `line_cleared y=0-2`, `piece_written n=1,3,5...`, `initial_rotated_right`, `initial_rotated_left`, `initial_rotated_180`, `rotated_right`, `rotated_left`, `rotated_180`, `initial_rotated_right`, `initial_rotated_left`, `initial_rotated_twice`, `timer_0`, `timer_1`, `timer_2`
     * **triggers.effect:** `rotate_next_pieces`, `insert_line`
+    * **triggers.effect.add_carrots:** `count=2`, `duration=8.4`, `size=large`, `smoke=none`, `x=0-2,6-8`
+    * **triggers.effect.add_carrots.size:** `small`, `medium`, `large`, `xl`
+    * **triggers.effect.add_carrots.smoke:** `none`, `small`, `medium`, `large`
     * **triggers.effect.add_moles:** `count=2`, `dig_duration=5`, `home=surface`, `reward=seed`, `x=0-2,6-8`, `y=0-6`
     * **triggers.effect.add_moles.home:** `any`, `veg`, `box`, `cake`, `surface`, `hole`
     * **triggers.effect.add_moles.reward:** `seed`, `star`
     * **triggers.effect.advance_moles**
     * **triggers.effect.clear_filled_lines:** `force=true`
     * **triggers.effect.insert_line:** `count=3`, `tiles_key=0`, `tiles_keys=1,2,3`
+    * **triggers.effect.remove_carrots:** `2`, `99`
     * **triggers.effect.rotate_next_pieces:** `cw`, `ccw 0 0`
 ## Ideas
 
