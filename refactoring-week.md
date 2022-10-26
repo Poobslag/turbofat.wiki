@@ -17,6 +17,7 @@ Refactoring week occurs every two months. It's good for code to have time to res
   * Fix code which uses `export(type)` with no separating space.
   * Lots of places check if "region.length == CareerData.MAX_DISTANCE_TRAVELLED", this could be a utility method
   * Rename, genericize 'Frying Pan Shader'. It's really something like a 'smooth outline shader'
+  * Replace instances of `Vector2(1, 1)` with `Vector2.ONE`
 
 ## Incomplete items from previous sprints
 
