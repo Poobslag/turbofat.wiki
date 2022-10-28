@@ -20,6 +20,7 @@ Refactoring week occurs every two months. It's good for code to have time to res
   * Replace instances of `Vector2(1, 1)` with `Vector2.ONE`
   * TestLevelTriggerEffects has some redundant `to_json` tests which seem exactly like the `get_config` tests.
   * Tests can extend `GutTest` instead of specifying a crazy path.
+  * Multiple phase conditions define 'MAX_PIECE_INDEX', 'MAX_LINE_INDEX'. These can be consolidated
 
 ## Incomplete items from previous sprints
 
