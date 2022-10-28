@@ -21,6 +21,7 @@ Refactoring week occurs every two months. It's good for code to have time to res
   * TestLevelTriggerEffects has some redundant `to_json` tests which seem exactly like the `get_config` tests.
   * Tests can extend `GutTest` instead of specifying a crazy path.
   * Multiple phase conditions define 'MAX_PIECE_INDEX', 'MAX_LINE_INDEX'. These can be consolidated
+  * LineClearedPhaseCondition's variable names and conventions are a little out of sync with PiecePLayedPhaseCondition. 'WhichLines' is ambiguous, and the 'init' expression has some unnecessary conditionals.
 
 ## Incomplete items from previous sprints
 
