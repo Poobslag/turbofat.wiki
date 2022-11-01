@@ -25,6 +25,7 @@ Refactoring week occurs every two months. It's good for code to have time to res
   * Many career scenes such as "CareerRegionSelectMenu" and "CareerMap" are in `src/main/world`, not `src/main/career/ui`
   * Career Map has some special cases for the progress board not appearing, this could be handled better.
   * Progress board maps have a hardcoded size, because of the path2d scale issue. They should have a better way of scaling the Path2D points.
+  * CareerData's 'is_restaurant_decorated' and 'is_sensei_turbo' methods used hardcoded constants, but could instead reference the chapter 1 and chapter 2 locations.
 
 ## Incomplete items from previous sprints
 
