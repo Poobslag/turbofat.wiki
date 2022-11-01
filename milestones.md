@@ -26,7 +26,7 @@ Later milestones represent steps necessary to truly call the game "complete" and
 
 ✅ **(v0.42) Performance, Story Mode Redesign, Oct-Feb 2022:** Improve performance (again) to where everyone can run the game on browsers or on their phone. Redesign story mode to be more 'puzzle centric'.
 
-**(v0.51) Solidify new-player experience, Feb-Nov 2022:** Design the first 30 minutes of the game: additional tutorials, first progression gate, dialog, story. This could be looked at as a demo. This would be a good time to show off the game to people who haven't played before to see if the tutorial stands on its own.
+✅ **(v0.51) Solidify new-player experience, Feb-Nov 2022:** Design the first 30 minutes of the game: additional tutorials, first progression gate, dialog, story. This could be looked at as a demo. This would be a good time to show off the game to people who haven't played before to see if the tutorial stands on its own.
 
 **(v0.74) First Alpha, Nov-Apr 2023:** Finish the remaining "main line" progression gates: opening a restaurant, hiring staff, opening additional restaurants, becoming the ultimate chef. Add a 'tower of trials' where experienced players can climb in rank. Main game should be feature complete from tutorial to credits.
 
