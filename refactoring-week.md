@@ -22,6 +22,7 @@ Refactoring week occurs every two months. It's good for code to have time to res
   * Tests can extend `GutTest` instead of specifying a crazy path.
   * Multiple phase conditions define 'MAX_PIECE_INDEX', 'MAX_LINE_INDEX'. These can be consolidated
   * LineClearedPhaseCondition's variable names and conventions are a little out of sync with PiecePLayedPhaseCondition. 'WhichLines' is ambiguous, and the 'init' expression has some unnecessary conditionals.
+  * Many career scenes such as "CareerRegionSelectMenu" and "CareerMap" are in `src/main/world`, not `src/main/career/ui`
 
 ## Incomplete items from previous sprints
 
