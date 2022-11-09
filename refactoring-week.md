@@ -28,6 +28,7 @@ Refactoring week occurs every two months. It's good for code to have time to res
   * CareerData's 'is_restaurant_decorated' and 'is_sensei_turbo' methods used hardcoded constants, but could instead reference the chapter 1 and chapter 2 locations.
   * Remove the `top_out_penalty` -- this is no longer referenced. Also remove it from the wiki.
   * PuzzleMessages has a `show_buttons` method which appears to never get called. A few other `show_buttons` methods can be removed alongside it.
+  * Alphabetize items in `pybabel-extract.sh`
 
 ## Incomplete items from previous sprints
 
