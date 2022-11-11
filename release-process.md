@@ -12,7 +12,7 @@ Update the [PO templates and message files](https://github.com/Poobslag/turbofat
   * Run `./pybabel-extract.sh`
   * Run `msgmerge --update --backup=none -N project/assets/main/locale/es.po project/assets/main/locale/messages.pot`
 
-Quit the Godot editor, and run the `generate-export-presets.sh` shell script to update the version number.
+Quit the Godot editor, and run `./generate-export-presets.sh` to update the version number.
 
 Add and push the resulting changes to GitHub with a comment like `Update version to 0.4300`.
 
