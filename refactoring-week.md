@@ -29,6 +29,7 @@ Refactoring week occurs every two months. It's good for code to have time to res
   * Remove the `top_out_penalty` -- this is no longer referenced. Also remove it from the wiki.
   * PuzzleMessages has a `show_buttons` method which appears to never get called. A few other `show_buttons` methods can be removed alongside it.
   * Alphabetize items in `pybabel-extract.sh`
+  * PuzzleState.DELAY_SHORT (and others) are only used by tutorials. They should be in a tutorial place.
 
 ## Incomplete items from previous sprints
 
