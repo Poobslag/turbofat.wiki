@@ -30,6 +30,7 @@ Refactoring week occurs every two months. It's good for code to have time to res
   * PuzzleMessages has a `show_buttons` method which appears to never get called. A few other `show_buttons` methods can be removed alongside it.
   * Alphabetize items in `pybabel-extract.sh`
   * PuzzleState.DELAY_SHORT (and others) are only used by tutorials. They should be in a tutorial place.
+  * ReleaseToolkit should report problems like using `p1:` for chat instead of `p:`. These are currently trapped by the ChatscriptParser and not passed on.
 
 ## Incomplete items from previous sprints
 
