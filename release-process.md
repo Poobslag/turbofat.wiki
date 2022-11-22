@@ -45,7 +45,7 @@ Monthly releases are less frequent and involve some extra steps.
 
   * Create a development diary for YouTube.
     * When uploading the video, make sure to set its keywords: `Godot, Turbo Fat, Gamedev`
-    * Make sure to link to the itch.io, Github and Discord in the video description.
+    * Make sure to link to Steam, itch.io, Github and Discord in the video description.
 
     ```
     Turbo Fat is an open-source game made with Godot. It is available for free on itch.io and GitHub.
@@ -62,6 +62,7 @@ Monthly releases are less frequent and involve some extra steps.
   * Test out the HTML5 release locally; Waterfox works OK (Chrome and FireFox can not run HTML5 games locally.)
   * Perform a 'Weekly Release', as described above.
   * Upload the Windows, Linux, Android and HTML5 releases to itch.io.
+  * Update the Steam page describing what you did this month
 
 Announce the release on Discord and Twitter.
 
@@ -72,7 +73,7 @@ Milestone releases are less frequent and involve some extra steps.
   * Before the release, try out the game on different target platforms.
   * Perform a 'Monthly Release', as described above. Use a round version number like 'v0.1100'
   * Update the screenshots in the `/img` folder.
-  * Update the screenshots and cover image on itch.io.
+  * Update the screenshots and cover image on Steam and itch.io.
   * Back up the code ([.zip](https://github.com/Poobslag/turbofat/archive/main.zip)) and resources to google drive.
   * Back up the code and resources to a thumb drive.
   * Back up the lore and design docs.
