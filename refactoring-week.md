@@ -33,6 +33,7 @@ Refactoring week occurs every two months. It's good for code to have time to res
   * ReleaseToolkit should report problems like using `p1:` for chat instead of `p:`. These are currently trapped by the ChatscriptParser and not passed on.
   * FontFitLabel could be extracted into a scene.
   * FontFitLabel's `FONT_GAP` is a magic number and varies from font to font. We should either calculate this or make it configurable via an export variable.
+  * `start-end-sfx.gd` could extract its sfx nodes into onready fields
 
 ## Incomplete items from previous sprints
 
