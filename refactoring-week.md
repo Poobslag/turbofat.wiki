@@ -34,6 +34,7 @@ Refactoring week occurs every two months. It's good for code to have time to res
   * FontFitLabel could be extracted into a scene.
   * FontFitLabel's `FONT_GAP` is a magic number and varies from font to font. We should either calculate this or make it configurable via an export variable.
   * `start-end-sfx.gd` could extract its sfx nodes into onready fields
+  * `timer group` could be a reusable scene; RestaurantView and PuzzleScene can both use it
 
 ## Incomplete items from previous sprints
 
