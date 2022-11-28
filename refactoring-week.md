@@ -37,6 +37,7 @@ Refactoring week occurs every two months. It's good for code to have time to res
   * `timer group` could be a reusable scene; RestaurantView and PuzzleScene can both use it
   * `$OptionButton` references throughout settings menu could be stored in onready variables.
   * `currentlevel.settings.other.tutorial` could use a utility method
+  * Consider avoiding `int(rand_range(...` https://www.reddit.com/r/godot/comments/z792su/can_intrand_range0_5_actually_return_5/
 
 ## Incomplete items from previous sprints
 
