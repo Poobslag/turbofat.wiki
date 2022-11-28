@@ -36,6 +36,7 @@ Refactoring week occurs every two months. It's good for code to have time to res
   * `start-end-sfx.gd` could extract its sfx nodes into onready fields
   * `timer group` could be a reusable scene; RestaurantView and PuzzleScene can both use it
   * `$OptionButton` references throughout settings menu could be stored in onready variables.
+  * `currentlevel.settings.other.tutorial` could use a utility method
 
 ## Incomplete items from previous sprints
 
