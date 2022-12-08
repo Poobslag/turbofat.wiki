@@ -39,6 +39,7 @@ Refactoring week occurs every two months. It's good for code to have time to res
   * `currentlevel.settings.other.tutorial` could use a utility method
   * Consider avoiding `int(rand_range(...` https://www.reddit.com/r/godot/comments/z792su/can_intrand_range0_5_actually_return_5/
   * `PieceQueue.shuffled_piece_types()` should be private
+  * `Open User Folder` node in SettingsMenu should be CamelCase for consistency with other SettingsMenu nodes
 
 ## Incomplete items from previous sprints
 
