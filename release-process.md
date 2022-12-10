@@ -50,6 +50,7 @@ Monthly releases are less frequent and involve some extra steps.
     ```
     Turbo Fat is an open-source game made with Godot. It is available for free on itch.io and GitHub.
     
+    Steam: https://store.steampowered.com/app/2213410/Turbo_Fat/
     itch.io: https://poobslag.itch.io/turbo-fat
     GitHub: https://github.com/Poobslag/turbofat
     Twitter: https://twitter.com/poobslag/
