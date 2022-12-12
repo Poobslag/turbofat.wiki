@@ -2,9 +2,6 @@ Refactoring week occurs every two months. It's good for code to have time to res
 
 # Refactoring backlog
 
- * `Open User Folder` node in SettingsMenu should be CamelCase for consistency with other SettingsMenu nodes
- * Consider avoiding `int(rand_range(...` https://www.reddit.com/r/godot/comments/z792su/can_intrand_range0_5_actually_return_5/
- * Replace instances of `Vector2(1, 1)` with `Vector2.ONE`
  * PuzzleState.DELAY_SHORT (and others) are only used by tutorials. They should be in a tutorial place.
  * TestLevelTriggerEffects has some redundant `to_json` tests which seem exactly like the `get_config` tests.
  * `start-end-sfx.gd` could extract its sfx nodes into onready fields
