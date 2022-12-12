@@ -2,13 +2,9 @@ Refactoring week occurs every two months. It's good for code to have time to res
 
 # Refactoring backlog
 
- * PuzzleMessages has a `show_buttons` method which appears to never get called. A few other `show_buttons` methods can be removed alongside it.
- * FontFitLabel could be extracted into a scene.
- * Replace OS.get_ticks_msec with Time.get_ticks_msec. (Also other similar calls with Time equivalents)
  * `Open User Folder` node in SettingsMenu should be CamelCase for consistency with other SettingsMenu nodes
  * Consider avoiding `int(rand_range(...` https://www.reddit.com/r/godot/comments/z792su/can_intrand_range0_5_actually_return_5/
  * Replace instances of `Vector2(1, 1)` with `Vector2.ONE`
- * `PieceQueue.shuffled_piece_types()` should be private
  * PuzzleState.DELAY_SHORT (and others) are only used by tutorials. They should be in a tutorial place.
  * TestLevelTriggerEffects has some redundant `to_json` tests which seem exactly like the `get_config` tests.
  * `start-end-sfx.gd` could extract its sfx nodes into onready fields
