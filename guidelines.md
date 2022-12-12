@@ -8,13 +8,15 @@ New wiki pages should be linked in [Home](https://github.com/Poobslag/turbofat/w
 
 # Code style
 
+## GDScript (.gd)
+
 Code follows the [GDScript style guide](https://docs.godotengine.org/en/stable/getting_started/scripting/gdscript/gdscript_styleguide.html) and [GDQuest best practices](https://www.gdquest.com/docs/guidelines/best-practices/godot-gdscript/).
 
 A [delinter shell script](https://github.com/Poobslag/turbofat/blob/master/src/delint.sh) is included in the project. This should be run periodically to catch code which deviates from these guidelines.
 
-## Standard guidelines
+### Standard guidelines
 
-### Code order
+#### Code order
 
 ```
 01. tool
@@ -44,7 +46,7 @@ A [delinter shell script](https://github.com/Poobslag/turbofat/blob/master/src/d
 21. private static methods
 ```
 
-## Project-specific guidelines
+### Project-specific guidelines
 
 Comments and code are wrapped at 120 lines.
 
@@ -78,10 +80,7 @@ class SomeClass:
 class SomeOtherClass:
 ```
 
-
-
-
-### Comments
+#### Comments
 
 All public classes, fields and functions with a non-trivial description should be documented. A 'trivial description' is one which can be discerned from the field's name or context. For example, a `Score.compute_score(level_stats: Dictionary)` would warrant a comment, but a `Score.add_score(score_delta: int)` function would not.
 
@@ -112,7 +111,7 @@ Method and class comments should be written in third person present tense, like 
 
 Some properties are decorated with getters/setters but deliberately avoid assigning the property's value. In those cases, add a comment `# virtual property; value is only exposed through getters/setters` to avoid misleading developers who expect the property to hold a value.
 
-### JSON data
+#### JSON data
 
 When using JSON dictionaries, data should be extracted with `json.get("foo", "default")`, not `json["foo"]` or `json.get("foo")` (unless null is an acceptable value.) Providing a sensible default means players won't get errors if the save format is changed slightly.
 
@@ -126,7 +125,7 @@ func to_json_dict() -> Dictionary:
 
 JSON keys and values should use `snake_case` to separate words. This is for consistency with Python conventions. (GDScript is similar to Python.)
 
-### get_class() and is_class()
+#### get_class() and is_class()
 
 In Godot 3.2.1, get_class() and is_class() do not return the class_name. Inject the following boilerplate as a workaround:
 
@@ -143,7 +142,7 @@ func is_class(name: String) -> bool:
 
 This boilerplate should only be used for classes which are known to require get_class() and is_class() to return class_name, do not apply it globally. Be sure to include the comment so that if #21789 is addressed in a future Godot release, we can find and delete all of the relevant workaround code.
 
-### Appropriate get_node() use
+#### Appropriate get_node() use
 
 Avoid calling `get_node` or using the `$Dollar/Sign/Operator` for the same node repeatedly. Store the node in an onready field to avoid repetition and performance hits.
 
@@ -163,6 +162,38 @@ func _refresh_first_name() -> void:
     if not is_inside_tree():
         return
     label.text = _first_name
+```
+
+## Scene files (.tscn)
+
+Nodes should be UpperCamelCase.
+
+## Shaders (.shader)
+
+Shaders should start with a documentation comment.
+
+```shader
+shader_type canvas_item;
+/**
+ * Paints the opaque parts of the texture with a flat color.
+ */
+```
+
+## Shell scripts (.sh)
+
+Shell scripts should start with a documentation comment. If the shell script accepts parameters, this comment should include some example usage.
+
+```bash
+#!/bin/bash
+################################################################################
+# Analyzes code and assets for stylistic errors, correcting them or printing
+# them to the console
+#
+# Usage:
+#   delint.sh:
+#     Analyze code for stylistic errors, printing them to the console
+#   delint.sh -c, delint.sh --clean:
+#     Correct simple errors which can be automatically corrected
 ```
 
 # Glossary
