@@ -2,9 +2,6 @@ Refactoring week occurs every two months. It's good for code to have time to res
 
 # Refactoring backlog
 
- * Tests can extend `GutTest` instead of specifying a crazy path.
- * Rename, genericize 'Frying Pan Shader'. It's really something like a 'smooth outline shader'
- * Alphabetize items in `pybabel-extract.sh`
  * PuzzleMessages has a `show_buttons` method which appears to never get called. A few other `show_buttons` methods can be removed alongside it.
  * FontFitLabel could be extracted into a scene.
  * Replace OS.get_ticks_msec with Time.get_ticks_msec. (Also other similar calls with Time equivalents)
