@@ -2,10 +2,6 @@ Refactoring week occurs every two months. It's good for code to have time to res
 
 # Refactoring backlog
 
- * PuzzleState.DELAY_SHORT (and others) are only used by tutorials. They should be in a tutorial place.
- * TestLevelTriggerEffects has some redundant `to_json` tests which seem exactly like the `get_config` tests.
- * `start-end-sfx.gd` could extract its sfx nodes into onready fields
- * `$OptionButton` references throughout settings menu could be stored in onready variables.
  * Remove the `top_out_penalty` -- this is no longer referenced. Also remove it from the wiki.
  * Many career scenes such as "CareerRegionSelectMenu" and "CareerMap" are in `src/main/world`, not `src/main/career/ui`
 ----
