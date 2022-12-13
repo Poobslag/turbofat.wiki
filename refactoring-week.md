@@ -2,10 +2,6 @@ Refactoring week occurs every two months. It's good for code to have time to res
 
 # Refactoring backlog
 
- * Remove the `top_out_penalty` -- this is no longer referenced. Also remove it from the wiki.
- * Many career scenes such as "CareerRegionSelectMenu" and "CareerMap" are in `src/main/world`, not `src/main/career/ui`
-----
- * LineClearer and LineFiller both have an internal 'topping out' field. This should probably just be tracked in PuzzleState.
  * Investigate orphaned nodes in Puzzle.tscn. There are about 150 orphaned nodes upon launching the scene. My best guess is that these are from replacing the restaurant environment scene.
  * 'unlock' cheat should also temporarily unlock all regions
  * If we break up Puzzle.tscn and load it last, will it avoid that weird loading hiccup?
