@@ -2,7 +2,6 @@ Refactoring week occurs every two months. It's good for code to have time to res
 
 # Refactoring backlog
 
- * 'unlock' cheat should also temporarily unlock all regions
  * If we break up Puzzle.tscn and load it last, will it avoid that weird loading hiccup?
  * LineClearedPhaseCondition's variable names and conventions are a little out of sync with PiecePlayedPhaseCondition. 'WhichLines' is ambiguous, and the 'init' expression has some unnecessary conditionals.
 ----
