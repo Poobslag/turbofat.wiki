@@ -2,9 +2,6 @@ Refactoring week occurs every two months. It's good for code to have time to res
 
 # Refactoring backlog
 
- * LineClearedPhaseCondition's variable names and conventions are a little out of sync with PiecePlayedPhaseCondition. 'WhichLines' is ambiguous, and the 'init' expression has some unnecessary conditionals.
-----
- * Pickups had some export variables `_piece_manager_path` that started with underscores. Other places probably do, too.
  * Fix code which uses `export(type)` with no separating space.
  * pickups.gd mentions rows that are 'deleted, but not erased'. Is this true? Is it talking about levels with the `float_fall` line clear type? Make these comments about 'deleted, but not erased' more explicit. We use similar logic when writing new critters, and it's important to understand how these mechanics will interact.
  * Lots of places check if "region.length == CareerData.MAX_DISTANCE_TRAVELLED", this could be a utility method
