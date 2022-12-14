@@ -2,9 +2,6 @@ Refactoring week occurs every two months. It's good for code to have time to res
 
 # Refactoring backlog
 
- * Fix code which uses `export(type)` with no separating space.
- * pickups.gd mentions rows that are 'deleted, but not erased'. Is this true? Is it talking about levels with the `float_fall` line clear type? Make these comments about 'deleted, but not erased' more explicit. We use similar logic when writing new critters, and it's important to understand how these mechanics will interact.
- * Lots of places check if "region.length == CareerData.MAX_DISTANCE_TRAVELLED", this could be a utility method
  * `currentlevel.settings.other.tutorial` could use a utility method
  * The '_refresh_xxx_path' methods in different places should work when the path is null; they should unhook listeners and set the reference to null. `Pickups._refresh_piece_manager_path` is a good example.
  * CareerData's 'is_restaurant_decorated' and 'is_sensei_turbo' methods used hardcoded constants, but could instead reference the chapter 1 and chapter 2 locations.
