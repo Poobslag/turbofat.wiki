@@ -2,9 +2,6 @@ Refactoring week occurs every two months. It's good for code to have time to res
 
 # Refactoring backlog
 
- * CareerData's 'is_restaurant_decorated' and 'is_sensei_turbo' methods used hardcoded constants, but could instead reference the chapter 1 and chapter 2 locations.
-----
- * Some triggers use ConfigStringUtils.string_from_ints, but others store the string temporarily. This string_from_ints function will do bad things if it is passed in an ellipsis. We should resolve this so that all triggers do this the same way, possibly by expanding string_from_ints.
  * `timer group` could be a reusable scene; RestaurantView and PuzzleScene can both use it
  * ReleaseToolkit should report problems like using `p1:` for chat instead of `p:`. These are currently trapped by the ChatscriptParser and not passed on.
  * It's easy to make levels with unusual pickups/combos/boxes scoring but forget the 'hide_boxes_rank' options. ReleaseToolkit could check for this. Or, maybe hide_boxes_rank could be calculated automatically?
