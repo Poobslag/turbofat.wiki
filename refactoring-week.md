@@ -2,7 +2,6 @@ Refactoring week occurs every two months. It's good for code to have time to res
 
 # Refactoring backlog
 
- * `timer group` could be a reusable scene; RestaurantView and PuzzleScene can both use it
  * ReleaseToolkit should report problems like using `p1:` for chat instead of `p:`. These are currently trapped by the ChatscriptParser and not passed on.
  * It's easy to make levels with unusual pickups/combos/boxes scoring but forget the 'hide_boxes_rank' options. ReleaseToolkit could check for this. Or, maybe hide_boxes_rank could be calculated automatically?
  * FontFitLabel's `FONT_GAP` is a magic number and varies from font to font. We should either calculate this or make it configurable via an export variable.
