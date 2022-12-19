@@ -3,7 +3,6 @@ Refactoring week occurs every two months. It's good for code to have time to res
 # Refactoring backlog
 
  * FontFitLabel's `FONT_GAP` is a magic number and varies from font to font. We should either calculate this or make it configurable via an export variable.
- * LineInserter uses 'tiles_keys arrays' as a key to its dictionaries, which is very flaky and will break if we do very sensible things like duplicate the arrays before passing them in. We should think of a more resilient approach.
  * Maybe LineFiller should somehow which lines have been erased and just fill those, instead of filling ALL empty lines.
 ----
  * Career Map has some special cases for the progress board not appearing, this could be handled better.
