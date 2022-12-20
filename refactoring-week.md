@@ -4,7 +4,6 @@ Refactoring week occurs every two months. It's good for code to have time to res
 
  * Career Map has some special cases for the progress board not appearing, this could be handled better.
  * Progress board maps have a hardcoded size, because of the path2d scale issue. They should have a better way of scaling the Path2D points.
- * SceneTransition can be a singleton canvas node as described by TheShaggyDev's YouTube Video
  * Consider using 'polyphony audiostream player' from https://godotengine.org/qa/42869/play-multiple-sounds-in-quick-succession
 ----
  * Can we replace the clumsy "tilemap corner cover" approach by just cutting our puzzle tile size in half?
