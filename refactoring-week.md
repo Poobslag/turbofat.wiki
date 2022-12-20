@@ -2,6 +2,4 @@ Refactoring week occurs every two months. It's good for code to have time to res
 
 # Refactoring backlog
 
- * Progress board maps have a hardcoded size, because of the path2d scale issue. They should have a better way of scaling the Path2D points.
-----
  * Can we replace the clumsy "tilemap corner cover" approach by just cutting our puzzle tile size in half?
