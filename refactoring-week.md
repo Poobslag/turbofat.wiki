@@ -2,4 +2,4 @@ Refactoring week occurs every two months. It's good for code to have time to res
 
 # Refactoring backlog
 
- * Can we replace the clumsy "tilemap corner cover" approach by just cutting our puzzle tile size in half?
+ * _The backlog is empty! Hooray!_
