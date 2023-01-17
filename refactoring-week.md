@@ -3,3 +3,4 @@ Refactoring week occurs every two months. It's good for code to have time to res
 # Refactoring backlog
 
  * [Godot #35084](https://github.com/godotengine/godot/issues/35084) was [cherry-picked into Godot 3.3.4](https://github.com/godotengine/godot/pull/52493#issuecomment-929879580) and released in October 2021. We can get rid of our signal reordering delint script, and reorder all of our signals one last time.
+  * FrameOverworldObstacle has a few variants (OverworldObstacle) which reference $Sprite in different ways. These should follow our convention of assigning $Sprite to a field.
