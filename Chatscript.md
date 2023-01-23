@@ -209,3 +209,22 @@ Here is a comprehensive list of boolean conditions supported by the chatscript p
   * **has_phrase** `has_phrase restaurant_name` True if the `restaurant_name` phrase was set to a non-empty value using a `set_phrase` statement.
   * **is_flag** `is_flag sensei_gender female` True if the `sensei_gender` flag was set to `female` using a `set_flag` statement.
   * **level_finished** `level_finished career/one_step_ahead` True if the player has cleared the `career/one_step_ahead` level.
+
+# Filenames
+
+All chatscript files must be kebab case, like `intro-level.chat`.
+
+Chatscript filenames in career mode follow a naming convention, which causes them to play in a specific order.
+
+  * `prologue.chat`: Plays before any other cutscenes or levels
+  * `intro-level.chat`: Plays before the intro level
+  * `intro-level-end.chat`: Plays after the intro level
+  * `010-b.chat`, `100-end.chat`: An interlude which plays before or after a puzzle in career mode. The name has several parts:
+    * `010-...`: Numeric siblings are always played in ascending order (000, 010, 011, 020...). Nodes starting with a number 100 or greater are post-boss cutscenes, and will not play unless the player has cleared the region's boss level.
+    * `...-b-...`: Alphabetic siblings are played in random order (c, a, b...).
+    * `-end...`: The suffix 'end' indicates that the cutscene plays after a puzzle. If the suffix is not present, the cutscene will play before a puzzle.
+  * `boss-level.chat`: Plays before the boss level.
+  * `boss-level-end.chat`: Plays after the boss level.
+  * `epilogue.chat`: Plays after all other cutscenes/levels.
+
+If multiple cutscenes should be played consecutively, the `next_scene` metadata item can queue them up. These scenes follow the convention `<name>.chat`, `<name>-2.chat`, `<name>-3.chat`...
