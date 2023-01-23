@@ -6,3 +6,4 @@ Refactoring week occurs every two months. It's good for code to have time to res
   * FrameOverworldObstacle has a few variants (OverworldObstacle) which reference $Sprite in different ways. These should follow our convention of assigning $Sprite to a field.
   * CareerCutsceneLibrary methods are out of order (public/private)
   * OverworldExit is currently an Area2D with a sprite, and it has some vestigal `_player_overlapping` `player_exiting` fields. It should just be a sprite with an animationplayer. (Make sure not to break Poki Desert's 'face the exit' logic.)
+  * Some places in es.po and en.po still reference `#sensei#`, and probably have a lot of other outdated dialog too. We should prune this.
