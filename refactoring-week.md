@@ -9,3 +9,4 @@ Refactoring week occurs every two months. It's good for code to have time to res
   * Some places in es.po and en.po still reference `#sensei#`, and probably have a lot of other outdated dialog too. We should prune this.
   * ObstacleSpawner is a Node2D but should be a Sprite.
   * Now that ChatUi relies on an OverworldUi instance, the ChatUiDemo got really ugly. Can we refactor this in some way, so that ChatUiDemo doesn't need to explicitly set the ChatUi visible, and doesn't need to have an OverworldUi?
+  * Move generic "crowd sprite" out of poki desert. This includes the scripts, sprites and scenes. The only logic that should really stay in Poki Desert is the logic for facing towards the Poki Desert entrance.
