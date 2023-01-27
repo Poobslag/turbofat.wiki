@@ -8,3 +8,4 @@ Refactoring week occurs every two months. It's good for code to have time to res
   * OverworldExit is currently an Area2D with a sprite, and it has some vestigal `_player_overlapping` `player_exiting` fields. It should just be a sprite with an animationplayer. (Make sure not to break Poki Desert's 'face the exit' logic.)
   * Some places in es.po and en.po still reference `#sensei#`, and probably have a lot of other outdated dialog too. We should prune this.
   * ObstacleSpawner is a Node2D but should be a Sprite.
+  * Now that ChatUi relies on an OverworldUi instance, the ChatUiDemo got really ugly. Can we refactor this in some way, so that ChatUiDemo doesn't need to explicitly set the ChatUi visible, and doesn't need to have an OverworldUi?
