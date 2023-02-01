@@ -12,3 +12,4 @@ Refactoring week occurs every two months. It's good for code to have time to res
   * Move generic "crowd sprite" out of poki desert. This includes the scripts, sprites and scenes. The only logic that should really stay in Poki Desert is the logic for facing towards the Poki Desert entrance.
   * Some scenes like the TurboFatEnvironment scene still have 'player' and 'sensei' spawns; I don't think we need these anymore.
   * The Chatscript wiki page has a list of moods; it should also have a list of locations
+  * A lot of puzzle code like RestaurantView uses the `creature_index: int = -1` convention where a value of -1 means the current customer. This isn't obvious; I thought it might mean a random customer. Add code comments for this.
