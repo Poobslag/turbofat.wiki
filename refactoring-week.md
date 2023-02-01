@@ -16,3 +16,4 @@ Refactoring week occurs every two months. It's good for code to have time to res
   * RestaurantView.scroll_to_new_creature does not need a parameter, nobody uses it.
   * ObstacleSpawner's comment should read 'Spawns the obstacle and removes...', not 'remove'
   * Some places call 'queue.push_back' and others call 'queue.append' -- intuitively I think 'append' makes more sense, since we should only be appending to the end of a queue. Pushing makes more sense for a stack. It avoids accidental calls to 'queue.push_front'.
+  * UndecoratedTurboFatEnvironment and TurboFatEnvironment use two copies of the same spawn points, resulting in bugs such as #1924. They should both share the same spawn points scene.
