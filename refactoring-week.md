@@ -18,3 +18,4 @@ Refactoring week occurs every two months. It's good for code to have time to res
   * Some places call 'queue.push_back' and others call 'queue.append' -- intuitively I think 'append' makes more sense, since we should only be appending to the end of a queue. Pushing makes more sense for a stack. It avoids accidental calls to 'queue.push_front'.
   * UndecoratedTurboFatEnvironment and TurboFatEnvironment use two copies of the same spawn points, resulting in bugs such as [#1924](https://github.com/Poobslag/turbofat/issues/1924). They should both share the same spawn points scene.
   * `fix-creatures-button.gd` (and possibly similar scripts) have some repetitive `output_label.text += "\n"` code. OutputLabel should just have a method to append a new item.
+  * ChatscriptParser refers to 'character_name' instead of 'character_id'
