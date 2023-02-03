@@ -19,3 +19,4 @@ Refactoring week occurs every two months. It's good for code to have time to res
   * UndecoratedTurboFatEnvironment and TurboFatEnvironment use two copies of the same spawn points, resulting in bugs such as [#1924](https://github.com/Poobslag/turbofat/issues/1924). They should both share the same spawn points scene.
   * `fix-creatures-button.gd` (and possibly similar scripts) have some repetitive `output_label.text += "\n"` code. OutputLabel should just have a method to append a new item.
   * ChatscriptParser refers to 'character_name' instead of 'character_id'
+  * localizables-extracted.py has a lot of duplicate entries. Maybe we can prune these to keep the file a little smaller.
