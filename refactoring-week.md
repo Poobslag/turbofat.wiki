@@ -20,3 +20,4 @@ Refactoring week occurs every two months. It's good for code to have time to res
   * `fix-creatures-button.gd` (and possibly similar scripts) have some repetitive `output_label.text += "\n"` code. OutputLabel should just have a method to append a new item.
   * ChatscriptParser refers to 'character_name' instead of 'character_id'
   * localizables-extracted.py has a lot of duplicate entries. Maybe we can prune these to keep the file a little smaller.
+  * `? in range(PuzzleTileMap.ROW_COUNT)` and `? in range(PuzzleTileMap.COL_COUNT)` statements should be consistent with whether they use x/y or row/col. Most places use x/y.
