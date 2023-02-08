@@ -21,3 +21,4 @@ Refactoring week occurs every two months. It's good for code to have time to res
   * ChatscriptParser refers to 'character_name' instead of 'character_id'
   * localizables-extracted.py has a lot of duplicate entries. Maybe we can prune these to keep the file a little smaller.
   * `? in range(PuzzleTileMap.ROW_COUNT)` and `? in range(PuzzleTileMap.COL_COUNT)` statements should be consistent with whether they use x/y or row/col. Most places use x/y.
+  * Instead of SquishFx needing a reference to its parent, it could have a TileMap path. This would also possibly avoid a circular reference.
