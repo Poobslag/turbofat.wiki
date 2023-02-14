@@ -24,3 +24,4 @@ Refactoring week occurs every two months. It's good for code to have time to res
   * Instead of SquishFx needing a reference to its parent, it could have a TileMap path. This would also possibly avoid a circular reference.
   * Are the 'GoopMain' and 'GoopGutter' nodes used anywhere? I couldn't find any references.
   * HoldPieceDisplays should be its own separate `.tscn` file instead of being lumped into `Puzzle.tscn`.
+  * The Utils comment 'the input arrays are not modified, this code is adapted from commons collections' is noisy and unnecessary. Plus, Java Commons Collections has changed so much that the code doesn't resemble our code anymore.
