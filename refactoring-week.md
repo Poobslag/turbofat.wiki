@@ -26,3 +26,4 @@ Refactoring week occurs every two months. It's good for code to have time to res
   * HoldPieceDisplays should be its own separate `.tscn` file instead of being lumped into `Puzzle.tscn`.
   * The Utils comment 'the input arrays are not modified, this code is adapted from commons collections' is noisy and unnecessary. Plus, Java Commons Collections has changed so much that the code doesn't resemble our code anymore.
   * 'fields/variables missing type hint' script in delint.sh should esceape the periods, and should be alphabetized
+  * PuzzleDemo's keys should be sorted in some order
