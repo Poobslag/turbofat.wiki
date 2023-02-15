@@ -27,3 +27,4 @@ Refactoring week occurs every two months. It's good for code to have time to res
   * The Utils comment 'the input arrays are not modified, this code is adapted from commons collections' is noisy and unnecessary. Plus, Java Commons Collections has changed so much that the code doesn't resemble our code anymore.
   * 'fields/variables missing type hint' script in delint.sh should esceape the periods, and should be alphabetized
   * PuzzleDemo's keys should be sorted in some order
+  * 'leaf poof' logic could use a tune-up -- there is an edge case where it will spawn 8 poofs in a 7 veg row, causing two leaves to spawn in the same cell. Additionally, there is an unnecessary amount of logic in the listener method. These improvements could also be applied to the new 'star poof' logic
