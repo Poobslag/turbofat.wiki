@@ -108,7 +108,9 @@ the player with the expectation of them getting 150 lines. That '150 lines' is t
     * **triggers.effect.add_moles:** `count=2`, `dig_duration=5`, `home=surface`, `reward=seed`, `x=0-2,6-8`, `y=0-6`
     * **triggers.effect.add_moles.home:** `any`, `veg`, `box`, `cake`, `surface`, `hole`
     * **triggers.effect.add_moles.reward:** `seed`, `star`
+    * **triggers.effect.add_onion:** `dddennn.`
     * **triggers.effect.advance_moles**
+    * **triggers.effect.advance_onion**
     * **triggers.effect.clear_filled_lines:** `force=true`
     * **triggers.effect.insert_line:** `count=3`, `tiles_key=0`, `tiles_keys=1,2,3`
     * **triggers.effect.remove_carrots:** `2`, `99`
