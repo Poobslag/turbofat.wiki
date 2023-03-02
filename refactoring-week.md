@@ -30,3 +30,4 @@ Refactoring week occurs every two months. It's good for code to have time to res
   * 'leaf poof' logic could use a tune-up -- there is an edge case where it will spawn 8 poofs in a 7 veg row, causing two leaves to spawn in the same cell. Additionally, there is an unnecessary amount of logic in the listener method. These improvements could also be applied to the new 'star poof' logic
   * Tween.interpolate_property() defaults to the node's current property if a value of 'null' is specified. We can use this to eliminate some redundant code.
   * Reorder 'moles/carrots/onions' wherever it makes sense. Alphabetize them. This includes `puzzle.gd` and other places.
+  * Move all 'onion' assets into the critter folder -- some of the sky assets are mixed in with the regular puzzle assets
