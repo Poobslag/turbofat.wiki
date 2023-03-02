@@ -91,7 +91,7 @@ the player with the expectation of them getting 150 lines. That '150 lines' is t
     * **timers.initial_interval:** How long the timer should wait to fire the first time, measured in seconds.
   * **triggers:** Triggers which cause strange things to happen during a level.
     * **triggers.phase:** `piece_written n=1,3,5...`, `timer_0`
-    * **triggers.phase.before_start** Trigger fired before the level even starts.
+    * **triggers.phase.before_start** Fires before the level even starts.
     * **triggers.phase.box_built:** `box_built`, `box_built cake`, `box_built snack`
     * **triggers.phase.combo_ended:** `combo_ended`, `combo_ended combo=5...`
     * **triggers.phase.initial_rotated_<direction>:** `initial_rotated_180`, `initial_rotated_left`, `initial_rotated_right`
@@ -99,7 +99,7 @@ the player with the expectation of them getting 150 lines. That '150 lines' is t
     * **triggers.phase.pickup_collected:** `pickup_collected` `pickup_collected snack` `pickup_collected cake`
     * **triggers.phase.piece_written:** `piece_written combo=0,1,2` `piece_written n=1,3,5...`
     * **triggers.phase.rotated_<direction>:** `rotated_180`, `rotated_left`, `right`
-    * **triggers.phase.start** Trigger fired immediately when the level starts.
+    * **triggers.phase.start** Fires immediately when the level starts.
     * **triggers.phase.timer_<index>:** `timer_0`, `timer_1` ... `timer_9`
     * **triggers.effect:** `rotate_next_pieces`, `insert_line`
     * **triggers.effect.add_carrots:** `count=2`, `duration=8.4`, `size=large`, `smoke=none`, `x=0-2,6-8`
