@@ -32,3 +32,4 @@ Refactoring week occurs every two months. It's good for code to have time to res
   * Reorder 'moles/carrots/onions' wherever it makes sense. Alphabetize them. This includes `puzzle.gd` and other places.
   * Move all 'onion' assets into the critter folder -- some of the sky assets are mixed in with the regular puzzle assets
   * Reorder MusicPlayer fields; 'all_bgms' field is out of order
+  * Onion ghost piece shadow map has copy/paste code and is maybe unnecessary.
