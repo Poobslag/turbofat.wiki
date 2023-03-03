@@ -114,6 +114,7 @@ the player with the expectation of them getting 150 lines. That '150 lines' is t
     * **triggers.effect.clear_filled_lines:** `force=true`
     * **triggers.effect.insert_line:** `count=3`, `tiles_key=0`, `tiles_keys=1,2,3`
     * **triggers.effect.remove_carrots:** `2`, `99`
+    * **triggers.effect.remove_onion**
     * **triggers.effect.rotate_next_pieces:** `cw`, `ccw 0 0`
 ## Ideas
 
