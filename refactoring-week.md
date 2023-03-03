@@ -33,3 +33,4 @@ Refactoring week occurs every two months. It's good for code to have time to res
   * Move all 'onion' assets into the critter folder -- some of the sky assets are mixed in with the regular puzzle assets
   * Reorder MusicPlayer fields; 'all_bgms' field is out of order
   * Onion ghost piece shadow map has copy/paste code and is maybe unnecessary.
+  * The `piece_written` phase condition starts with 0, but the `line_cleared` phase condition starts with 1. We should be consistent.
