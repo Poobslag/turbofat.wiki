@@ -62,6 +62,7 @@ Monthly releases are less frequent and involve some extra steps.
   * Test out the HTML5 release locally; Waterfox works OK (Chrome and FireFox can not run HTML5 games locally.)
   * Perform a 'Weekly Release', as described above.
   * Upload the Windows, Linux, Android and HTML5 releases to itch.io.
+  * Create an itch.io development log.
   * Update the Steam page describing what you did this month
 
 Announce the release on Discord and Twitter.
