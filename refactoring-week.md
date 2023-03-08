@@ -2,9 +2,7 @@ Refactoring week occurs every two months. It's good for code to have time to res
 
 # Refactoring backlog
 
- * ObstacleSpawner's comment should read 'Spawns the obstacle and removes...', not 'remove'
  * HoldPieceDisplays should be its own separate `.tscn` file instead of being lumped into `Puzzle.tscn`.
- * A lot of puzzle code like RestaurantView uses the `creature_index: int = -1` convention where a value of -1 means the current customer. This isn't obvious; I thought it might mean a random customer. Add code comments for this.
  * ChatscriptParser refers to 'character_name' instead of 'character_id'
  * 'fields/variables missing type hint' script in delint.sh should escape the periods, and should be alphabetized
  * Move all 'onion' assets into the critter folder -- some of the sky assets are mixed in with the regular puzzle assets
@@ -14,7 +12,6 @@ Refactoring week occurs every two months. It's good for code to have time to res
  * The Chatscript wiki page has a list of moods; it should also have a list of locations
  * Are the 'GoopMain' and 'GoopGutter' nodes used anywhere? I couldn't find any references.
  * ObstacleSpawner is a Node2D but should be a Sprite.
- * The Utils comment 'the input arrays are not modified, this code is adapted from commons collections' is noisy and unnecessary. Plus, Java Commons Collections has changed so much that the code doesn't resemble our code anymore.
 ----
  * FrameOverworldObstacle has a few variants (OverworldObstacle) which reference $Sprite in different ways. These should follow our convention of assigning $Sprite to a field.
  * `fix-creatures-button.gd` (and possibly similar scripts) have some repetitive `output_label.text += "\n"` code. OutputLabel should just have a method to append a new item.
