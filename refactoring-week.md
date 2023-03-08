@@ -2,19 +2,15 @@ Refactoring week occurs every two months. It's good for code to have time to res
 
 # Refactoring backlog
 
- * Reorder MusicPlayer fields; 'all_bgms' field is out of order
  * Some places call 'queue.push_back' and others call 'queue.append' -- intuitively I think 'append' makes more sense, since we should only be appending to the end of a queue. Pushing makes more sense for a stack. It avoids accidental calls to 'queue.push_front'.
  * ObstacleSpawner's comment should read 'Spawns the obstacle and removes...', not 'remove'
  * HoldPieceDisplays should be its own separate `.tscn` file instead of being lumped into `Puzzle.tscn`.
  * A lot of puzzle code like RestaurantView uses the `creature_index: int = -1` convention where a value of -1 means the current customer. This isn't obvious; I thought it might mean a random customer. Add code comments for this.
- * CareerCutsceneLibrary methods are out of order (public/private)
  * ChatscriptParser refers to 'character_name' instead of 'character_id'
- * PuzzleDemo's keys should be sorted in some order
  * 'fields/variables missing type hint' script in delint.sh should escape the periods, and should be alphabetized
  * Move all 'onion' assets into the critter folder -- some of the sky assets are mixed in with the regular puzzle assets
  * RestaurantView.scroll_to_new_creature does not need a parameter, nobody uses it.
  * Some scenes like the TurboFatEnvironment scene still have 'player' and 'sensei' spawns; I don't think we need these anymore.
- * Reorder 'moles/carrots/onions' wherever it makes sense. Alphabetize them. This includes `puzzle.gd` and other places.
  * Tween.interpolate_property() defaults to the node's current property if a value of 'null' is specified. We can use this to eliminate some redundant code.
  * The Chatscript wiki page has a list of moods; it should also have a list of locations
  * Are the 'GoopMain' and 'GoopGutter' nodes used anywhere? I couldn't find any references.
