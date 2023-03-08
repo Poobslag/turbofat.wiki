@@ -2,7 +2,6 @@ Refactoring week occurs every two months. It's good for code to have time to res
 
 # Refactoring backlog
 
- * `? in range(PuzzleTileMap.ROW_COUNT)` and `? in range(PuzzleTileMap.COL_COUNT)` statements should be consistent with whether they use x/y or row/col. Most places use x/y.
  * Reorder MusicPlayer fields; 'all_bgms' field is out of order
  * Some places call 'queue.push_back' and others call 'queue.append' -- intuitively I think 'append' makes more sense, since we should only be appending to the end of a queue. Pushing makes more sense for a stack. It avoids accidental calls to 'queue.push_front'.
  * ObstacleSpawner's comment should read 'Spawns the obstacle and removes...', not 'remove'
