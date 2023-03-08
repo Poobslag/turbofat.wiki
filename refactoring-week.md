@@ -2,7 +2,6 @@ Refactoring week occurs every two months. It's good for code to have time to res
 
 # Refactoring backlog
 
- * Some places call 'queue.push_back' and others call 'queue.append' -- intuitively I think 'append' makes more sense, since we should only be appending to the end of a queue. Pushing makes more sense for a stack. It avoids accidental calls to 'queue.push_front'.
  * ObstacleSpawner's comment should read 'Spawns the obstacle and removes...', not 'remove'
  * HoldPieceDisplays should be its own separate `.tscn` file instead of being lumped into `Puzzle.tscn`.
  * A lot of puzzle code like RestaurantView uses the `creature_index: int = -1` convention where a value of -1 means the current customer. This isn't obvious; I thought it might mean a random customer. Add code comments for this.
