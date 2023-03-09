@@ -20,7 +20,6 @@ Refactoring week occurs every two months. It's good for code to have time to res
  * 'leaf poof' logic could use a tune-up -- there is an edge case where it will spawn 8 poofs in a 7 veg row, causing two leaves to spawn in the same cell. Additionally, there is an unnecessary amount of logic in the listener method. These improvements could also be applied to the new 'star poof' logic
  * UndecoratedTurboFatEnvironment and TurboFatEnvironment use two copies of the same spawn points, resulting in bugs such as [#1924](https://github.com/Poobslag/turbofat/issues/1924). They should both share the same spawn points scene.
 ----
- * [Godot #35084](https://github.com/godotengine/godot/issues/35084) was [cherry-picked into Godot 3.3.4](https://github.com/godotengine/godot/pull/52493#issuecomment-929879580) and released in October 2021. We can get rid of our signal reordering delint script, and reorder all of our signals one last time.
  * Onion ghost piece shadow map has copy/paste code and is maybe unnecessary.
 ----
  * The `piece_written` phase condition starts with 0, but the `line_cleared` phase condition starts with 1. We should be consistent.
