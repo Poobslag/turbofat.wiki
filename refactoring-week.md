@@ -2,7 +2,6 @@ Refactoring week occurs every two months. It's good for code to have time to res
 
 # Refactoring backlog
 
- * 'fields/variables missing type hint' script in delint.sh should escape the periods, and should be alphabetized
  * RestaurantView.scroll_to_new_creature does not need a parameter, nobody uses it.
  * Some scenes like the TurboFatEnvironment scene still have 'player' and 'sensei' spawns; I don't think we need these anymore.
  * Tween.interpolate_property() defaults to the node's current property if a value of 'null' is specified. We can use this to eliminate some redundant code.
