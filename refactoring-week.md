@@ -2,8 +2,6 @@ Refactoring week occurs every two months. It's good for code to have time to res
 
 # Refactoring backlog
 
- * The Chatscript wiki page has a list of moods; it should also have a list of locations
-----
  * FrameOverworldObstacle has a few variants (OverworldObstacle) which reference $Sprite in different ways. These should follow our convention of assigning $Sprite to a field.
  * `fix-creatures-button.gd` (and possibly similar scripts) have some repetitive `output_label.text += "\n"` code. OutputLabel should just have a method to append a new item.
  * Instead of SquishFx needing a reference to its parent, it could have a TileMap path. This would also possibly avoid a circular reference.
