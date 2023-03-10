@@ -2,9 +2,7 @@ Refactoring week occurs every two months. It's good for code to have time to res
 
 # Refactoring backlog
 
- * ChatscriptParser refers to 'character_name' instead of 'character_id'
  * 'fields/variables missing type hint' script in delint.sh should escape the periods, and should be alphabetized
- * Move all 'onion' assets into the critter folder -- some of the sky assets are mixed in with the regular puzzle assets
  * RestaurantView.scroll_to_new_creature does not need a parameter, nobody uses it.
  * Some scenes like the TurboFatEnvironment scene still have 'player' and 'sensei' spawns; I don't think we need these anymore.
  * Tween.interpolate_property() defaults to the node's current property if a value of 'null' is specified. We can use this to eliminate some redundant code.
