@@ -21,7 +21,7 @@ This section is optional, and defines the chatscript format version and any othe
 outdoors
 ```
 
-This section is optional and defines the location for a cutscene. It's unnecessary for non-cutscene conversations.
+This section defines the location for a cutscene. See the full list of locations in the table below.
 
 # Characters
 
