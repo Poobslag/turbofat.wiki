@@ -116,3 +116,14 @@ No additional diagnostic information is available.
 Uninstall OpenJDK 11 and Android Studio (if it is installed). Delete all files from `%USER_HOME%\appdata\Local\Android\Sdk`. Repeat the installation instructions listed above.
 
 This removes older versions of Android SDK packages. The apksigner can fail if you have older build-tools versions installed.
+
+#### class_name not recognized throughout the project
+
+Every three years or so, Godot throws a massive temper tantrum and ignores all `class_name` declarations in the project, even when opening older tagged versions of the project. See #1989
+
+I'm unsure how I fixed this, but I tried the following steps:
+  * Purge the `/project/.import` folder and re-open the project
+  * Disabled and re-enabled the Gut plugin
+  * Opened a problematic `.gd` file, change its class name, save, and change its class name, and save again. Repeat 5-10 times for other .gd files as well
+
+Eventually Godot just snapped out of it. Good luck!
