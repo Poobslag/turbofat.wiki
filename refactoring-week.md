@@ -2,7 +2,6 @@ Refactoring week occurs every two months. It's good for code to have time to res
 
 # Refactoring backlog
 
- * 'leaf poof' logic could use a tune-up -- there is an edge case where it will spawn 8 poofs in a 7 veg row, causing two leaves to spawn in the same cell. Additionally, there is an unnecessary amount of logic in the listener method. These improvements could also be applied to the new 'star poof' logic
  * UndecoratedTurboFatEnvironment and TurboFatEnvironment use two copies of the same spawn points, resulting in bugs such as [#1924](https://github.com/Poobslag/turbofat/issues/1924). They should both share the same spawn points scene.
 ----
  * Onion ghost piece shadow map has copy/paste code and is maybe unnecessary.
