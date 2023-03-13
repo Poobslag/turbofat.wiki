@@ -2,8 +2,6 @@ Refactoring week occurs every two months. It's good for code to have time to res
 
 # Refactoring backlog
 
- * FrameOverworldObstacle has a few variants (OverworldObstacle) which reference $Sprite in different ways. These should follow our convention of assigning $Sprite to a field.
- * `fix-creatures-button.gd` (and possibly similar scripts) have some repetitive `output_label.text += "\n"` code. OutputLabel should just have a method to append a new item.
  * Instead of SquishFx needing a reference to its parent, it could have a TileMap path. This would also possibly avoid a circular reference.
  * OverworldExit is currently an Area2D with a sprite, and it has some vestigal `_player_overlapping` `player_exiting` fields. It should just be a sprite with an animationplayer. (Make sure not to break Poki Desert's 'face the exit' logic.)
  * Some places in es.po and en.po still reference `#sensei#`, and probably have a lot of other outdated dialog too. We should prune this. And, localizables-extracted.py has a lot of duplicate entries. Maybe we can prune these to keep the file a little smaller.
