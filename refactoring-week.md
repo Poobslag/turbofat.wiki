@@ -2,8 +2,6 @@ Refactoring week occurs every two months. It's good for code to have time to res
 
 # Refactoring backlog
 
- * Instead of SquishFx needing a reference to its parent, it could have a TileMap path. This would also possibly avoid a circular reference.
- * OverworldExit is currently an Area2D with a sprite, and it has some vestigal `_player_overlapping` `player_exiting` fields. It should just be a sprite with an animationplayer. (Make sure not to break Poki Desert's 'face the exit' logic.)
  * Some places in es.po and en.po still reference `#sensei#`, and probably have a lot of other outdated dialog too. We should prune this. And, localizables-extracted.py has a lot of duplicate entries. Maybe we can prune these to keep the file a little smaller.
  * 'leaf poof' logic could use a tune-up -- there is an edge case where it will spawn 8 poofs in a 7 veg row, causing two leaves to spawn in the same cell. Additionally, there is an unnecessary amount of logic in the listener method. These improvements could also be applied to the new 'star poof' logic
  * UndecoratedTurboFatEnvironment and TurboFatEnvironment use two copies of the same spawn points, resulting in bugs such as [#1924](https://github.com/Poobslag/turbofat/issues/1924). They should both share the same spawn points scene.
