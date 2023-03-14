@@ -2,7 +2,4 @@ Refactoring week occurs every two months. It's good for code to have time to res
 
 # Refactoring backlog
 
- * Now that ChatUi relies on an OverworldUi instance, the ChatUiDemo got really ugly. Can we refactor this in some way, so that ChatUiDemo doesn't need to explicitly set the ChatUi visible, and doesn't need to have an OverworldUi?
-----
- * Move generic "crowd sprite" out of poki desert. This includes the scripts, sprites and scenes. The only logic that should really stay in Poki Desert is the logic for facing towards the Poki Desert entrance.
- * HoldPieceDisplays should be its own separate `.tscn` file instead of being lumped into `Puzzle.tscn`.
+  * _The backlog is empty! Hooray!_
