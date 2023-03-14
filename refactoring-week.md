@@ -2,8 +2,6 @@ Refactoring week occurs every two months. It's good for code to have time to res
 
 # Refactoring backlog
 
- * UndecoratedTurboFatEnvironment and TurboFatEnvironment use two copies of the same spawn points, resulting in bugs such as [#1924](https://github.com/Poobslag/turbofat/issues/1924). They should both share the same spawn points scene.
-----
  * Onion ghost piece shadow map has copy/paste code and is maybe unnecessary.
 ----
  * The `piece_written` phase condition starts with 0, but the `line_cleared` phase condition starts with 1. We should be consistent.
