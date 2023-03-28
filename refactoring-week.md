@@ -2,4 +2,4 @@ Refactoring week occurs every two months. It's good for code to have time to res
 
 # Refactoring backlog
 
-  * _The backlog is empty! Hooray!_
+  * ProgressBoardSpots calls `remove_child()` without calling `queue_free()` which probably causes some orphans. We should check other `remove_child()` calls in other scripts as well.
