@@ -119,16 +119,8 @@ the player with the expectation of them getting 150 lines. That '150 lines' is t
 ## Ideas
 
   * **blocks_start:** `preset`
-  * **blocks_during:** Blocks/boxes which appear or disappear while the game is going on. ...stuff which fills empty rows from the top, or from the bottom. `fill_columns_sss000sss`, `fill_columns_000sss000`, `dig_rows 8`, `clear_on_combo_break`
-  * **combo_break:** `snack_row`, `cake_row`, `seconds 60`
   * **lose_condition:** `block_grade 50`, `combo_grade 70`, `speed_grade 80`
   * **next_queue:** Behavior of the next queue. `untrust 10`, `untrust 50`, `double_l`, `nice_pair 80`
-  * **other:** `combo_start 10`, `blocks_visible_after_making_box`
   * **piece_types:**
-    * Other quadrominos, `piece_i`, `piece_s`, `piece_z`
     * Vegetable pieces, `veg_j`, `veg_o`, `veg_p`
-    * Tiny pieces, `tri_i`, `tri_l`, `di_i`
-  * **rank:**
-    * **free_lines**: How many line clears are already set up on the board.
-  * **score:** `cake_jlo 50`
-
+    * Trominos, `c`, `_`
