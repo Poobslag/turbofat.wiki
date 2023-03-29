@@ -3,3 +3,4 @@ Refactoring week occurs every two months. It's good for code to have time to res
 # Refactoring backlog
 
   * ProgressBoardSpots calls `remove_child()` without calling `queue_free()` which probably causes some orphans. We should check other `remove_child()` calls in other scripts as well.
+  * Order methods in `moles.gd`; `add_moles()` appears after other private methods like `_refresh_playfield_path`
