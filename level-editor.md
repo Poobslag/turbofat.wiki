@@ -123,4 +123,4 @@ the player with the expectation of them getting 150 lines. That '150 lines' is t
   * **next_queue:** Behavior of the next queue. `untrust 10`, `untrust 50`, `double_l`, `nice_pair 80`
   * **piece_types:**
     * Vegetable pieces, `veg_j`, `veg_o`, `veg_p`
-    * Trominos, `c`, `_`
+    * Trominos, `c`, `k`
