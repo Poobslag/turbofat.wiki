@@ -8,3 +8,4 @@ Refactoring week occurs every two months. It's good for code to have time to res
   * `sharks.gd` and `moles.gd` have a lot of copy/paste code for managing a list of critters by cell, detecting which cells are empty/full/have a floor/etc. Also, they will overlap each other. There should instead be some sort of a `critter-manager.gd` or something similar which keeps track of critters per cell, and provides these kinds of utility methods.
   * `PieceType._to_string()` method is out of order; check other `_to_string()` methods as well. They should be sorted with methods like `_ready()`
   * `Foods.FOOD_TYPES_BY_BOX_TYPES` should be `..._BY_BOX_TYPE`, singular. There are a few other similar constants in this class, and possibly elsewhere. It should only be plural if it returns an array.
+  * The `Dropper.soft_dropped` signal doesn't include a piece, but `PieceManager._on_Dropper_soft_dropper` assumes it does. We should bring these in sync.
