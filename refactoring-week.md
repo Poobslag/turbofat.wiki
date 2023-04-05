@@ -9,3 +9,4 @@ Refactoring week occurs every two months. It's good for code to have time to res
   * `PieceType._to_string()` method is out of order; check other `_to_string()` methods as well. They should be sorted with methods like `_ready()`
   * `Foods.FOOD_TYPES_BY_BOX_TYPES` should be `..._BY_BOX_TYPE`, singular. There are a few other similar constants in this class, and possibly elsewhere. It should only be plural if it returns an array.
   * The `Dropper.soft_dropped` signal doesn't include a piece, but `PieceManager._on_Dropper_soft_dropper` assumes it does. We should bring these in sync.
+  * Initial hard drop/soft drop DAS doesn't appear to emit rocket drop/squish move signals reliably. This was most notable in 6a008bad before the 'only emit squish signals if necessary' bug fix -- these squish signals weren't being emitted by initial DAS. This doesn't appear to cause any bugs that I can tell, but it's still surprising/confusing behavior.
