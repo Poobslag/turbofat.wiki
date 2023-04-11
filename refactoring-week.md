@@ -13,3 +13,4 @@ Refactoring week occurs every two months. It's good for code to have time to res
   * StateMachine has a comment `Called once when the state is first entered` which is unnecessarily specific and verbose. It should just read `Called when the state is entered`. Additionally, the parameter names are incorrect.
   * ComboBurst _calculate_colors() should have another line of whitespace preceding it.
   * Some of our comments reference 'tile map' or 'tile set' but I'd rather refer to it as one word. The godot documentation is inconsistent, but it usually refers to it as 'tilemap' or 'TileMap' and rarely as 'tile map'.
+  * Our code has some references to Godot #30668, which was fixed a few years ago. We might not need this workaround anymore.
