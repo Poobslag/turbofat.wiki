@@ -11,3 +11,4 @@ Refactoring week occurs every two months. It's good for code to have time to res
   * The `Dropper.soft_dropped` signal doesn't include a piece, but `PieceManager._on_Dropper_soft_dropper` assumes it does. We should bring these in sync.
   * Initial hard drop/soft drop DAS doesn't appear to emit rocket drop/squish move signals reliably. This was most notable in 6a008bad before the 'only emit squish signals if necessary' bug fix -- these squish signals weren't being emitted by initial DAS. This doesn't appear to cause any bugs that I can tell, but it's still surprising/confusing behavior.
   * StateMachine has a comment `Called once when the state is first entered` which is unnecessarily specific and verbose. It should just read `Called when the state is entered`. Additionally, the parameter names are incorrect.
+  * ComboBurst _calculate_colors() should have another line of whitespace preceding it.
