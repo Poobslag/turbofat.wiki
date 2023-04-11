@@ -14,3 +14,4 @@ Refactoring week occurs every two months. It's good for code to have time to res
   * ComboBurst _calculate_colors() should have another line of whitespace preceding it.
   * Some of our comments reference 'tile map' or 'tile set' but I'd rather refer to it as one word. The godot documentation is inconsistent, but it usually refers to it as 'tilemap' or 'TileMap' and rarely as 'tile map'.
   * Our code has some references to Godot #30668, which was fixed a few years ago. We might not need this workaround anymore.
+  * Replace `randf() >` with `randf() <`. It's moot for the `0.5` case, but for numbers like `< 0.85` less-than is better. It corresponds to an 85% chance, which is what people would probably expect.
