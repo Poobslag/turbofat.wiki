@@ -17,3 +17,4 @@ Refactoring week occurs every two months. It's good for code to have time to res
   * Replace `randf() >` with `randf() <`. It's moot for the `0.5` case, but for numbers like `< 0.85` less-than is better. It corresponds to an 85% chance, which is what people would probably expect.
   * `mole.gd` `_state_nodes_by_enum` field is sorted wrong
   * `Shark.eat()` is messy; it has about four other prerequisite methods. Some must be called beforehand, and some must be called afterwards. Some consistency would be nice here.
+  * PuzzleTileMap has some weird defaults; it has a z_index of 1 and a scale of 0.5. These are only needed within Puzzle but not in a lot of other places (next piece queue, sharks, etc)
