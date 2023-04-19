@@ -18,3 +18,4 @@ Refactoring week occurs every two months. It's good for code to have time to res
   * `mole.gd` `_state_nodes_by_enum` field is sorted wrong
   * `Shark.eat()` is messy; it has about four other prerequisite methods. Some must be called beforehand, and some must be called afterwards. Some consistency would be nice here.
   * PuzzleTileMap has some weird defaults; it has a z_index of 1 and a scale of 0.5. These are only needed within Puzzle but not in a lot of other places (next piece queue, sharks, etc)
+  * `sharks.gd` is awfully big. Maybe we can split off some other functionality or helper classes?
