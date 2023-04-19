@@ -111,14 +111,14 @@ Method and class comments should be written in third person present tense, like 
 
 Some properties are decorated with getters/setters but deliberately avoid assigning the property's value. In those cases, add a comment `# virtual property; value is only exposed through getters/setters` to avoid misleading developers who expect the property to hold a value.
 
-Dictionaries should have their keys and values documented, including their types. GDScript does not support statically typed dictionaries, so this is our replacement for it.
+Dictionary fields should have their keys and values documented, including their types. GDScript does not support statically typed dictionaries, so this is our replacement for it.
 ```
 ## key: (int) an enum from Creatures.Mood
 ## value: (Array, String) string chat prefixes (emoticons)
 var _prefixes_by_mood := {}
 ```
 
-Arrays should have their values documented, including their types.
+Array fields should have their values documented, including their types.
 ```
 ## List of string keys corresponding to branches off of this chat event.
 var links: Array
