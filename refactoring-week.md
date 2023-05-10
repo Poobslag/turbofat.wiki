@@ -21,3 +21,4 @@ Refactoring week occurs every two months. It's good for code to have time to res
   * `sharks.gd` is awfully big. Maybe we can split off some other functionality or helper classes?
   * "MusicPlayer" should call them "songs" not "players"; players is a pretty overused word in the context of a game
   * "XxxxTween" nodes could be renamed to be more intuitive, maybe something like "XxxxTweenManager"
+  * Different parts of code handle the minimum volume check differently; `carrots.gd` checks if it's within 0.01 of the minimum volume, but `music-player.gd` does an `==` between two floats. These should be the same.
