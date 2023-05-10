@@ -20,3 +20,4 @@ Refactoring week occurs every two months. It's good for code to have time to res
   * PuzzleTileMap has some weird defaults; it has a z_index of 1 and a scale of 0.5. These are only needed within Puzzle but not in a lot of other places (next piece queue, sharks, etc)
   * `sharks.gd` is awfully big. Maybe we can split off some other functionality or helper classes?
   * "MusicPlayer" should call them "songs" not "players"; players is a pretty overused word in the context of a game
+  * "XxxxTween" nodes could be renamed to be more intuitive, maybe something like "XxxxTweenManager"
