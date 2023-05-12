@@ -24,3 +24,4 @@ Refactoring week occurs every two months. It's good for code to have time to res
   * Different parts of code handle the minimum volume check differently; `carrots.gd` checks if it's within 0.01 of the minimum volume, but `music-player.gd` does an `==` between two floats. These should be the same, presumably using `is_equal_approx()`
   * Reorder `MusicPlayerDemo` demo keys -- the match statement lists "C, =, N, U, T..." It is not alphabetical and is almost a very bad word
   * RestaurantView's 'swoop bubbles onscreen one at a time' animation can be rewritten using the new tween logic, it does not need an AnimationPlayer
+  * BoxLevelChunkControl (and presumably other similar controls) reference `$"../../Buttons/RotateButton"` which is gross. They could maybe get these nodes with node groups or something else.
