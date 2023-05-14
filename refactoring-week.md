@@ -34,3 +34,4 @@ Refactoring week occurs every two months. It's good for code to have time to res
   * "coordintaes" is misspelled.
   * `FoodItems._on_Playfield_food_spawned()` has a missing parameter.
   * `ui_pressed_dir()` returns a Vector2, but `ui_released_dir()` returns a bool. These should be symmetrical.
+  * Resolve "Blend File Format" warning introduced in Godot 4
