@@ -37,3 +37,4 @@ Refactoring week occurs every two months. It's good for code to have time to res
   * Resolve "Blend File Format" warning introduced in Godot 4
   * Instead of having a bunch of themes for each font size, we can have one theme; font size and underlinedness can be set on each label. (Is that better?)
   * A few gdscript files used `#` instead of `##`; we can catch a lot of this with a simple regex for `^# `
+  * Remove 'Array of...' from comments. The type tells you its an array, this is almost always redundant.
