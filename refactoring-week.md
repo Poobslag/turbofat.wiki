@@ -35,3 +35,4 @@ Refactoring week occurs every two months. It's good for code to have time to res
   * `FoodItems._on_Playfield_food_spawned()` has a missing parameter.
   * `ui_pressed_dir()` returns a Vector2, but `ui_released_dir()` returns a bool. These should be symmetrical.
   * Resolve "Blend File Format" warning introduced in Godot 4
+  * Instead of having a bunch of themes for each font size, we can have one theme; font size and underlinedness can be set on each label. (Is that better?)
