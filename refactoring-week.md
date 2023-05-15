@@ -25,7 +25,7 @@ Refactoring week occurs every two months. It's good for code to have time to res
   * Reorder `MusicPlayerDemo` demo keys -- the match statement lists "C, =, N, U, T..." It is not alphabetical and is almost a very bad word
   * RestaurantView's 'swoop bubbles onscreen one at a time' animation can be rewritten using the new tween logic, it does not need an AnimationPlayer
   * BoxLevelChunkControl (and presumably other similar controls) reference `$"../../Buttons/RotateButton"` which is gross. They could maybe get these nodes with node groups or something else.
-  * "States" enums should be singular, "State".
+  * "States" and "TileTypes" enums should be singular, "State", "TileType".
   * Remove redundant GraphicsSettings.set_feeding_animation() method
   * Our Godot 4 upgrade introduced some weird PuzzleState 'tutorial_section_finish_emitted' signals and methods; this might not be a naming antipattern as much as a behavior antipattern
   * During our Godot 4 upgrade, our `RegionSelectButton.grab_focus()` method was renamed to avoid overriding, but a different design might be better
