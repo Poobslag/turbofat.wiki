@@ -40,3 +40,4 @@ Refactoring week occurs every two months. It's good for code to have time to res
   * Remove 'Array of...' from comments. The type tells you its an array, this is almost always redundant.
   * Change 'the minimum amount...', 'a pair of' in comments to 'minimum amount', 'pair of'
   * `OutdoorShadows` is defined in `environment-shadows.gd`, these names should align
+  * PlayfieldFx has a few places that call `light_map` and `glow_map` with the same call. In some places we loop over them, and I think that's clever and we should do it more times
