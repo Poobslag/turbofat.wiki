@@ -54,6 +54,8 @@ Constants and export variables are public (not prefixed with an underscore.)
 
 Setters follow the convention `func set_foo(new_foo: Type) -> void`.
 
+Initializers follow the convention`func _init(init_foo: Type) -> void`.
+
 Packed scenes follow the convention `export (PackedScene) var FooScene`, using upper-case and the suffix of 'Scene'.
 
 Node groups are pluralized with snake case, such as `chat_choices` or `level_select_buttons`.
