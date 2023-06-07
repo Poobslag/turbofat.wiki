@@ -42,4 +42,4 @@ Refactoring week occurs every two months. It's good for code to have time to res
   * `OutdoorShadows` is defined in `environment-shadows.gd`, these names should align
   * PlayfieldFx has a few places that call `light_map` and `glow_map` with the same call. In some places we loop over them, and I think that's clever and we should do it more times
   * Avoid `Callable(self, "_foo")`, use `_foo` instead. It's much shorter.
-  * ProgressBoardDemo's `-/=` keys don't work
+  * ProgressBoardDemo's `-/=` keys don't work after advancing
