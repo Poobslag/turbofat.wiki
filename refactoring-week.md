@@ -44,3 +44,4 @@ Refactoring week occurs every two months. It's good for code to have time to res
   * Avoid `Callable(self, "_foo")`, use `_foo` instead. It's much shorter.
   * ProgressBoardDemo's `-/=` keys don't work after advancing
   * Why doesn't ChatFrame use the NametagPanel scene?
+  * Some scripts like `body.gd` have `@tool` below `class_name` in violation with our guidelines
