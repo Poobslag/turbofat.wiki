@@ -46,3 +46,4 @@ Refactoring week occurs every two months. It's good for code to have time to res
   * Why doesn't ChatFrame use the NametagPanel scene?
   * Some scripts like `body.gd` have `@tool` below `class_name` in violation with our guidelines
   * Creature throws errors when tool scripts are on, it would be nice if it was silent
+  * `tweak-allele-row.gd` could store `$Edit` in a field
