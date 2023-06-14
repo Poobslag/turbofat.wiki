@@ -47,3 +47,5 @@ Refactoring week occurs every two months. It's good for code to have time to res
   * Some scripts like `body.gd` have `@tool` below `class_name` in violation with our guidelines
   * Creature throws errors when tool scripts are on, it would be nice if it was silent
   * `tweak-allele-row.gd` could store `$Edit` in a field
+  * Money font 'outline of 3, etc' stuff used to be centralized in money-font.tres. Find a way to centralize this again so we don't repeat it everywhere
+  * Avoid `@warning_ignore("native_method_override")`
