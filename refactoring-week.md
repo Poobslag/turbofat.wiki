@@ -53,3 +53,4 @@ Refactoring week occurs every two months. It's good for code to have time to res
   * Remove unused `OnionSfx._crickets` field
   * `environment-shadows.gd` should use an onready variable for its `$ObstacleMapShadows` node. (This was removed on 20230616 because it was unused)
   * `NightPlayfieldTileMap._reset()` is out of order
+  * `puzzle-frying-pans-ui.gd` extends `frying-pans-ui.gd` using the script name instead of a class name
