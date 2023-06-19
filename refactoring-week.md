@@ -52,3 +52,4 @@ Refactoring week occurs every two months. It's good for code to have time to res
   * Carrot smoke's angular_velocity only ranges from 0-360 because of limitations in Godot 3, but now we can make it go in both directions if it looks better. This also applies to all other angular_velocity particles
   * Remove unused `OnionSfx._crickets` field
   * `environment-shadows.gd` should use an onready variable for its `$ObstacleMapShadows` node. (This was removed on 20230616 because it was unused)
+  * `NightPlayfieldTileMap._reset()` is out of order
