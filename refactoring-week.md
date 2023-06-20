@@ -54,3 +54,4 @@ Refactoring week occurs every two months. It's good for code to have time to res
   * `environment-shadows.gd` should use an onready variable for its `$ObstacleMapShadows` node. (This was removed on 20230616 because it was unused)
   * `NightPlayfieldTileMap._reset()` is out of order
   * `puzzle-frying-pans-ui.gd` extends `frying-pans-ui.gd` using the script name instead of a class name
+  * In RestaurantView, the chef nametag and customer nametag have subtly different layouts -- the chef's nametag grows downward, but the customer nametag grows upward. They should be the same.
