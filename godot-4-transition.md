@@ -8,7 +8,7 @@ Until [Godot proposal #7133](https://github.com/godotengine/godot-proposals/issu
 
 # Partially migrated code
 
-The partially implemented Godot 4.0 code remains available on the [https://github.com/Poobslag/turbofat/tree/godot-4](godot-4 branch). The accompanying [todo.txt file](https://github.com/Poobslag/turbofat/blob/godot-4/todo.txt) enumerates the remaining work to complete the migration:
+The partially implemented Godot 4.0 code remains available on the [godot-4 branch](https://github.com/Poobslag/turbofat/tree/godot-4). The accompanying [todo.txt file](https://github.com/Poobslag/turbofat/blob/godot-4/todo.txt) enumerates the remaining work to complete the migration:
 
   * Game should run
     * tilemap updates
