@@ -15,6 +15,7 @@ Welcome to the turbofat wiki!
 
   * [3D model details](https://github.com/Poobslag/turbofat/wiki/3d-model-details)
   * [Chatscript](https://github.com/Poobslag/turbofat/wiki/chatscript)
+  * [Godot 4 Transition](https://github.com/Poobslag/turbofat/wiki/godot-4-transition)
   * [Guidelines](https://github.com/Poobslag/turbofat/wiki/guidelines)
   * [Localization](https://github.com/Poobslag/turbofat/wiki/localization)
   * [Refactoring Week](https://github.com/Poobslag/turbofat/wiki/refactoring-week)
