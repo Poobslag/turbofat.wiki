@@ -66,6 +66,10 @@ Monthly releases are less frequent and involve some extra steps.
   * Upload the Windows, Linux, Android and HTML5 releases to itch.io.
   * Create an itch.io development log.
   * Update the Steam page describing what you did this month
+    * Steamworks -> Community & Moderation -> Post/Manage Events & Announcements
+    * Create a 'news' item
+    * Create an 800x450 image
+    * Publish
 
 Announce the release on Discord and Twitter.
 
