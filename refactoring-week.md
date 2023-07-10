@@ -56,3 +56,4 @@ Refactoring week occurs every two months. It's good for code to have time to res
   * `puzzle-frying-pans-ui.gd` extends `frying-pans-ui.gd` using the script name instead of a class name
   * In RestaurantView, the chef nametag and customer nametag have subtly different layouts -- the chef's nametag grows downward, but the customer nametag grows upward. They should be the same.
   * SplashScreen (or at least BadSaveDataControl) should have a corresponding demo. It would be nice to be able to test the failed backup message without needing to break our save data.
+  * Rename `playfield-fx.gd`'s `_color_tile_indexes` to something like `_light_map_tiles_by_color`... something with a `_by_` in it
