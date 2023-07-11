@@ -8,7 +8,7 @@ Until [Godot proposal #7133](https://github.com/godotengine/godot-proposals/issu
 
 # Partially migrated code
 
-The partially implemented Godot 4.0 code remains available on the [godot-4 branch](https://github.com/Poobslag/turbofat/tree/godot-4). The accompanying [todo.txt file](https://github.com/Poobslag/turbofat/blob/godot-4/todo.txt) enumerates the remaining work to complete the migration:
+The partially implemented Godot 4.0 code remains available on the [godot-4](https://github.com/Poobslag/turbofat/tree/godot-4) and [godot-4-unsquished](https://github.com/Poobslag/turbofat/tree/godot-4-unsquished) branches. The accompanying [todo.txt file](https://github.com/Poobslag/turbofat/blob/godot-4/todo.txt) enumerates the remaining work to complete the migration:
 
   * Game should run
     * tilemap updates
@@ -46,3 +46,16 @@ The following issues were scheduled as a part of the Godot 4.0 migration, and ha
   * [Leverage Godot 4.0 TileMap layers](https://github.com/Poobslag/turbofat/issues/1948) #1948
   * [Leverage Godot 4.0 terrain sets for overworld autotiling](https://github.com/Poobslag/turbofat/issues/1949) #1949 
   * [Leverage Godot 4.0 "random grass" TileMap stuff](https://github.com/Poobslag/turbofat/issues/1950) #1950 
+
+# Godot 4.0 refactoring list
+
+  * Carrot smoke's angular_velocity only ranges from 0-360 because of limitations in Godot 3, but now we can make it go in both directions if it looks better. This also applies to all other angular_velocity particles
+  * Resolve "Blend File Format" warning introduced in Godot 4
+  * Our Godot 4 upgrade introduced some weird PuzzleState 'tutorial_section_finish_emitted' signals and methods; this might not be a naming antipattern as much as a behavior antipattern
+  * Money font 'outline of 3, etc' stuff used to be centralized in money-font.tres. Find a way to centralize this again so we don't repeat it everywhere
+  * Avoid `@warning_ignore("native_method_override")`
+  * Avoid `Callable(self, "_foo")`, use `_foo` instead. It's much shorter.
+  * During our Godot 4 upgrade, our `RegionSelectButton.grab_focus()` method was renamed to avoid overriding, but a different design might be better
+  * Remove 'Array of...' from comments. The type tells you its an array, this is almost always redundant.
+  * Instead of having a bunch of themes for each font size, we can have one theme; font size and underlinedness can be set on each label. (Is that better?)
+  * Our Godot 4 upgrade introduced some `if not... else` statements which we might reconsider.
