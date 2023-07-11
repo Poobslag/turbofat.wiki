@@ -46,6 +46,8 @@ A [delinter shell script](https://github.com/Poobslag/turbofat/blob/master/src/d
 21. private static methods
 ```
 
+Some of these code ordering rules can be verified by running this series of [intellij code order regexes](https://github.com/Poobslag/turbofat/files/12015841/intellij-code-style-regexes.txt).
+
 ### Project-specific guidelines
 
 Comments and code are wrapped at 120 lines.
