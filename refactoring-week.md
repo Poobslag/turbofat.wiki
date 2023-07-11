@@ -2,10 +2,6 @@ Refactoring week occurs every two months. It's good for code to have time to res
 
 # Refactoring backlog
 
-  * Order methods in `moles.gd`; `add_moles()` appears after other private methods like `_refresh_playfield_path`
-  * `PieceType._to_string()` method is out of order; check other `_to_string()` methods as well. They should be sorted with methods like `_ready()`
-  * `NightPlayfieldTileMap._reset()` is out of order
-  * `mole.gd` `_state_nodes_by_enum` field is sorted wrong
   * Change 'the minimum amount...', 'a pair of' in comments to 'minimum amount', 'pair of'
   * `environment-shadows.gd` should use an onready variable for its `$ObstacleMapShadows` node.
   * Why doesn't ChatFrame use the NametagPanel scene?
