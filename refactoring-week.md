@@ -2,7 +2,6 @@ Refactoring week occurs every two months. It's good for code to have time to res
 
 # Refactoring backlog
 
-  * `ui_pressed_dir()` returns a Vector2, but `ui_released_dir()` returns a bool. These should be symmetrical.
   * ProgressBoardSpots calls `remove_child()` without calling `queue_free()` which probably causes some orphans. We should check other `remove_child()` calls in other scripts as well.
   * "XxxxTween" nodes could be renamed to be more intuitive, maybe something like "XxxxTweenManager"
   * A few gdscript files used `#` instead of `##`; we can catch a lot of this with a simple regex for `^# `
