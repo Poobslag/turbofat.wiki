@@ -2,8 +2,6 @@ Refactoring week occurs every two months. It's good for code to have time to res
 
 # Refactoring backlog
 
-  * `environment-shadows.gd` should use an onready variable for its `$ObstacleMapShadows` node.
-  * Why doesn't ChatFrame use the NametagPanel scene?
   * ProgressBoardDemo's `-/=` keys don't work after advancing
   * `tweak-allele-row.gd` could store `$Edit` in a field
   * `piece-dropper.gd` (and possibly elsewhere) does not utilize Vector2.ONE or Vector2.DOWN
