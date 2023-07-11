@@ -2,13 +2,6 @@ Refactoring week occurs every two months. It's good for code to have time to res
 
 # Refactoring backlog
 
-  * `piece-dropper.gd` (and possibly elsewhere) does not utilize Vector2.ONE or Vector2.DOWN
-  * Remove unused `OnionSfx._crickets` field
-  * Remove redundant GraphicsSettings.set_feeding_animation() method
-  * Some of our comments reference 'tile map' or 'tile set' but I'd rather refer to it as one word. The godot documentation is inconsistent, but it usually refers to it as 'tilemap' or 'TileMap' and rarely as 'tile map'.
-  * The `Dropper.soft_dropped` signal doesn't include a piece, but `PieceManager._on_Dropper_soft_dropper` assumes it does. We should bring these in sync.
-  * Rename `playfield-fx.gd`'s `_color_tile_indexes` to something like `_light_map_tiles_by_color`... something with a `_by_` in it
---------------------------------------------------------------------------------
   * `Foods.FOOD_TYPES_BY_BOX_TYPES` should be `..._BY_BOX_TYPE`, singular. There are a few other similar constants in this class, and possibly elsewhere. It should only be plural if it returns an array.
   * "States" and "TileTypes" enums should be singular, "State", "TileType".
   * "MusicPlayer" should call them "songs" not "players"; players is a pretty overused word in the context of a game
