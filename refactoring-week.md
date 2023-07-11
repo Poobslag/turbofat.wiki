@@ -2,8 +2,6 @@ Refactoring week occurs every two months. It's good for code to have time to res
 
 # Refactoring backlog
 
-  * `Foods.FOOD_TYPES_BY_BOX_TYPES` should be `..._BY_BOX_TYPE`, singular. There are a few other similar constants in this class, and possibly elsewhere. It should only be plural if it returns an array.
-  * "States" and "TileTypes" enums should be singular, "State", "TileType".
   * "MusicPlayer" should call them "songs" not "players"; players is a pretty overused word in the context of a game
   * `Moles.advance_state()` method should mirror shark's method -- if they have no next state, the mole should just continue its current state. The mole creation step should explicitly add a final 'None' state.
   * `ui_pressed_dir()` returns a Vector2, but `ui_released_dir()` returns a bool. These should be symmetrical.
