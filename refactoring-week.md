@@ -2,7 +2,6 @@ Refactoring week occurs every two months. It's good for code to have time to res
 
 # Refactoring backlog
 
-  * `OutdoorShadows` is defined in `environment-shadows.gd`, these names should align
   * Order methods in `moles.gd`; `add_moles()` appears after other private methods like `_refresh_playfield_path`
   * `PieceType._to_string()` method is out of order; check other `_to_string()` methods as well. They should be sorted with methods like `_ready()`
   * `NightPlayfieldTileMap._reset()` is out of order
