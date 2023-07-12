@@ -2,7 +2,6 @@ Refactoring week occurs every two months. It's good for code to have time to res
 
 # Refactoring backlog
 
-  * Different parts of code handle the minimum volume check differently; `carrots.gd` checks if it's within 0.01 of the minimum volume, but `music-player.gd` does an `==` between two floats. These should be the same, presumably using `is_equal_approx()`
   * In RestaurantView, the chef nametag and customer nametag have subtly different layouts -- the chef's nametag grows downward, but the customer nametag grows upward. They should be the same.
   * Our code has some references to Godot #30668, which was fixed a few years ago. We might not need this workaround anymore.
   * SplashScreen (or at least BadSaveDataControl) should have a corresponding demo. It would be nice to be able to test the failed backup message without needing to break our save data.
