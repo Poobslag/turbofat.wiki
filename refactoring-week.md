@@ -2,7 +2,6 @@ Refactoring week occurs every two months. It's good for code to have time to res
 
 # Refactoring backlog
 
-  * "XxxxTween" nodes could be renamed to be more intuitive, maybe something like "XxxxTweenManager"
   * A few gdscript files used `#` instead of `##`; we can catch a lot of this with a simple regex for `^# `
   * Some scripts like `body.gd` have `@tool` below `class_name` in violation with our guidelines. This should be caught by our delinter.
   * `FoodItems._on_Playfield_food_spawned()` has missing parameter type hints. This should be caught by our delinter.
