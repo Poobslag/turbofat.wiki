@@ -128,6 +128,12 @@ Array fields should have their values documented, including their types.
 var links: Array
 ```
 
+Code which mentions a Godot issue should use the syntax `Godot #12345 (https///www.example.com/)`. For example:
+```
+# Workaround for Godot #40357 (https://github.com/godotengine/godot/issues/40357) to force the label to shrink to
+# its minimum size. Otherwise, the ScoreParticles will be positioned incorrectly if the text ever shrinks.
+```
+
 #### JSON data
 
 When using JSON dictionaries, data should be extracted with `json.get("foo", "default")`, not `json["foo"]` or `json.get("foo")` (unless null is an acceptable value.) Providing a sensible default means players won't get errors if the save format is changed slightly.
