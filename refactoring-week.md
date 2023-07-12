@@ -2,7 +2,6 @@ Refactoring week occurs every two months. It's good for code to have time to res
 
 # Refactoring backlog
 
-  * `FoodItems._on_Playfield_food_spawned()` has missing parameter type hints. This should be caught by our delinter.
   * Replace `randf() >` with `randf() <`. It's moot for the `0.5` case, but for numbers like `< 0.85` less-than is better. It corresponds to an 85% chance, which is what people would probably expect.
   * PuzzleTileMap has some weird defaults; it has a z_index of 1 and a scale of 0.5. These are only needed within Puzzle but not in a lot of other places (next piece queue, sharks, etc)
   * Different parts of code handle the minimum volume check differently; `carrots.gd` checks if it's within 0.01 of the minimum volume, but `music-player.gd` does an `==` between two floats. These should be the same, presumably using `is_equal_approx()`
