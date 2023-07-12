@@ -3,7 +3,6 @@ Refactoring week occurs every two months. It's good for code to have time to res
 # Refactoring backlog
 
   * In RestaurantView, the chef nametag and customer nametag have subtly different layouts -- the chef's nametag grows downward, but the customer nametag grows upward. They should be the same.
-  * Our code has some references to Godot #30668, which was fixed a few years ago. We might not need this workaround anymore.
   * SplashScreen (or at least BadSaveDataControl) should have a corresponding demo. It would be nice to be able to test the failed backup message without needing to break our save data.
   * RestaurantView's 'swoop bubbles onscreen one at a time' animation can be rewritten using the new tween logic, it does not need an AnimationPlayer
 --------------------------------------------------------------------------------
