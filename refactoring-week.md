@@ -2,8 +2,6 @@ Refactoring week occurs every two months. It's good for code to have time to res
 
 # Refactoring backlog
 
-  * `sharks.gd` is awfully big. Maybe we can split off some other functionality or helper classes?
   * Creature throws errors when tool scripts are on, it would be nice if it was silent
   * `Shark.eat()` is messy; it has about four other prerequisite methods. Some must be called beforehand, and some must be called afterwards. Some consistency would be nice here.
   * Initial hard drop/soft drop DAS doesn't appear to emit rocket drop/squish move signals reliably. This was most notable in 6a008bad before the 'only emit squish signals if necessary' bug fix -- these squish signals weren't being emitted by initial DAS. This doesn't appear to cause any bugs that I can tell, but it's still surprising/confusing behavior.
-  * `sharks.gd` and `moles.gd` have a lot of copy/paste code for managing a list of critters by cell, detecting which cells are empty/full/have a floor/etc. Also, they will overlap each other. There should instead be some sort of a `critter-manager.gd` or something similar which keeps track of critters per cell, and provides these kinds of utility methods.
