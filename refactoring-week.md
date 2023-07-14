@@ -2,8 +2,6 @@ Refactoring week occurs every two months. It's good for code to have time to res
 
 # Refactoring backlog
 
-  * RestaurantView's 'swoop bubbles onscreen one at a time' animation can be rewritten using the new tween logic, it does not need an AnimationPlayer
---------------------------------------------------------------------------------
   * BoxLevelChunkControl (and presumably other similar controls) reference `$"../../Buttons/RotateButton"` which is gross. They could maybe get these nodes with node groups or something else.
   * `sharks.gd` is awfully big. Maybe we can split off some other functionality or helper classes?
   * Creature throws errors when tool scripts are on, it would be nice if it was silent
