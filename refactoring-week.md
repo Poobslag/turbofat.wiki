@@ -2,4 +2,4 @@ Refactoring week occurs every two months. It's good for code to have time to res
 
 # Refactoring backlog
 
-  * _(The refactoring backlog is empty. Hooray!)_
+  * NightSkyGlow could use `tween.set_loops()` instead of relaunching the same tween over and over with different values
