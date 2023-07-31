@@ -3,3 +3,4 @@ Refactoring week occurs every two months. It's good for code to have time to res
 # Refactoring backlog
 
   * NightSkyGlow could use `tween.set_loops()` instead of relaunching the same tween over and over with different values
+  * 'marsh-corners-sheet' should be 'marsh-ground-corners-sheet' for consistency
