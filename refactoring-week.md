@@ -6,3 +6,4 @@ Refactoring week occurs every two months. It's good for code to have time to res
   * 'marsh-corners-sheet' should be 'marsh-ground-corners-sheet' for consistency
   * A few '.tres' files are in the `/assets/` folder, move them into `/src/` for consistency
   * sand autotiling logic and carpet autotiling logic could reuse the same scene/script
+  * I entered some chatscript which evaluated "is_flag foo" and it errored out in a really confusing way. The chatscript parser should report this kind of error in a graceful way.
