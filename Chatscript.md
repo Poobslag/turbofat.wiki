@@ -80,10 +80,9 @@ b: /._. Ohhh. Actually, I really gotta work out tonight. I already missed two ni
 
 Dialog can end in a list of one or more choices. If there is only one branch provided, this dialog branch will automatically redirect to that branch. If there are two or more branches, the player will be offered a choice.
 
-```
-[<branch-id>]
-[<branch-id>] <branch-mood> <branch-text>
-```
+`[<branch-id>]`
+
+`[<branch-id>] <branch-mood> <branch-text>`
 
   * `<branch-id>`: The ID of the dialog branch to switch to.
   * `<mood>`: (optional) An emoticon defining the line's mood. See the full list of moods in the table below. This is optional. If omitted, the mood will be the mood of the first line of dialog on the branch.
