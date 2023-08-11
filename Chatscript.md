@@ -208,11 +208,12 @@ Here is a comprehensive list of metadata items supported by the Chatscript parse
   * **set_flag** Sets a flag. Flags store player choices so that later cutscenes can branch based on decisions from earlier cutscenes.
     * `(set_flag foo)` Sets the 'foo' flag to 'true'.
     * `(set_flag foo bar)` Sets the 'foo' flag to 'bar'.
-  * **set_phrase** `(set_phrase bad_restaurant_name Junjorito)` Sets the `bad_restaurant_name` phrase to `Junjorito`. This response can be injected in later cutscenes: `Remember when you wanted to name our restaurant #bad_restaurant_name#?`
+  * **set_phrase** `(set_phrase bad_restaurant_name Junjorito)` Sets the `bad_restaurant_name` phrase to `Junjorito`. Phrases store responses which can be injected in later cutscenes: `Remember when you wanted to name our restaurant #bad_restaurant_name#?`
   * **start_if** `(start_if chat_finished chat/boatricia/hi)` The scene will start with this branch if the condition is met. If a scene has multiple `start_if` conditions, they should be mutually exclusive.
   * **start_walking** Makes stopped creatures continue walking during prologue/epilogue scenes.
   * **stop_walking** Makes creatures stop walking during prologue/epilogue scenes.
-  * **unset_flag** `unset_flag foo` Unsets the 'foo' flag. Flags store player choices so that later conversations can branch based on decisions from earlier conversations.
+  * **unset_flag** `unset_flag foo` Unsets the 'foo' flag. Flags store player choices so that later cutscenes can branch based on decisions from earlier cutscenes.
+  * **unset_phrase** `unset_phrase foo` Unsets the 'foo' phrase. Phrases store responses which can be injected in later cutscenes.
 
 # Boolean conditions
 
