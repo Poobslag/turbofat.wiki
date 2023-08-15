@@ -8,3 +8,4 @@ Refactoring week occurs every two months. It's good for code to have time to res
   * sand autotiling logic and carpet autotiling logic could reuse the same scene/script
   * I entered some chatscript which evaluated "is_flag foo" and it errored out in a really confusing way. The chatscript parser should report this kind of error in a graceful way.
   * When pressing left and right in free roam mode, the player faces backwards
+  * 'tween callback' error in EmotePlayer when fast forwarding cutscenes
