@@ -209,6 +209,7 @@ Here is a comprehensive list of metadata items supported by the Chatscript parse
   * **faces** `(john faces right)` The creature with an id of 'john' turns to face right. Supported directions include `left`, `right`, `se`, `sw`, `nw` and `ne`
   * **link_if** `(link_if chat_finished chat/boatricia/hi)` The preceding dialog choice is only available if the condition is met.
   * **mood** `(john mood ^O^)` The creature with an id of `john` changes their mood.
+  * **nametag_text** `(nametag_text Mysterious Stranger)` Override the speaker's name with the specified text.
   * **next_scene** `(next_scene chat/boatricia/hi)` Schedule another cutscene to play immediately after this cutscene.
   * **say_if** `(say_if chat_finished chat/boatricia/hi)` The preceding line is only spoken if the condition is met.
   * **set_flag** Sets a flag. Flags store player choices so that later cutscenes can branch based on decisions from earlier cutscenes.
