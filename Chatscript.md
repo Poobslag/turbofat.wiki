@@ -232,6 +232,8 @@ Here is a comprehensive list of boolean conditions supported by the chatscript p
   * **is_flag** `is_flag sensei_gender female` True if the `sensei_gender` flag was set to `female` using a `set_flag` statement.
   * **level_finished** `level_finished career/one_step_ahead` True if the player has cleared the `career/one_step_ahead` level.
 
+The chatscript parser also accepts **and**, **false**, **not**, **or**, **true**, **(**, **)**
+
 # Filenames
 
 All chatscript files must be kebab case, like `intro-level.chat`.
