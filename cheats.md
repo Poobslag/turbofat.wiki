@@ -7,6 +7,8 @@
 | CHAP01 | Reset the player's progress to the start of Chapter 1's story (Lemony Thickets) |
 | CHAP02 | Reset the player's progress to the start of Chapter 2's story (Welcome to Turbo Fat) |
 | CHAP03 | Reset the player's progress to the start of Chapter 3's story (Poki Desert) |
+| CHAP04 | Reset the player's progress to the start of Chapter 4's story (Cannoli Sandbar) |
+| CHAP05 | Reset the player's progress to the start of Chapter 5's story (Merrymellow Marsh) |
 | CUTSIO | Force a cutscene |
 | CYCLIO | Change the selection of levels |
 | EPILIO | Force an epilogue cutscene |
