@@ -11,3 +11,4 @@ Refactoring week occurs every two months. It's good for code to have time to res
   * 'tween callback' error in EmotePlayer when fast forwarding cutscenes
   * Scrutinize `"_edit_group_": true,` meta; this appears to be something Godot adds randomly to break metadata in scenes. It made shadows disappear for one of your Cannoli Sandbar objects
   * Sort `metabolism_scale` field with other fields in creature-def.gd
+  * Extract "toggle to next locale" demo logic into a utility method
