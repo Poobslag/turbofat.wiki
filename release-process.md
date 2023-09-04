@@ -3,7 +3,7 @@ It would be nice to automate more of this. But, we don't want to waste time auto
 # Weekly Releases
 ## Before releasing
 
-_(Godot 4.x) _Set Godot's renderer to Forward+. This renderer makes the game run faster and look prettier, but [slows down development](https://github.com/godotengine/godot/issues/71350)
+_(Godot 4.x)_ Set Godot's renderer to Forward+. This renderer makes the game run faster and look prettier, but [slows down development](https://github.com/godotengine/godot/issues/71350)
 
 Ensure all Gut tests pass. Most importantly, the backwards compatibility tests for save data, but the other tests are important too.
 
