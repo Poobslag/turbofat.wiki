@@ -13,3 +13,4 @@ Refactoring week occurs every two months. It's good for code to have time to res
   * Sort `metabolism_scale` field with other fields in creature-def.gd
   * Extract "toggle to next locale" demo logic into a utility method
   * InvisibleObstacleTiler could reuse some Vector2(x, y) code to avoid creating vectors over and over
+  * It's tedious to remove all water from a map, but we want to do it sometimes. Maybe some kind of a "remove all" or "unify all" button.
