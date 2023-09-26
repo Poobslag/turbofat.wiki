@@ -6,3 +6,8 @@ Refactoring week occurs every two months. It's good for code to have time to res
   * Onion.tscn's DirtParticles visibility rect is surprisingly narrow. It should be much larger.
   * Sort `utils.gd` and the corresponding tests in `test-utils.gd`.
   * Make sure no sounds are going to the master bus by mistake
+  * There's some nonsensical comments `"We don't add moles during line clear events -- the playfield"`
+  * I don't think mole.gd and shark.gd need to initialize `'_states = $States'` in `enter_tree`
+  * The logic for converting 'box ints' into points is in two places (spears.gd and the regular scoring logic.) Combine it into one place.
+  * veggie/onion tilesets often use non-veggie/onion tile names. For example, `puzzle-tile-set-onion.tres` and `puzzle-tile-set-veggies.tres` both refer to `'blocks.png'`
+  * Remove redundant run() comments from `level-trigger-effects.gd`, like for `AdvanceSharksEffect`. 
