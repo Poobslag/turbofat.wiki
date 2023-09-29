@@ -11,3 +11,4 @@ Refactoring week occurs every two months. It's good for code to have time to res
   * The logic for converting 'box ints' into points is in two places (spears.gd and the regular scoring logic.) Combine it into one place.
   * veggie/onion tilesets often use non-veggie/onion tile names. For example, `puzzle-tile-set-onion.tres` and `puzzle-tile-set-veggies.tres` both refer to `'blocks.png'`
   * Remove redundant run() comments from `level-trigger-effects.gd`, like for `AdvanceSharksEffect`. 
+  * Change titles like "EX Hungry Moles" to "Hungry Moles EX" so they alphabetize better
