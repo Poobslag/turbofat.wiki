@@ -12,3 +12,4 @@ Refactoring week occurs every two months. It's good for code to have time to res
   * veggie/onion tilesets often use non-veggie/onion tile names. For example, `puzzle-tile-set-onion.tres` and `puzzle-tile-set-veggies.tres` both refer to `'blocks.png'`
   * Remove redundant run() comments from `level-trigger-effects.gd`, like for `AdvanceSharksEffect`. 
   * Change titles like "EX Hungry Moles" to "Hungry Moles EX" so they alphabetize better
+  * The 'advance twice bug' in Moles and Sharks might be fixed with the new "level trigger effect priority" parameter we've already added, which guarantees level trigger effects will be fired in a specific order. If so, it would be nice to remove these redundant "don't advance twice" mechanics from our code.
