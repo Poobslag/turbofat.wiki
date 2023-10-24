@@ -62,6 +62,8 @@ Packed scenes follow the convention `export (PackedScene) var FooScene`, using u
 
 Node groups are pluralized with snake case, such as `chat_choices` or `level_select_buttons`.
 
+AnimationPlayer animation names are kebab-case, such as 'eat-again-smile0' or 'dance-end-large'
+
 For enums, lists and dictionaries with two or more rows, include a trailing comma to avoid syntax errors when adding new elements.
 
 ```
