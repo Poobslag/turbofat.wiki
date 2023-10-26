@@ -14,3 +14,4 @@ Refactoring week occurs every two months. It's good for code to have time to res
   * Change titles like "EX Hungry Moles" to "Hungry Moles EX" so they alphabetize better
   * The 'advance twice bug' in Moles and Sharks might be fixed with the new "level trigger effect priority" parameter we've already added, which guarantees level trigger effects will be fired in a specific order. If so, it would be nice to remove these redundant "don't advance twice" mechanics from our code.
   * We randomly alternate between the words 'big' and 'large' for our sprite/scene names; pick one. I prefer large, to follow the tee-shirt size convention -- it makes it more obvious what the next size up and down would be (Extra-small, small, medium, large, extra large)
+  * environment-shadows.gd shouldn't be in the 'lemon' subfolder
