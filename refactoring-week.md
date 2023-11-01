@@ -2,7 +2,6 @@ Refactoring week occurs every two months. It's good for code to have time to res
 
 # Refactoring backlog
 
-  * Onion.tscn's DirtParticles visibility rect is surprisingly narrow. It should be much larger.
   * environment-shadows.gd shouldn't be in the 'lemon' subfolder
   * Remove redundant run() comments from `level-trigger-effects.gd`, like for `AdvanceSharksEffect`.
   * Sort `utils.gd` and the corresponding tests in `test-utils.gd`.
