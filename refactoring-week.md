@@ -2,13 +2,7 @@ Refactoring week occurs every two months. It's good for code to have time to res
 
 # Refactoring backlog
 
-  * environment-shadows.gd shouldn't be in the 'lemon' subfolder
-  * Remove redundant run() comments from `level-trigger-effects.gd`, like for `AdvanceSharksEffect`.
-  * Sort `utils.gd` and the corresponding tests in `test-utils.gd`.
-  * I don't think mole.gd and shark.gd need to initialize `'_states = $States'` in `enter_tree`
-----
   * The logic for converting 'box ints' into points is in two places (spears.gd and the regular scoring logic.) Combine it into one place.
   * Make sure no sounds are going to the master bus by mistake
 ----
   * Change titles like "EX Hungry Moles" to "Hungry Moles EX" so they alphabetize better. Also update save files.
-  * The 'advance twice bug' in Moles and Sharks might be fixed with the new "level trigger effect priority" parameter we've already added, which guarantees level trigger effects will be fired in a specific order. If so, it would be nice to remove these redundant "don't advance twice" mechanics from our code.
