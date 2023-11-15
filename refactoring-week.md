@@ -3,3 +3,4 @@ Refactoring week occurs every two months. It's good for code to have time to res
 # Refactoring backlog
 
   * `\project\assets\main\world\environment\restaurant\` has some unused assets, such as `light.png` and `speaker.png`
+  * In `TurboFatEnvironment`, Stool2 is flagged as 'occupied'. (This is probably true for some other stools in other environments too.)
