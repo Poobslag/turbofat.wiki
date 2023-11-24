@@ -9,6 +9,9 @@
 | CHAP03 | Reset the player's progress to the start of Chapter 3's story (Poki Desert) |
 | CHAP04 | Reset the player's progress to the start of Chapter 4's story (Cannoli Sandbar) |
 | CHAP05 | Reset the player's progress to the start of Chapter 5's story (Merrymellow Marsh) |
+| CHAP06 | Reset the player's progress to the start of Chapter 6's story (Vega Churn Twelve) |
+| CHAP07 | Reset the player's progress to the start of Chapter 7's story (Chocolava Canyon) |
+| CHAP08 | Reset the player's progress to the start of Chapter 8's story (Starberry Mountain) |
 | CUTSIO | Force a cutscene |
 | CYCLIO | Change the selection of levels |
 | EPILIO | Force an epilogue cutscene |
