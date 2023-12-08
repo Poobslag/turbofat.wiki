@@ -6,3 +6,4 @@ Refactoring week occurs every two months. It's good for code to have time to res
   * In `TurboFatEnvironment`, Stool2 is flagged as 'occupied'. (This is probably true for some other stools in other environments too.)
   * Flawed tiler comment says 'imperfections too' instead of 'imperfections to'
   * `region_cleared` flag is inconsistent with `level_finished`, they should be the same.
+  * A few tests in `test-piece-kicks-v` had inconsistent walls in the before and after shots. The block test framework should log a warning if this happens.
