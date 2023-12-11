@@ -8,3 +8,4 @@ Refactoring week occurs every two months. It's good for code to have time to res
   * `region_cleared` flag is inconsistent with `level_finished`, they should be the same.
   * A few tests in `test-piece-kicks-v` had inconsistent walls in the before and after shots. The block test framework should log a warning if this happens.
   * Most of our resources are CSP but a few old ones are SAI. Convert the SAI files to CSP.
+  * Our `blocks-boxes-shadows.png` sprite sheets are very large and very repetitive. It might be nicer to have some game logic to avoid this repetition.
