@@ -15,6 +15,7 @@
 | CUTSIO | Force a cutscene |
 | CYCLIO | Change the selection of levels |
 | EPILIO | Force an epilogue cutscene |
+| HARDIO | Force a hardcore level |
 | MOVEME | Advance the player with the left/right arrow keys |
 
 # Cutscene cheats
