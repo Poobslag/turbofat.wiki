@@ -12,3 +12,4 @@ Refactoring week occurs every two months. It's good for code to have time to res
   * `LevelEditor._ready()` and `LevelEditor.load_level()` has a lot of identical code. This discrepancy caused a bug when we made it upgrade level files when loading them.
   * Some of Career Data's fields are arbitrarily prefixed with 'daily'. Why isn't it 'daily_distance_travelled' or 'daily_banked_steps', but it is 'daily_steps'?
   * Fields like `puzzle_environment_name`, `region_button_name`, `overworld_environment_name` should be called 'ids' instead. I think this makes more sense because these are unique identifiers like "lava/zagma" and not names like "Chocolava Canyon"
+  * Reorder 'cyclio' cheat in career-map-ui
