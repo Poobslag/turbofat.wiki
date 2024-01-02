@@ -14,7 +14,7 @@ The localization process has two steps: extracting message files from the game a
 
 ## Updating the PO template
 
-1. Launch [LocalizalizationDemo.tscn](https://github.com/Poobslag/turbofat/blob/master/project/src/demo/LocalizationDemo.tscn) in Godot and click the `Extract` button. This will update the [localizables-extracted.py](https://github.com/Poobslag/turbofat/blob/master/project/assets/main/locale/localizables-extracted.py) file with data from the game's levels and conversations.
+1. Launch [ReleaseToolkit.tscn](https://github.com/Poobslag/turbofat/blob/648c121e7b88d65a7ac4c93c34ea11a27c482b3c/project/src/demo/toolkit/ReleaseToolkit.tscn) in Godot and click the `Extract Localizables` button. This will update the [localizables-extracted.py](https://github.com/Poobslag/turbofat/blob/648c121e7b88d65a7ac4c93c34ea11a27c482b3c/project/assets/main/locale/localizables-extracted.py) file with data from the game's levels and conversations.
 2. Run the [pybabel-extract.sh](https://github.com/Poobslag/turbofat/blob/master/pybabel-extract.sh) script. This will update the [messages.pot](https://github.com/Poobslag/turbofat/blob/master/project/assets/main/locale/messages.pot) template file.
 
 ## Creating and updating message files
