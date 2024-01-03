@@ -2,11 +2,6 @@ Refactoring week occurs every two months. It's good for code to have time to res
 
 # Refactoring backlog
 
-  * Flawed tiler comment says 'imperfections too' instead of 'imperfections to'
-  * `\project\assets\main\world\environment\restaurant\` has some unused assets, such as `light.png` and `speaker.png`
-  * In `TurboFatEnvironment`, Stool2 is flagged as 'occupied'. (This is probably true for some other stools in other environments too.)
-  * Reorder 'cyclio' cheat in career-map-ui
-----
   * `PagedLevelPanel.tscn` writes some inconsequential changes when saved. There may be other similar scene files too.
   * A few tests in `test-piece-kicks-v` had inconsistent walls in the before and after shots. The block test framework should log a warning if this happens.
   * `region_cleared` flag is inconsistent with `level_finished`, they should be the same.
