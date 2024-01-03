@@ -2,8 +2,6 @@ Refactoring week occurs every two months. It's good for code to have time to res
 
 # Refactoring backlog
 
-  * `PagedLevelPanel.tscn` writes some inconsequential changes when saved. There may be other similar scene files too.
-  * A few tests in `test-piece-kicks-v` had inconsistent walls in the before and after shots. The block test framework should log a warning if this happens.
   * `region_cleared` flag is inconsistent with `level_finished`, they should be the same.
   * `LevelEditor._ready()` and `LevelEditor.load_level()` has a lot of identical code. This discrepancy caused a bug when we made it upgrade level files when loading them.
 ----
