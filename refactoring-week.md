@@ -2,9 +2,6 @@ Refactoring week occurs every two months. It's good for code to have time to res
 
 # Refactoring backlog
 
-  * `region_cleared` flag is inconsistent with `level_finished`, they should be the same.
-  * `LevelEditor._ready()` and `LevelEditor.load_level()` has a lot of identical code. This discrepancy caused a bug when we made it upgrade level files when loading them.
-----
   * Most of our resources are CSP but a few old ones are SAI. Convert the SAI files to CSP.
   * Our `blocks-boxes-shadows.png` sprite sheets are very large and very repetitive. It might be nicer to have some game logic to avoid this repetition.
   * Some of Career Data's fields are arbitrarily prefixed with 'daily'. Why isn't it 'daily_distance_travelled' or 'daily_banked_steps', but it is 'daily_steps'?
