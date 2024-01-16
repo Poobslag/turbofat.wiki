@@ -2,4 +2,4 @@ Refactoring week occurs every two months. It's good for code to have time to res
 
 # Refactoring backlog
 
-  * _The refactoring backlog is empty. Hooray!_
+  * Can `DeconflictedAudioStreamPlayer.tscn` be used in more places? Some places use the utility method, but maybe they could just use this scene instead to avoid writing code.
