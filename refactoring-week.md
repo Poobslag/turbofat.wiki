@@ -5,3 +5,4 @@ Refactoring week occurs every two months. It's good for code to have time to res
   * Can `DeconflictedAudioStreamPlayer.tscn` be used in more places? Some places use the utility method, but maybe they could just use this scene instead to avoid writing code.
   * Repeated occurrences of the word `pieces's` in `loading-piece.gd`; should just be `piece's`
   * LoadingPiece.initialize() method is out of order. Is there a reason it doesn't use the basic `_init()` method?
+  * We should check for orphaned files like `project/assets/main/credits/letter-sheet.png.import` which have no corresponding image file. (I cleaned this one up, but there may be others.)
