@@ -7,3 +7,4 @@ Refactoring week occurs every two months. It's good for code to have time to res
   * LoadingPiece.initialize() method is out of order. Is there a reason it doesn't use the basic `_init()` method?
   * We should check for orphaned files like `project/assets/main/credits/letter-sheet.png.import` which have no corresponding image file. (I cleaned this one up, but there may be others.)
   * `LavaCrowd` and `PokiCrowd` have slightly misleading names, since it's really just a crowd member. Crowd member is kind of a mouthful but maybe a made up word like `crowdie`
+  * `PokiWalkEnvironment` and maybe a few other environments use `footprint-eraser.gd` but they don't need it.
