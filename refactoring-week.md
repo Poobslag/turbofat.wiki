@@ -10,3 +10,4 @@ Refactoring week occurs every two months. It's good for code to have time to res
   * `PokiWalkEnvironment` and maybe a few other environments use `footprint-eraser.gd` but they don't need it.
   * Is the `size_override_stretch` flag necessary? We use it in a few places but I can't tell if it does anything.
   * `Wallpaper` has a generic name and could be called something like `FruitWallpaper`
+  * Some `WalkingBuddy` onready fields can be private: destination, buddy
