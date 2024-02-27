@@ -13,3 +13,4 @@ Refactoring week occurs every two months. It's good for code to have time to res
   * Some `WalkingBuddy` onready fields can be private: destination, buddy
   * Extract scenes for `WalkingBuddy`, `CrowdWalkingBuddy`, `CrowdSurfingBuddy`. These are used twice (for the player and sensei) so we should avoid the duplication.
   * `creature.gd` exposes many fields like 'creature_id' and 'dna' but doesn't export a field for 'fatness'.
+  * `customer-camera-mover.gd` has logic for updating its `_target_camera_position` field, but i don't think this is ever used
