@@ -19,3 +19,4 @@ Refactoring week occurs every two months. It's good for code to have time to res
   * Nobody uses the `credits-lines` group, we could remove it
   * `dynamic-viewport-container.gd` has a 'restaurant_viewport_path' which could have a more generic name
   * SpearDemo's 'keys' whitespace is unusual
+  * `pinup-camera-mover.gd` and `pinup-camera.gd` could be combined, just like `customer-camera-mover.gd` and `chef-camera-mover.gd`
