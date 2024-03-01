@@ -17,3 +17,4 @@ Refactoring week occurs every two months. It's good for code to have time to res
   * Extract a common `.tscn` for Fat Sensei's free roam "chase the player" logic
   * `environment-shadows.gd` should log a warning if its 'Obstacles' property isn't set. This subtly makes all creatures in the environment not have shadows, and it's something that slipped through the cracks previously
   * Nobody uses the `credits-lines` group, we could remove it
+  * `dynamic-viewport-container.gd` has a 'restaurant_viewport_path' which could have a more generic name
