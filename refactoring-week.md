@@ -16,3 +16,4 @@ Refactoring week occurs every two months. It's good for code to have time to res
   * `customer-camera-mover.gd` has logic for updating its `_target_camera_position` field, but i don't think this is ever used
   * Extract a common `.tscn` for Fat Sensei's free roam "chase the player" logic
   * `environment-shadows.gd` should log a warning if its 'Obstacles' property isn't set. This subtly makes all creatures in the environment not have shadows, and it's something that slipped through the cracks previously
+  * Nobody uses the `credits-lines` group, we could remove it
