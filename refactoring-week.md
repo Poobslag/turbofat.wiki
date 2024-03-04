@@ -20,3 +20,4 @@ Refactoring week occurs every two months. It's good for code to have time to res
   * `dynamic-viewport-container.gd` has a 'restaurant_viewport_path' which could have a more generic name
   * SpearDemo's 'keys' whitespace is unusual
   * `pinup-camera-mover.gd` and `pinup-camera.gd` could be combined, just like `customer-camera-mover.gd` and `chef-camera-mover.gd`
+  * Lots of warnings when running the credits scene, ` ./core/rid.h:142 - Condition "!id_map.has(p_rid.get_data())" is true. Returned: nullptr  drivers/gles3/rasterizer_storage_gles3.cpp:579 - Condition "!texture" is true.`
