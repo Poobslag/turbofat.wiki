@@ -2,8 +2,6 @@ Refactoring week occurs every two months. It's good for code to have time to res
 
 # Refactoring backlog
 
-* dynamic-viewport-container.gd has a 'restaurant_viewport_path' which could have a more generic name
-* Is the size_override_stretch flag necessary? We use it in a few places but I can't tell if it does anything.
 * Some WalkingBuddy onready fields can be private: destination, buddy
 * SpearDemo's 'keys' whitespace is unusual
 * Wallpaper has a generic name and could be called something like FruitWallpaper
@@ -22,3 +20,5 @@ Refactoring week occurs every two months. It's good for code to have time to res
 * pinup-camera-mover.gd and pinup-camera.gd could be combined, just like customer-camera-mover.gd and chef-camera-mover.gd
 * We should check for orphaned files like project/assets/main/credits/letter-sheet.png.import which have no corresponding image file. (I cleaned this one up, but there may be others.)
 * Extract a common .tscn for Fat Sensei's free roam "chase the player" logic
+----
+* There's no consistency with credits stuff being mixed in with normal stuff, being placed in the 'lava' directory or the 'credits' directory. We should try to make this more consistent.
