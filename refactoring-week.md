@@ -2,13 +2,6 @@ Refactoring week occurs every two months. It's good for code to have time to res
 
 # Refactoring backlog
 
-* PokiWalkEnvironment and maybe a few other environments use footprint-eraser.gd but they don't need it.
-* Repeated occurrences of the word pieces's in loading-piece.gd; should just be piece's
-* customer-camera-mover.gd has logic for updating its _target_camera_position field, but i don't think this is ever used
-* Nobody uses the credits-lines group, we could remove it
-* LoadingPiece.initialize() method is out of order. Is there a reason it doesn't use the basic _init() method?
-* LavaCrowd and PokiCrowd have slightly misleading names, since it's really just a crowd member. Crowd member is kind of a mouthful but maybe a made up word like crowdie
-----
 * creature.gd exposes many fields like 'creature_id' and 'dna' but doesn't export a field for 'fatness'.
 * Lots of warnings when running the credits scene, ./core/rid.h:142 - Condition "!id_map.has(p_rid.get_data())" is true. Returned: nullptr drivers/gles3/rasterizer_storage_gles3.cpp:579 - Condition "!texture" is true.
 * Can DeconflictedAudioStreamPlayer.tscn be used in more places? Some places use the utility method, but maybe they could just use this scene instead to avoid writing code.
