@@ -2,7 +2,6 @@ Refactoring week occurs every two months. It's good for code to have time to res
 
 # Refactoring backlog
 
-* Some WalkingBuddy onready fields can be private: destination, buddy
 * SpearDemo's 'keys' whitespace is unusual
 * Wallpaper has a generic name and could be called something like FruitWallpaper
 * environment-shadows.gd should log a warning if its 'Obstacles' property isn't set. This subtly makes all creatures in the environment not have shadows, and it's something that slipped through the cracks previously
@@ -13,7 +12,6 @@ Refactoring week occurs every two months. It's good for code to have time to res
 * LoadingPiece.initialize() method is out of order. Is there a reason it doesn't use the basic _init() method?
 * LavaCrowd and PokiCrowd have slightly misleading names, since it's really just a crowd member. Crowd member is kind of a mouthful but maybe a made up word like crowdie
 ----
-* Extract scenes for WalkingBuddy, CrowdWalkingBuddy, CrowdSurfingBuddy. These are used twice (for the player and sensei) so we should avoid the duplication.
 * creature.gd exposes many fields like 'creature_id' and 'dna' but doesn't export a field for 'fatness'.
 * Lots of warnings when running the credits scene, ./core/rid.h:142 - Condition "!id_map.has(p_rid.get_data())" is true. Returned: nullptr drivers/gles3/rasterizer_storage_gles3.cpp:579 - Condition "!texture" is true.
 * Can DeconflictedAudioStreamPlayer.tscn be used in more places? Some places use the utility method, but maybe they could just use this scene instead to avoid writing code.
