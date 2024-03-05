@@ -2,9 +2,6 @@ Refactoring week occurs every two months. It's good for code to have time to res
 
 # Refactoring backlog
 
-* SpearDemo's 'keys' whitespace is unusual
-* Wallpaper has a generic name and could be called something like FruitWallpaper
-* environment-shadows.gd should log a warning if its 'Obstacles' property isn't set. This subtly makes all creatures in the environment not have shadows, and it's something that slipped through the cracks previously
 * PokiWalkEnvironment and maybe a few other environments use footprint-eraser.gd but they don't need it.
 * Repeated occurrences of the word pieces's in loading-piece.gd; should just be piece's
 * customer-camera-mover.gd has logic for updating its _target_camera_position field, but i don't think this is ever used
