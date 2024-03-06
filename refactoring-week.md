@@ -2,7 +2,6 @@ Refactoring week occurs every two months. It's good for code to have time to res
 
 # Refactoring backlog
 
-* creature.gd exposes many fields like 'creature_id' and 'dna' but doesn't export a field for 'fatness'.
 * Lots of warnings when running the credits scene, ./core/rid.h:142 - Condition "!id_map.has(p_rid.get_data())" is true. Returned: nullptr drivers/gles3/rasterizer_storage_gles3.cpp:579 - Condition "!texture" is true.
 * Can DeconflictedAudioStreamPlayer.tscn be used in more places? Some places use the utility method, but maybe they could just use this scene instead to avoid writing code.
 * pinup-camera-mover.gd and pinup-camera.gd could be combined, just like customer-camera-mover.gd and chef-camera-mover.gd
