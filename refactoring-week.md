@@ -7,3 +7,4 @@ Refactoring week occurs every two months. It's good for code to have time to res
 * Move `free-roam-sensei.gd`, `free-roam-player.gd`, other free roam logic out of `/src/main`. This stuff is only used in the free roam demos, it does not belong in our released game code.
 * When running the exported Windows build, we see a 'Resources still in use at exit' error. Apparently this is related to `poof-sprite.gd`, or perhaps `string-utils.gd`, or it could just be a bug where scripts aren't unloaded. We should explore it.
 * Demos don't need to say `Demo which shows off foo`, they can just start with `Shows off foo`
+* Reuse `DiagonalParticles.tscn` in more places, such as the Puzzle or CareerUi scenes.
