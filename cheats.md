@@ -37,3 +37,4 @@
 | BIGFPS | Show/hide frames per second |
 | DELAYS | Show/hide frame data for pieces: line clear delay, prespawn, etc... |
 | FINISH | Finish the current level |
+| WINISH | Finish the current level, clearing any 'success' criteria for boss levels |
