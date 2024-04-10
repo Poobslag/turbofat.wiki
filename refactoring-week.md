@@ -8,3 +8,4 @@ Refactoring week occurs every two months. It's good for code to have time to res
 * When running the exported Windows build, we see a 'Resources still in use at exit' error. Apparently this is related to `poof-sprite.gd`, or perhaps `string-utils.gd`, or it could just be a bug where scripts aren't unloaded. We should explore it.
 * Demos don't need to say `Demo which shows off foo`, they can just start with `Shows off foo`
 * Reuse `DiagonalParticles.tscn` in more places, such as the Puzzle or CareerUi scenes.
+* `credits-director.gd` for loops are unnecessarily using `for i in...` when they could just use `for credit in...` because they never need the numeric value
