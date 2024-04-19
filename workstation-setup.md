@@ -48,9 +48,11 @@ The steps in the Godot documentation for [Exporting for Android](https://docs.go
 
 The Android Studio instructions are out-of-date and difficult (or possibly impossible) to follow. They indicate non-existent menus such as `Tools > SDK Manager`, and non-selectable versions such as `Android SDK Build-Tools version 30.0.3`. It is possible there is a way to repair Android Studio to make these menu items and versions available, but it is easier to just use the command line tools.
 
-### Install OpenJDK 11
+### Install OpenJDK
 
-Deceptively, Godot's Android SDK installation instructions are listed before the OpenJDK 11 instructions. However, Android Studio's command line tools error out if you do not have a JDK installed. You must actually install OpenJDK 11 before installing the Android SDK.
+Deceptively, Godot's Android SDK installation instructions are listed before the OpenJDK instructions. However, Android Studio's command line tools error out if you do not have a JDK installed. You must install OpenJDK before installing the Android SDK.
+
+You can download Eclipse Temurin, the open source Java SE build based upon OpenJDK from [adoptium.net](https://adoptium.net/temurin/releases/?version=21).
 
 ### Download and install the Android SDK
 
@@ -78,21 +80,7 @@ Exporting to android requires the creation of certificates and keystore files wh
 
 ### Setting it up in Godot
 
-Exporting to Android requires changing some settings in the Godot editor.
-
-1. Update your ADB path:
-
-   * In the Godot editor, navigate to Editor -> Editor Settings.
-   * In the Editor Settings window, navigate to Export -> Android and set the Adb path.
-     * Windows: `c:/Users/<username>/AppData/Local/Android/Sdk/platform-tools/adb.exe`
-
-1. Update your OpenJDK Jarsigner path:
-
-   * In the Godot editor, navigate to Editor -> Editor Settings.
-   * In the Editor Settings window, navigate to Export -> Android and set the Jarsigner path.
-     * Windows: `c:/program files/Eclipse Adoptium/jdk-11.0.13.8-hotspot/bin/jarsigner.exe`
-
-1. Update your Android SDK path:
+Exporting to Android requires setting the Android SDK path in the Godot editor.
 
   * In the Godot editor, navigate to Editor -> Editor Settings.
   * In the Editor Settings window, navigate to Export -> Android and set the Android Sdk path.
