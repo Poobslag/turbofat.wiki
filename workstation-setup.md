@@ -16,7 +16,7 @@ If you want to tinker with the project locally, you just need to run Godot and t
 
 ![image](https://user-images.githubusercontent.com/5902413/193579100-70eee80b-55cf-452c-9889-f20bdbe7f188.png)
 
-**You're done!** If you want to do something more complex like run unit tests or put the game on your phone, then the rest of these instructions are for you.
+**You're done!** If you want to do something more complex like run unit tests, put the game on your phone, or upload the game to steam, then the rest of these instructions are for you.
 
 # Configuring your system to build and run Turbo Fat
 
@@ -85,6 +85,35 @@ Exporting to Android requires setting the Android SDK path in the Godot editor.
   * In the Godot editor, navigate to Editor -> Editor Settings.
   * In the Editor Settings window, navigate to Export -> Android and set the Android Sdk path.
     * Windows: `c:/Users/<username>/AppData/Local/Android/Sdk`
+
+## Exporting to Steam
+
+If you want to upload builds to Steam, you'll need to install the Steamworks SDK, and configure the SteamPipeGUI.
+
+  * Download the latest Steamworks SDK from [steamgames.com](https://partner.steamgames.com/downloads/list)
+  * Extract the Steamworks SDK into a suitable path (e.g `C:\workspace\steam\steamworks-sdk\`)
+  * Extract the Steamworks SDK (`<sdk-path>\tools\SteamPipeGUI.zip`), it can stay in the same folder (`...\tools\SteamPipeGui`)
+
+The files to upload to Steam should be arranged in the following subfolders. The directory names don't matter, but the filenames should not have a version number. Otherwise with every new release, we will need to reconfigure Steam with the new executable filename, and Steam will force users to download the files from scratch over and over instead of just the parts that changed.
+
+```
+<sdk-path>\tools\ContentBuilder\content\turbofat-linux
+<sdk-path>\tools\ContentBuilder\content\turbofat-linux\turbofat-linux.pck
+<sdk-path>\tools\ContentBuilder\content\turbofat-linux\turbofat-linux.x86_64
+<sdk-path>\tools\ContentBuilder\content\turbofat-win
+<sdk-path>\tools\ContentBuilder\content\turbofat-win\turbofat.exe
+<sdk-path>\tools\ContentBuilder\content\turbofat-win\turbofat.pck
+```
+
+Next, run and configure the SteamPipeGUI with the appropriate IDs and paths.
+
+  * Run the SteamPipeGUI exe (`<sdk-path>\tools\SteamPipeGui\SteamPipeGUI.exe`)
+  * In the SteamPipeGUI, set the SDK ContentBuilder path to the ContentBuilder path in the SDK you are currently targeting. (`<sdk-path>\tools\ContentBuilder`)
+  * Set the username and password to an account that has access to your Steamworks publisher account.
+  * Enter the App ID for your game (`2213410`)
+  * Click `Add Depot` for each depot you want to upload
+  * Set the correct Depot IDs and the paths to each Depot (`<sdk-path>\tools\ContentBuilder\content\turbofat-win`)
+  * If this is the first time doing this, click "Generate VDFs"
 
 ### Troubleshooting
 
