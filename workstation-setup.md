@@ -76,7 +76,13 @@ Exporting to android requires the creation of certificates and keystore files wh
      -keystore release.keystore -keyalg RSA -keysize 2048 -validity 10000 \
      -alias poobslag
     ```
-    For the keystore properties, I used `CN=Aaron Pieper, OU=Poobslag Software, O=Poobslag Software, L=Clifton, ST=VA, C=US`
+    For the keystore properties, I used `CN=Aaron Pieper, OU=Poobslag Software, O=Poobslag Software, L=Clifton, ST=VA, C=US`. You will be prompted to create a new password. Make this a long, complex password. A malicious actor with the password could sign unauthorized and modified versions of Turbo Fat.
+
+1. Create a `secrets/android.properties` file:
+    ```
+    ANDROID_KEYSTORE_RELEASE_PASSWORD=<keystore-password>
+    ```
+    
 
 ### Setting it up in Godot
 
