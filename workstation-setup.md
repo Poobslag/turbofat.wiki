@@ -94,21 +94,36 @@ Exporting to Android requires setting the Android SDK path in the Godot editor.
 
 ## Exporting to Steam
 
-If you want to upload builds to Steam, you'll need to install the Steamworks SDK, and configure the SteamPipeGUI.
+If you want to upload builds to Steam, you'll need to install the GodotSteam plugin, install the Steamworks SDK, and configure the SteamPipeGUI.
 
   * Download the latest Steamworks SDK from [steamgames.com](https://partner.steamgames.com/downloads/list)
   * Extract the Steamworks SDK into a suitable path (e.g `C:\workspace\steam\steamworks-sdk\`)
   * Extract the Steamworks SDK (`<sdk-path>\tools\SteamPipeGUI.zip`), it can stay in the same folder (`...\tools\SteamPipeGui`)
 
+### Configuring the GodotSteam plugin
+
+GodotSteam requires a custom version of the Godot editor that includes precompiled binaries with Steam integration enabled. This custom version of the editor is provided by the GodotSteam plugin developers and is specifically tailored to work with the plugin.
+
+  * Download the latest Module Precompiles for Godot 3.x for your Godot Editor OS from [godotsteam.com / github.com](https://godotsteam.com/)
+  * Extract the GodotSteam Godot Editor into a suitable path (e.g `C:\Program Files\Godot\3.5.3-steam`)
+  * Download the latest GodotSteam templates from [godotsteam.com / github.com](https://godotsteam.com/)
+  * Extract the GodotSteam templates into a suitable path (e.g `C:\workspace\steam\godotsteam-g353-s159-gs3231-templates`)
+
+### Configuring the Steamworks SDK
+
 The files to upload to Steam should be arranged in the following subfolders. The directory names don't matter, but the filenames should not have a version number. Otherwise with every new release, we will need to reconfigure Steam with the new executable filename, and Steam will force users to download the files from scratch over and over instead of just the parts that changed.
 
 ```
-<sdk-path>\tools\ContentBuilder\content\turbofat-linux
-<sdk-path>\tools\ContentBuilder\content\turbofat-linux\turbofat-linux.pck
-<sdk-path>\tools\ContentBuilder\content\turbofat-linux\turbofat-linux.x86_64
-<sdk-path>\tools\ContentBuilder\content\turbofat-win
-<sdk-path>\tools\ContentBuilder\content\turbofat-win\turbofat.exe
-<sdk-path>\tools\ContentBuilder\content\turbofat-win\turbofat.pck
+<sdk-path>/tools/ContentBuilder/content/turbofat-linux
+<sdk-path>/tools/ContentBuilder/content/turbofat-linux/libgodotsteam.so
+<sdk-path>/tools/ContentBuilder/content/turbofat-linux/libsteam_api.so
+<sdk-path>/tools/ContentBuilder/content/turbofat-linux/turbofat-linux.pck
+<sdk-path>/tools/ContentBuilder/content/turbofat-linux/turbofat-linux.x86_64
+<sdk-path>/tools/ContentBuilder/content/turbofat-win
+<sdk-path>/tools/ContentBuilder/content/turbofat-win/godotsteam.dll
+<sdk-path>/tools/ContentBuilder/content/turbofat-win/steam_api64.dll
+<sdk-path>/tools/ContentBuilder/content/turbofat-win/turbofat.exe
+<sdk-path>/tools/ContentBuilder/content/turbofat-win/turbofat.pck
 ```
 
 Next, run and configure the SteamPipeGUI with the appropriate IDs and paths.
