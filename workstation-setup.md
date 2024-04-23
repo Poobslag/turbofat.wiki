@@ -79,7 +79,7 @@ Exporting to android requires the creation of certificates and keystore files wh
     For the keystore properties, I used `CN=Aaron Pieper, OU=Poobslag Software, O=Poobslag Software, L=Clifton, ST=VA, C=US`. You will be prompted to create a new password. Make this a long, complex password. A malicious actor with the password could sign unauthorized and modified versions of Turbo Fat.
 
 1. Create a `secrets/android.properties` file:
-    ```
+    ```properties
     ANDROID_KEYSTORE_RELEASE_PASSWORD=<keystore-password>
     ```
     
@@ -96,18 +96,24 @@ Exporting to Android requires setting the Android SDK path in the Godot editor.
 
 If you want to upload builds to Steam, you'll need to install the GodotSteam plugin, install the Steamworks SDK, and configure the SteamPipeGUI.
 
-  * Download the latest Steamworks SDK from [steamgames.com](https://partner.steamgames.com/downloads/list)
-  * Extract the Steamworks SDK into a suitable path (e.g `C:\workspace\steam\steamworks-sdk\`)
-  * Extract the Steamworks SDK (`<sdk-path>\tools\SteamPipeGUI.zip`), it can stay in the same folder (`...\tools\SteamPipeGui`)
+1. Download the latest Steamworks SDK from [steamgames.com](https://partner.steamgames.com/downloads/list)
+1. Extract the Steamworks SDK into a suitable path (e.g `C:\workspace\steam\steamworks-sdk\`)
+1. Extract the Steamworks SDK (`<sdk-path>\tools\SteamPipeGUI.zip`), it can stay in the same folder (`...\tools\SteamPipeGui`)
 
 ### Configuring the GodotSteam plugin
 
-GodotSteam requires a custom version of the Godot editor that includes precompiled binaries with Steam integration enabled. This custom version of the editor is provided by the GodotSteam plugin developers and is specifically tailored to work with the plugin.
+1. In the AssetLib tab, install the [GodotSteam GDNative](https://godotengine.org/asset-library/asset/1045) plugin.
+1. Download the latest GodotSteam templates from [godotsteam.com / github.com](https://godotsteam.com/)
+1. Extract the GodotSteam templates into a suitable path (e.g `C:\workspace\steam\godotsteam-g353-s159-gs3231-templates`)
+1. Create a `secrets/steam.properties` file:
+    ```properties
+    GODOTSTEAM_LINUX_DEBUG_TEMPLATE=<godot-steam-templates-path>/godotsteam.353.debug.template.linux.64
+    GODOTSTEAM_LINUX_TEMPLATE=<godot-steam-templates-path>/godotsteam.353.template.linux.64
+    GODOTSTEAM_WIN_DEBUG_TEMPLATE=<godot-steam-templates-path>/godotsteam.353.debug.template.windows.64.exe
+    GODOTSTEAM_WIN_TEMPLATE=<godot-steam-templates-path>/godotsteam.353.template.windows.64.exe
+    ```
 
-  * Download the latest Module Precompiles for Godot 3.x for your Godot Editor OS from [godotsteam.com / github.com](https://godotsteam.com/)
-  * Extract the GodotSteam Godot Editor into a suitable path (e.g `C:\Program Files\Godot\3.5.3-steam`)
-  * Download the latest GodotSteam templates from [godotsteam.com / github.com](https://godotsteam.com/)
-  * Extract the GodotSteam templates into a suitable path (e.g `C:\workspace\steam\godotsteam-g353-s159-gs3231-templates`)
+If the GodotSteam plugin is configured properly, you should see a Steam toaster popup when the game starts, and you should be able to access your community with `<Shift + Tab>`
 
 ### Configuring the Steamworks SDK
 
