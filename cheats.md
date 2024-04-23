@@ -24,6 +24,12 @@
 | ------ | ------------- |
 | BIGFPS | Show/hide frames per second |
 
+# Steam cheats
+
+| Cheat  | Effect        |
+| ------ | ------------- |
+| PAIN-WHISTLE-ELASTIC-UNION | Lock all achievements |
+
 # Practice menu cheats
 
 | Cheat  | Effect        |
