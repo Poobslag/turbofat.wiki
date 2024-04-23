@@ -134,13 +134,13 @@ The files to upload to Steam should be arranged in the following subfolders. The
 
 Next, run and configure the SteamPipeGUI with the appropriate IDs and paths.
 
-  * Run the SteamPipeGUI exe (`<sdk-path>\tools\SteamPipeGui\SteamPipeGUI.exe`)
-  * In the SteamPipeGUI, set the SDK ContentBuilder path to the ContentBuilder path in the SDK you are currently targeting. (`<sdk-path>\tools\ContentBuilder`)
-  * Set the username and password to an account that has access to your Steamworks publisher account.
-  * Enter the App ID for your game (`2213410`)
-  * Click `Add Depot` for each depot you want to upload
-  * Set the correct Depot IDs and the paths to each Depot (`<sdk-path>\tools\ContentBuilder\content\turbofat-win`)
-  * If this is the first time doing this, click "Generate VDFs"
+1. Run the SteamPipeGUI exe (`<sdk-path>\tools\SteamPipeGui\SteamPipeGUI.exe`)
+1. In the SteamPipeGUI, set the SDK ContentBuilder path to the ContentBuilder path in the SDK you are currently targeting. (`<sdk-path>\tools\ContentBuilder`)
+1. Set the username and password to an account that has access to your Steamworks publisher account.
+1. Enter the App ID for your game (`2213410`)
+1. Click `Add Depot` for each depot you want to upload
+1. Set the correct Depot IDs and the paths to each Depot (`<sdk-path>\tools\ContentBuilder\content\turbofat-win`)
+1. If this is the first time doing this, click "Generate VDFs"
 
 ### Troubleshooting
 
