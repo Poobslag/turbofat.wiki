@@ -71,6 +71,23 @@ Monthly releases are less frequent and involve some extra steps.
 
 Announce the release on Discord and Twitter.
 
+## Releasing to Steam
+
+This process is still new, and these instructions will change.
+
+* Change to the steam branch, by running `git checkout steam`.
+* Rebase the steam branch with the main branch, by running `git rebase main`.
+* Quit the Godot editor, and run `./generate-export-presets.sh` to update the version number. Use a round version number like 'v0.1100'.
+* Add and force push the resulting changes to GitHub with a comment like `Update version to 0.1100`.
+* In the Export Presets Dialog select Export All -> Release
+* Run the `package.sh` script to assemble the export results into artifacts suitable for uploading to Steam.
+* extract the `<turbofat-dir>\project\export\windows-steam\turbofat-win-v0.1100.zip` file to `<sdk-dir>\tools\ContentBuilder\content\turbofat-win`
+* rename the `.exe` and `.pck` files to `turbofat.exe` and `turbofat.pck`
+* extract the `<turbofat-dir>\project\export\linux-x11-steam\turbofat-linux-v0.8500.zip` file to `<sdk-dir>\tools\ContentBuilder\content\turbofat-linux`
+* rename the `.pck` and `.x86_64` files to `turbofat-linux.pck` and `turbofat-linux.x86_64`
+* Launch SteamWorksGUI, and uploading the resulting build to Steam.
+* In SteamWorks, navigate to SteamPipe -> Builds and assign the new builds to a branch.
+
 # Milestone Releases
 
 Milestone releases are less frequent and involve some extra steps.
