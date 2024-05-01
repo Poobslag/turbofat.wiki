@@ -11,3 +11,4 @@ Refactoring week occurs every two months. It's good for code to have time to res
 * `credits-director.gd` for loops are unnecessarily using `for i in...` when they could just use `for credit in...` because they never need the numeric value
 * Reorder `graphics-settings` json dict; maybe other settings too. Probably alphabetical.
 * Use `ui_click` in more places that use mouse handling code.
+* Steam linux files should just be `turbofat.pck`, not `turbofat-linux.pck`
