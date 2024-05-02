@@ -12,3 +12,4 @@ Refactoring week occurs every two months. It's good for code to have time to res
 * Reorder `graphics-settings` json dict; maybe other settings too. Probably alphabetical.
 * Use `ui_click` in more places that use mouse handling code.
 * Steam linux files should just be `turbofat.pck`, not `turbofat-linux.pck`
+* Gut tests trigger fullscreen mode. Part way through the tests running, the test window becomes fullscreen.
