@@ -2,9 +2,6 @@ Refactoring week occurs every two months. It's good for code to have time to res
 
 # Refactoring backlog
 
-* `chat-narrator.chat` has an unusual structure, referencing `#narrator#` in the chat lines. Is this valid?
-* Reorder `graphics-settings` json dict; maybe other settings too. Probably alphabetical.
-* Gut tests trigger fullscreen mode. Part way through the tests running, the test window becomes fullscreen.
 * `credits-director.gd` for loops are unnecessarily using `for i in...` when they could just use `for credit in...` because they never need the numeric value
 ----------
 * Move `free-roam-sensei.gd`, `free-roam-player.gd`, other free roam logic out of `/src/main`. This stuff is only used in the free roam demos, it does not belong in our released game code.
