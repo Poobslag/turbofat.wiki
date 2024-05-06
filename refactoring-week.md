@@ -2,7 +2,6 @@ Refactoring week occurs every two months. It's good for code to have time to res
 
 # Refactoring backlog
 
-* Reuse `DiagonalParticles.tscn` in more places, such as the Puzzle or CareerUi scenes.
 * Use `ui_click` in more places that use mouse handling code.
 * Steam linux files should just be `turbofat.pck`, not `turbofat-linux.pck`
 ----------
