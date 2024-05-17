@@ -7,3 +7,4 @@ Refactoring week occurs every two months. It's good for code to have time to res
 * `pinup-scrollers.gd` mentions `an enum from` instead of just `enum from` ... there are probably other small deviations from our comment conventions elsewhere as well
 * SfxDeconflicter has some redundant code specifying `not player is AudioStreamPlayer2D and not player is AudioStreamPlayer2D`
 * Extract common enums from CandyButtonH3, CandyButtonH4
+* Some of our code documents keys/arrays as `(Array)` instead of a more specific `(Array, int)` or other types.
