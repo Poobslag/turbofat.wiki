@@ -6,3 +6,4 @@ Refactoring week occurs every two months. It's good for code to have time to res
 * `chatscript-table-demo.gd` documents a dictionary key as `(Creatures.Mood)` in contrast with other places which say `(int) Enum from Creature.Mood`
 * `pinup-scrollers.gd` mentions `an enum from` instead of just `enum from` ... there are probably other small deviations from our comment conventions elsewhere as well
 * SfxDeconflicter has some redundant code specifying `not player is AudioStreamPlayer2D and not player is AudioStreamPlayer2D`
+* Extract common enums from CandyButtonH3, CandyButtonH4
