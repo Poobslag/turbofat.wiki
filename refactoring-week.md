@@ -8,3 +8,4 @@ Refactoring week occurs every two months. It's good for code to have time to res
 * SfxDeconflicter has some redundant code specifying `not player is AudioStreamPlayer2D and not player is AudioStreamPlayer2D`
 * Extract common enums from CandyButtonH3, CandyButtonH4
 * Some of our code documents keys/arrays as `(Array)` instead of a more specific `(Array, int)` or other types.
+* Gut tests print a few messages we should investigate: `<test-career-rewinder.gd> [Orphans]:  1 new orphan...` `<test-player-save-upgrader.gd> Warn:  Float/Int comparison...` `<test-piece-type.gd> [WARNING]:  Warn:  Float/Int comparison...` `<test-line-clearer.gd> [Orphans]:  1 new orphan in script.`
