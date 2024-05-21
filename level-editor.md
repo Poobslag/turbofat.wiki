@@ -92,7 +92,7 @@ the player with the expectation of them getting 150 lines. That '150 lines' is t
   * **triggers:** Triggers which cause strange things to happen during a level.
     * **triggers.phase:** `piece_written n=1,3,5...`, `timer_0`
     * **triggers.phase.before_start** Fires before the level even starts.
-    * **triggers.phase.box_built:** `box_built`, `box_built cake`, `box_built snack`
+    * **triggers.phase.box_built:** `box_built`, `box_built cake`, `box_built snack`, `box_built pink`, `box_built cake_jlo`
     * **triggers.phase.combo_ended:** `combo_ended`, `combo_ended combo=5...`
     * **triggers.phase.initial_rotated_<direction>:** `initial_rotated_180`, `initial_rotated_left`, `initial_rotated_right`
     * **triggers.phase.line_cleared:** `line_cleared n=25`, `line_cleared y=0-2`, `line_cleared combo=5,7,9...`, `line_cleared score=1000`
