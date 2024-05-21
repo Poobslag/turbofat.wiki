@@ -11,3 +11,4 @@ Refactoring week occurs every two months. It's good for code to have time to res
 * Gut tests print a few messages we should investigate: `<test-career-rewinder.gd> [Orphans]:  1 new orphan...` `<test-player-save-upgrader.gd> Warn:  Float/Int comparison...` `<test-piece-type.gd> [WARNING]:  Warn:  Float/Int comparison...` `<test-line-clearer.gd> [Orphans]:  1 new orphan in script.`
 * The level editor page should specify defaults. For some options like `blocks_during.shuffle_filled_lines: bag, none, slice`, it's unclear what the default value would be, and tracking it down involves going through a lot of code.
 * The level editor saves levels in a slightly different order than most of them are currently stored, resulting in churn if we open a level file and then save it. We should re-save all files with the level editor order.
+* CandyButtons 'ButtonShape' and 'ButtonColor' are kind of wordy. How about 'Pattern' and 'Hue'?
