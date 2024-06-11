@@ -17,3 +17,4 @@ Refactoring week occurs every two months. It's good for code to have time to res
 * PracticeMenu's VBoxContainer should be within 'Panel'. Panel should be called 'DropPanel'.
 * Some of our Autoload Singletons like "CreatureEditorLibrary" or "CareerLevelLibrary" could maybe be only loaded in specific scenes? Would this save on resources in some way?
 * MoneyLabel has a signal method `func on_...` which should be `func _on_...`
+* A lot of tweens like `ProgressBoardPlayer` and `ProgressBoardClock` are onready variables, when I don't think they need to be
