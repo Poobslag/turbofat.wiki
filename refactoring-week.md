@@ -16,3 +16,4 @@ Refactoring week occurs every two months. It's good for code to have time to res
 * settings-keybinds-control.gd has some big long ugly `$PresetScrollContainer/CenterContainer/VBoxContainer/HardDrop` paths which spill across multiple lines. Can we find a more sensible design here, to get rid of these long lines?
 * PracticeMenu's VBoxContainer should be within 'Panel'. Panel should be called 'DropPanel'.
 * Some of our Autoload Singletons like "CreatureEditorLibrary" or "CareerLevelLibrary" could maybe be only loaded in specific scenes? Would this save on resources in some way?
+* MoneyLabel has a signal method `func on_...` which should be `func _on_...`
