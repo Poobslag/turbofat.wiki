@@ -21,3 +21,4 @@ Refactoring week occurs every two months. It's good for code to have time to res
 * A few places like `landmark.gd` and `chalkboard-title.gd` could preload values in constants. Would this be better for performance or memory?
 * Different sizes of candy buttons have a lot of copy/paste code for things like "make us blue if we're hovered" which could probably be cleverly extracted into helper child nodes
 * "HoverSound" is in about 8 different places, which means if we want to change something like its volume it's very hard to do. Can we extract this somehow?
+* Alphabetize "extract_localizables_from" stuff in `extract-localizables-button.gd`
