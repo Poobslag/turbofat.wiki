@@ -85,7 +85,7 @@ This process is still new, and these instructions will change.
 * rename the `.exe` and `.pck` files to `turbofat.exe` and `turbofat.pck`
 * extract the `<turbofat-dir>\project\export\linux-x11-steam\turbofat-linux-v0.8500.zip` file to `<sdk-dir>\tools\ContentBuilder\content\turbofat-linux`
 * rename the `.pck` and `.x86_64` files to `turbofat.pck` and `turbofat.x86_64`
-* Launch SteamWorksGUI, and uploading the resulting build to Steam.
+* Launch SteamPipeGUI and uploading the resulting build to Steam.
 * In SteamWorks, navigate to SteamPipe -> Builds and assign the new builds to a branch.
 
 # Milestone Releases
