@@ -2,7 +2,6 @@ Refactoring week occurs every two months. It's good for code to have time to res
 
 # Refactoring backlog
 
-* CandyButtons 'ButtonShape' and 'ButtonColor' are kind of wordy. How about 'Pattern' and 'Hue'?
 * PracticeMenu's VBoxContainer should be within 'Panel'. Panel should be called 'DropPanel'.
 * SfxDeconflicter has some redundant code specifying `not player is AudioStreamPlayer2D and not player is AudioStreamPlayer2D`
 ----------------------------------------
