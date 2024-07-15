@@ -2,14 +2,6 @@ Refactoring week occurs every two months. It's good for code to have time to res
 
 # Refactoring backlog
 
-* MoneyLabel has a signal method `func on_...` which should be `func _on_...`
-* Alphabetize "extract_localizables_from" stuff in `extract-localizables-button.gd`
-* Comment tweaks:
-  * `chatscript-table-demo.gd` documents a dictionary key as `(Creatures.Mood)` in contrast with other places which say `(int) Enum from Creature.Mood`
-  * `pinup-scrollers.gd` mentions `an enum from` instead of just `enum from` ... there are probably other small deviations from our comment conventions elsewhere as well
-  * wallpaper-border.shader's header comment is below `shader_type` where most shader's header comments are above `shader_type`.
-  * Some of our code documents keys/arrays as `(Array)` instead of a more specific `(Array, int)` or other types.
-* A lot of tweens like `ProgressBoardPlayer` and `ProgressBoardClock` are onready variables, when I don't think they need to be
 * CandyButtons 'ButtonShape' and 'ButtonColor' are kind of wordy. How about 'Pattern' and 'Hue'?
 * PracticeMenu's VBoxContainer should be within 'Panel'. Panel should be called 'DropPanel'.
 * SfxDeconflicter has some redundant code specifying `not player is AudioStreamPlayer2D and not player is AudioStreamPlayer2D`
