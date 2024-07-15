@@ -2,9 +2,6 @@ Refactoring week occurs every two months. It's good for code to have time to res
 
 # Refactoring backlog
 
-* PracticeMenu's VBoxContainer should be within 'Panel'. Panel should be called 'DropPanel'.
-* SfxDeconflicter has some redundant code specifying `not player is AudioStreamPlayer2D and not player is AudioStreamPlayer2D`
-----------------------------------------
 * "HoverSound" is in about 8 different places, which means if we want to change something like its volume it's very hard to do. Can we extract this somehow?
 * We have multiple 'assign_default_dialog_dir' methods floating around which is confusing, especially since one is a reusable utility method which is never reused.
 * A few places like `landmark.gd` and `chalkboard-title.gd` could preload values in constants. Would this be better for performance or memory?
