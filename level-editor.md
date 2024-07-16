@@ -2,11 +2,11 @@
 
 The level editor can be accessed from the main menu, or by launching the `LevelEditor` scene directly. This editor is still very unstable and omits some very basic UI features. Bad things will happen if you type invalid json. You can lose all of your data if you forget to save; it will not prompt you. Hopefully I'll improve it some day, but my first priority is finishing the game and making it fun.
 
-![Level editor screenshot](https://raw.githubusercontent.com/wiki/Poobslag/turbofat/images/level-editor.png)
+![Level editor screenshot](https://github.com/user-attachments/assets/5908cf43-5f75-4cad-b856-dfd6e62787b3)
 
 ## Left panel: Palette
 
-The left panel provides a palette of pieces which can be dragged to the playfield to the right. The **Rot** button rotates the pieces, while the **Chg** button changes the snack/vegetable blocks into other varieties.
+The left panel provides a palette of pieces which can be dragged to the playfield to the right. The **🔄** button rotates the pieces, while the **⬅️** **➡️** buttons change the snack/vegetable blocks into other varieties.
 
 ## Center panel: Playfield
 
