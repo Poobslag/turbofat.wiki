@@ -2,7 +2,6 @@ Refactoring week occurs every two months. It's good for code to have time to res
 
 # Refactoring backlog
 
-* A few places like `landmark.gd` and `chalkboard-title.gd` could preload values in constants. Would this be better for performance or memory?
 * The level editor wiki page should specify defaults. For some options like `blocks_during.shuffle_filled_lines: bag, none, slice`, it's unclear what the default value would be, and tracking it down involves going through a lot of code.
 * Extract common enums from CandyButtonH3, CandyButtonH4
 ----------------------------------------
