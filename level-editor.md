@@ -47,8 +47,8 @@ Scenarios are stored in json files which define things how you win, how you lose
     * **blocks_during.line_clear_type:** Whether lines drop when the player clears a line. `default`, `float`, `float_fall` _(Default: default)_
     * **blocks_during.pickup_type:** Whether pickups move with blocks. `default`, `float`, `float_regen` _(Default: default)_
     * **blocks_during.refresh_on_top_out:** If true, the playfield is restored to its initial state when the player tops out. _(Default: false)_
-    * **blocks_during.shuffle_filled_lines:** `bag`, `none`, `slice` _(Default: none)_
-    * **blocks_during.shuffle_inserted_lines:** `bag`, `none`, `slice` _(Default: none)_
+    * **blocks_during.shuffle_filled_lines:** `bag`, `none`, `slice` _(Default: bag)_
+    * **blocks_during.shuffle_inserted_lines:** `bag`, `none`, `slice` _(Default: bag)_
     * **fill_lines 0:** If assigned, blank lines will be filled from the specified tile set. _(Default: '')_
   * **color_string:** Level button color. This is usually random, but for rank mode we use specific colors. `red`, `blue`. _(Default: '')_
   * **combo_break:** Things that disrupt the player's combo. `veg_row` _(Default: [])_
@@ -66,8 +66,8 @@ Scenarios are stored in json files which define things how you win, how you lose
     * `no_clear_on_finish`: When finishing the level, all lines are not automatically cleared. _(Default: clear_on_finish)_
     * `enhance_combo_fx`: Makes the combo visuals more noticable. Used in combo-centric tutorials so that the player can more easily tell when they need to maintain a combo. _(Default: false)_
     * `non_interactive`: For non-interactive tutotirla levels which don't let the player do anything. _(Default: false)_
-    * `suppress_piece_rotation`: Prevents the player from rotating pieces. `none`, `rotation`, `rotation_and_signals`. `_(Default: none)_
-    * `suppress_piece_initial_rotation`: Prevents the player from rotating pieces, or from performing initial rotation.  `none`, `rotation`, `rotation_and_signals`. _(Default: none)_
+    * `suppress_piece_rotation`: Prevents the player from rotating pieces. `none`, `rotation`, `rotation_and_signals`. `_(Default: rotation)_
+    * `suppress_piece_initial_rotation`: Prevents the player from rotating pieces, or from performing initial rotation.  `none`, `rotation`, `rotation_and_signals`. _(Default: rotation)_
     * `start_level ultra_normal`: When the level is restarted, a different level is swapped in instead. Used for tutorials. _(Default: '')_
     * `tile_set veggie`: Affects the blocks' appearance (and sometimes behavior). `default`, `veggie`, `diagram`. _(Default: default)_
     * `tutorial`: For tutorial levels. Affects UI behavior. _(Default: false)_
