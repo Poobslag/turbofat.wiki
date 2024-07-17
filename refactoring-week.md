@@ -2,9 +2,6 @@ Refactoring week occurs every two months. It's good for code to have time to res
 
 # Refactoring backlog
 
-* Extract common enums from CandyButtonH3, CandyButtonH4
-----------------------------------------
-* The level editor saves levels in a slightly different order than most of them are currently stored, resulting in churn if we open a level file and then save it. We should re-save all files with the level editor order.
 * Can we reuse LayoutContainer in more places? I remember trying to keep things manually centered for some reason, and it was difficult.
 * Different sizes of candy buttons have a lot of copy/paste code for things like "make us blue if we're hovered" which could probably be cleverly extracted into helper child nodes
 ----------------------------------------
