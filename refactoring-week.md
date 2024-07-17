@@ -2,9 +2,6 @@ Refactoring week occurs every two months. It's good for code to have time to res
 
 # Refactoring backlog
 
-* Can we reuse LayoutContainer in more places? I remember trying to keep things manually centered for some reason, and it was difficult.
-* Different sizes of candy buttons have a lot of copy/paste code for things like "make us blue if we're hovered" which could probably be cleverly extracted into helper child nodes
-----------------------------------------
 * settings-keybinds-control.gd has some big long ugly `$PresetScrollContainer/CenterContainer/VBoxContainer/HardDrop` paths which spill across multiple lines. Can we find a more sensible design here, to get rid of these long lines?
 * Gut tests print a few messages we should investigate: `<test-career-rewinder.gd> [Orphans]: 1 new orphan...` `<test-player-save-upgrader.gd> Warn: Float/Int comparison...` `<test-piece-type.gd> [WARNING]: Warn: Float/Int comparison...` `<test-line-clearer.gd> [Orphans]: 1 new orphan in script.`
 * When adding a CandyButton to a scene and saving, a lot of unnecessary GradientTexture2D and ShaderMaterial instances are added too. We can revert these with a manual editor step. Can we automate this or prevent it from happening?
