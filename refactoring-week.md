@@ -5,3 +5,4 @@ Refactoring week occurs every two months. It's good for code to have time to res
 * We could get rid of a lot of edge cases if "eye_rgb" wasn't a compound property, but instead just had "eye_rgb_0" and "eye_rgb_1"
 * Multiple places use `level-grade-labels.gd`, this could be extracted into a scene
 * level-select-button.gd has an unnecessary `pass` after `push_warning` call. Maybe other gdscript code has unnecessary `pass` statements as well.
+* Can we get rid of 'SqueakButtonHelper' somehow? How does simplebox gui do it? https://azagaya.itch.io/simplebox-gui
