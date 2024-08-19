@@ -247,7 +247,7 @@ Chatscript filenames in career mode follow a naming convention, which causes the
   * `intro-level.chat`: Plays before the intro level
   * `intro-level-end.chat`: Plays after the intro level
   * `010-b.chat`, `100-end.chat`: An interlude which plays before or after a puzzle in career mode. The name has several parts:
-    * `010-...`: Numeric siblings are always played in ascending order (000, 010, 011, 020...). Nodes starting with a number 100 or greater are post-boss cutscenes, and will not play unless the player has cleared the region's boss level.
+    * `010-...`: Numeric siblings are always played in ascending order (000, 010, 011, 020...). Nodes starting with a number 100-199 are post-boss cutscenes, and will not play unless the player has cleared the region's boss level. Nodes starting with a number 200-299 are post-epilogue cutscenes, and the epilogue will play before them (if an epilogue exists.)
     * `...-b-...`: Alphabetic siblings are played in random order (c, a, b...).
     * `-end...`: The suffix 'end' indicates that the cutscene plays after a puzzle. If the suffix is not present, the cutscene will play before a puzzle.
   * `boss-level.chat`: Plays before the boss level.
