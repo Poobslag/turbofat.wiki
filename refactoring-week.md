@@ -7,3 +7,4 @@ Refactoring week occurs every two months. It's good for code to have time to res
 * level-select-button.gd has an unnecessary `pass` after `push_warning` call. Maybe other gdscript code has unnecessary `pass` statements as well.
 * Can we get rid of 'SqueakButtonHelper' somehow? How does simplebox gui do it? https://azagaya.itch.io/simplebox-gui
 * MusicPlayer and CareerMusic are slightly out of sync, using words like 'bgm_id' versus 'music_id', and sometimes 'song'. We should change 'bgm' and 'song' to 'music' globally so they all use the same term.
+* MusicPlayer and CareerMusic are slightly out of sync, using words like 'menu_music' versus 'chill_music', and 'puzzle_music' versus 'upbeat_music'. We should change 'chill/upbeat' to 'menu/puzzle' globally so they all use the same term.
