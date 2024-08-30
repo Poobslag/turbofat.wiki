@@ -57,6 +57,7 @@ Scenarios are stored in json files which define things how you win, how you lose
   * **finish_condition:** How the player finishes. When the player finishes, they can't play anymore, and the level just ends. It should be used for limits such as serving 5 customers or clearing 10 lines.
     * **finish_condition.type:** `customers`, `lines`, `none`, `pieces`, `score`, `time_over`, `time_under`. _(Default: none)_
     * **finish_condition.value:** `5`, `60`, `1000`. _(Default: 0)_
+  * **icons:** Icons shown when selecting a level which warn the player about gimmicks. `carrot`, `mole`, `shark`, `onion`, `spear`, `piece_j`, `piece_l`, `piece_o`, `piece_p`, `piece_q`, `piece_t`, `piece_u`, `piece_v`, `piece_s`, `piece_z`, `piece_c`, `piece_k`, `snack_box`, `cake_box`, `veggie`, `basic`, `slow`, `fast`, `dig`, `surprising`, `annoying`, `confusing`, `sneaky`, `narrow`, `blind`, `stop`, `turn`
   * **input_replay:** A set of computer-controlled piece inputs. This is used to steer pieces around during tutorials, and will prevent the player from controlling the piece. _(Default: [])_
   * **lose_condition:** How the player loses. For some levels, the player might lose in the middle of a level if they don't make enough blocks, or don't play quickly enough.
     * `top_out 1`, `top_out 999999`: Player loses if they top out too many times. _(Default: top_out 3)_
