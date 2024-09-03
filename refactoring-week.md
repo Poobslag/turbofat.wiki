@@ -2,7 +2,6 @@ Refactoring week occurs every two months. It's good for code to have time to res
 
 # Refactoring backlog
 
-* The 'creature saved' signal is a little messy; it is currently only emitted by pressing the save button, and it should probably have a better name like 'creature_save_button_pressed'
 * ReleaseToolkit would be nice if you could just hit one button and see the results, sort of like unit tests
 ----
 * We could get rid of a lot of edge cases if "eye_rgb" wasn't a compound property, but instead just had "eye_rgb_0" and "eye_rgb_1"
