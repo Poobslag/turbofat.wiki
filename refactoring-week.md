@@ -2,7 +2,6 @@ Refactoring week occurs every two months. It's good for code to have time to res
 
 # Refactoring backlog
 
-* MusicPlayer and CareerMusic are slightly out of sync, using words like 'bgm_id' versus 'music_id', and sometimes 'song'. We should change 'bgm' and 'song' to 'music' globally so they all use the same term.
 * The 'creature saved' signal is a little messy; it is currently only emitted by pressing the save button, and it should probably have a better name like 'creature_save_button_pressed'
 * ReleaseToolkit would be nice if you could just hit one button and see the results, sort of like unit tests
 ----
