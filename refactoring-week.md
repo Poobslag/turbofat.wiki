@@ -2,4 +2,4 @@ Refactoring week occurs every two months. It's good for code to have time to res
 
 # Refactoring backlog
 
-* _The refactoring backlog is empty. Hooray!_
+* Source code is in `/puzzle/level` but assets are in `/puzzle/levels`. Does this make sense? Why should one be pluralized?
