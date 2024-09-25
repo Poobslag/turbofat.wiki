@@ -5,3 +5,4 @@ Refactoring week occurs every two months. It's good for code to have time to res
 * Source code is in `/puzzle/level` but assets are in `/puzzle/levels`. Does this make sense? Why should one be pluralized?
 * `test-level-settings-upgrader.gd`  should contain the backwards compatibility tests currently in `test-level-settings.gd`
 * CareerRegion could use a utility method like `all_level_ids()` which includes the boss level and intro level, i think a few places could use it.
+* Redesign 'RankCriteria' to be less crazy -- it currently calls to 'copy_from', 'fill_missing_thresholds' and 'calculate_rank' just for common use cases.
