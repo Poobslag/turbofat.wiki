@@ -80,15 +80,7 @@ Scenarios are stored in json files which define things how you win, how you lose
     * `no_suppress_repeat_piece`: Disables the behavior where the bag algorithm avoids repeat pieces. _(Default: suppress_repeat_piece)_
   * **rank:** Tweaks to rank calculation.
     * **rank.box_factor**: Multiplier for the expected box_score_per_line. '3.0' means the player needs 3x the usual box points per line to get a good rank. _(Default: 1.0)_
-    * **rank.combo_factor**: Multiplier for the expected combo_score_per_line. '3.0' means the player needs 3x the usual combo box points per line to get a good rank. _(Default: 1.0)_
-    * **rank.customer_combo**: Expected combo per customer. _(Default: 0)_
-    * **rank.extra_seconds_per_piece**: Extra time it takes an expert to move the piece where it belongs. _(Default: 0)_
-    * **rank.hide_boxes_rank**: Hide the player's rating for making boxes on the end-of-level results screen. Also available are `hide_boxes_rank`, `hide_combos_rank`, `hide_lines_rank`, `hide_pickups_rank`, `hide_pieces_rank`, `hide_speed_rank`
-    * **rank.leftover_lines**: Expected leftover lines. _(Default: 0)_
-    * **rank.master_pickup_score**: Expected bonus score for pickups. _(Default: 0)_
-    * **rank.master_pickup_score_per_line**: Expected bonus score per line awarded for pickups. _(Default: 0)_
-    * **rank.preplaced_pieces**: Extra time it takes an expert to move the piece where it belongs. _(Default: 0)_
-    * **rank.show_pickups_rank**: Show the player's rating for collecting pickups on the end-of-level results screen. Also available are `show_boxes_rank`, `show_combos_rank`, `show_lines_rank`, `show_pickups_rank`, `show_pieces_rank`, `show_speed_rank`.
+    * **rank.rank_criteria**: Thresholds for getting different grades: `rank_criteria m=3350 s-=580`. Criteria can be specified for all grades: `M`, `SSS`, `SS+`. However for consistency, it's recommended to only specify an `M` grade in which case the rest are extrapolated.
     * **rank.skip_results**: Skip the results screen. Used for tutorials. _(Default: false)_
     * **rank.success_bonus**: Bonus rank given if the player achieves the level's success condition. Useful when designing levels where achieving a score of 1,000 is an A grade, but failing with a score of 999 is also an A grade. This property gives the player a little bump in rank so achieving the target score will always result in a higher grade. _(Default: 0)_
     * **rank.unranked**: Player is not given a rank for this level. _(Default: false)_
