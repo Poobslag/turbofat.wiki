@@ -9,3 +9,4 @@ Refactoring week occurs every two months. It's good for code to have time to res
 * LevelHistory.level_names() definitely returns level IDs, and a few places who call it have variables which should be something like 'level_id' instead too. Levels have names, but level history doesn't care about those
 * Some `.wav` files are in `/src`. We should detect this in our delint script
 * We use "BossLevelButtonScene" in some places and "BossLevelSelectButtonScene" in others, we should be consistent
+* A few shaders are indented with spaces instead of tabs.
