@@ -10,3 +10,4 @@ Refactoring week occurs every two months. It's good for code to have time to res
 * Some `.wav` files are in `/src`. We should detect this in our delint script
 * We use "BossLevelButtonScene" in some places and "BossLevelSelectButtonScene" in others, we should be consistent
 * A few shaders are indented with spaces instead of tabs.
+* "Career" mode should technically be called "Adventure" mode now... Does that affect all our paths and constants?
