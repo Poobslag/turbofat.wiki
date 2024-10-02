@@ -94,17 +94,16 @@ Exporting to Android requires setting the Android SDK path in the Godot editor.
 
 ## Exporting to Steam
 
-If you want to upload builds to Steam, you'll need to install the GodotSteam plugin, install the Steamworks SDK, and configure the SteamPipeGUI.
+If you want to upload builds to Steam, you'll need to install the GodotSteam pre-compile, install the Steamworks SDK, and configure the SteamPipeGUI.
 
 1. Download the latest Steamworks SDK from [steamgames.com](https://partner.steamgames.com/downloads/list)
 1. Extract the Steamworks SDK into a suitable path (e.g `C:\workspace\steam\steamworks-sdk\`)
 1. Extract the Steamworks SDK (`<sdk-path>\tools\SteamPipeGUI.zip`), it can stay in the same folder (`...\tools\SteamPipeGui`)
 
-### Configuring the GodotSteam plugin
+### Installing the GodotSteam pre-compile
 
-1. In the AssetLib tab, install the [GodotSteam GDNative](https://godotengine.org/asset-library/asset/1045) plugin.
-1. Download the latest GodotSteam templates from [godotsteam.com / github.com](https://godotsteam.com/)
-1. Extract the GodotSteam templates into a suitable path (e.g `C:\workspace\steam\godotsteam-g353-s159-gs3231-templates`)
+1. At the [GodotSteam homepage](https://godotsteam.com/), locate the Godot 3 Precompiled Editor and Templates.
+1. Extract the GodotSteam templates into a suitable path (e.g `C:\workspace\steam\godotsteam-g36-s160-gs327-templates`)
 1. Create a `secrets/steam.properties` file:
     ```properties
     GODOTSTEAM_LINUX_DEBUG_TEMPLATE=<godot-steam-templates-path>/godotsteam.353.debug.template.linux.64
@@ -112,6 +111,7 @@ If you want to upload builds to Steam, you'll need to install the GodotSteam plu
     GODOTSTEAM_WIN_DEBUG_TEMPLATE=<godot-steam-templates-path>/godotsteam.353.debug.template.windows.64.exe
     GODOTSTEAM_WIN_TEMPLATE=<godot-steam-templates-path>/godotsteam.353.template.windows.64.exe
     ```
+1. Extract the GodotSteam executable into a suitable path (e.g `C:\program files\Godot\godotsteam-36`). Create a shortcut to the executable. You will use this instead of the standard Godot executable.
 
 If the GodotSteam plugin is configured properly, you should see a Steam toaster popup when the game starts, and you should be able to access your community with `<Shift + Tab>`
 
@@ -121,12 +121,10 @@ The files to upload to Steam should be arranged in the following subfolders. The
 
 ```
 <sdk-path>/tools/ContentBuilder/content/turbofat-linux
-<sdk-path>/tools/ContentBuilder/content/turbofat-linux/libgodotsteam.so
 <sdk-path>/tools/ContentBuilder/content/turbofat-linux/libsteam_api.so
 <sdk-path>/tools/ContentBuilder/content/turbofat-linux/turbofat-linux.pck
 <sdk-path>/tools/ContentBuilder/content/turbofat-linux/turbofat-linux.x86_64
 <sdk-path>/tools/ContentBuilder/content/turbofat-win
-<sdk-path>/tools/ContentBuilder/content/turbofat-win/godotsteam.dll
 <sdk-path>/tools/ContentBuilder/content/turbofat-win/steam_api64.dll
 <sdk-path>/tools/ContentBuilder/content/turbofat-win/turbofat.exe
 <sdk-path>/tools/ContentBuilder/content/turbofat-win/turbofat.pck
