@@ -13,3 +13,4 @@ Refactoring week occurs every two months. It's good for code to have time to res
 * "Career" mode should technically be called "Adventure" mode now... Does that affect all our paths and constants?
 * We use the terms "boss level" and "goal" somewhat inconsistently, and progress-board-spots.gd even refers to a "finish". We should choose a consistent term, or at least rethink when we use these two terms.
 * `level-rank-achievement.gd` should use `rank_meets_grade` instead of `required_rank_for_grade` to reduce the amount of code needed.
+* Improve the method by which the 'dll' and 'so' files are included in your steam build. Right now they're expected to pre-exist in the /export/ folder which is strange.
