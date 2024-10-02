@@ -11,3 +11,4 @@ Refactoring week occurs every two months. It's good for code to have time to res
 * We use "BossLevelButtonScene" in some places and "BossLevelSelectButtonScene" in others, we should be consistent
 * A few shaders are indented with spaces instead of tabs.
 * "Career" mode should technically be called "Adventure" mode now... Does that affect all our paths and constants?
+* We use the terms "boss level" and "goal" somewhat inconsistently, and progress-board-spots.gd even refers to a "finish". We should choose a consistent term, or at least rethink when we use these two terms.
