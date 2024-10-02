@@ -75,8 +75,13 @@ Announce the release on Discord and Twitter.
 
 This process is still new, and these instructions will change.
 
+* Quit the Godot editor (to avoid `project.godot` conflicts.)
 * Change to the steam branch, by running `git checkout steam`.
 * Merge the steam branch with the main branch, by running `git merge main`.
+* Test the game:
+  * Run the Release Toolkit.
+  * Run the Gut tests.
+  * Launch and play the game.
 * Quit the Godot editor, and run `./generate-export-presets.sh` to update the version number. Use a round version number like 'v0.1100'.
 * Add and force push the resulting changes to GitHub with a comment like `Update version to 0.1100`.
 * In the Export Presets Dialog select Export All -> Release
