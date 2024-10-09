@@ -16,3 +16,4 @@ Refactoring week occurs every two months. It's good for code to have time to res
 * Improve the method by which the 'dll' and 'so' files are included in your steam build. Right now they're expected to pre-exist in the /export/ folder which is strange.
 * FreeRoamUi's SettingsButton can connect to `SettingsMenu._on_Settings_pressed` rather than needing a second redundant `FreeRoamUi._on_SettingsButton_pressed` method
 * `preset-keybind-row.gd` should use onready instead of referring to `$Value` in its methods
+* PuzzleDemo prints a warning message about "level doesn't define rank criteria"; this is referring to the blank level which PuzzleDemo defaults to.
