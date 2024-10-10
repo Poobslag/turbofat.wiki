@@ -17,3 +17,4 @@ Refactoring week occurs every two months. It's good for code to have time to res
 * FreeRoamUi's SettingsButton can connect to `SettingsMenu._on_Settings_pressed` rather than needing a second redundant `FreeRoamUi._on_SettingsButton_pressed` method
 * `preset-keybind-row.gd` should use onready instead of referring to `$Value` in its methods
 * PuzzleDemo prints a warning message about "level doesn't define rank criteria"; this is referring to the blank level which PuzzleDemo defaults to.
+* `results-hud-blueprint.gd` calculates goals in advance, but there's no need anymore. It used to calculate them in advance because the rank calculation process was slow.
