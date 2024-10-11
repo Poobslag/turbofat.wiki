@@ -20,3 +20,4 @@ Refactoring week occurs every two months. It's good for code to have time to res
 * `results-hud-blueprint.gd` calculates goals in advance, but there's no need anymore. It used to calculate them in advance because the rank calculation process was slow.
 * `value: true` -> `value: (bool) true`
 * Instead of "SplashScreen" and "MainMenu" needing to edit SystemButtons's children to hack in their own quit text, SystemButtons should let them specify something similar to SettingsMenu's `quit_type` parameter: "main menu" or "quit"
+* Our project version is in the `.pot` translation templates. We should automate this.
