@@ -8,7 +8,7 @@ Ensure all Gut tests pass. Most importantly, the backwards compatibility tests f
 Apply any community monster updates.
 
 Update the [PO templates and message files](https://github.com/Poobslag/turbofat/wiki/localization#updating-the-po-template):
-  * Run `ReleaseToolkit.tscn` and click `Extract Localizables`
+  * Run `ReleaseToolkit.tscn` and click `Run All`
   * Run `./pybabel-extract.sh`
 
 Quit the Godot editor, and run `./generate-export-presets.sh` to update the version number.
