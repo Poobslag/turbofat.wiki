@@ -24,3 +24,4 @@ Refactoring week occurs every two months. It's good for code to have time to res
 * A lot of the assertions in `test-level-settings.gd` are backwards: `assert_eq(0, settings.rank.rank_criteria.thresholds_by_grade.size())`
 * If ResultsHud just tweened its y coordinate instead of its position, we would have avoided a few small bugs when rearranging its horizontal position.
 * Extract a method from `training_menu.gd` to encompass all of the things you do when a level is loaded. We didn't refresh the level description which caused a bug.
+* We have the 'recalculate ranks on startup' logic disabled for tests because it's too slow, but ideally it would just be faster. Maybe we could cache all of the level settings in memory or something like that.
