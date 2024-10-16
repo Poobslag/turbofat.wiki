@@ -92,6 +92,7 @@ This process is still new, and these instructions will change.
 * rename the `.pck` and `.x86_64` files to `turbofat.pck` and `turbofat.x86_64`
 * Test the exported game before uploading it:
   * Run the `<sdk-dir>\tools\ContentBuilder\content\turbofat.pck` file.
+  * Examine the `<home>\AppData\Roaming\Godot\app_userdata\Turbo Fat\logs\godot.log` file to make sure Steam did not return any errors.
 * Launch SteamPipeGUI and uploading the resulting build to Steam.
 * In SteamWorks, navigate to SteamPipe -> Builds and assign the new builds to a branch.
 
