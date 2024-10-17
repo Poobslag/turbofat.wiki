@@ -26,3 +26,4 @@ Refactoring week occurs every two months. It's good for code to have time to res
 * Extract a method from `training_menu.gd` to encompass all of the things you do when a level is loaded. We didn't refresh the level description which caused a bug.
 * We have the 'recalculate ranks on startup' logic disabled for tests because it's too slow, but ideally it would just be faster. Maybe we could cache all of the level settings in memory or something like that.
 * 'career_mode_finish' is lower-case in our SteamAchievements.tscn definitions. The rest are all upper-case.
+* We've had a few bugs stem from `yield(get_tree(), "idle_frame")` calls. Some of these were resolved by swapping over to `call_deferred`, if it matters, so maybe we should just change all of them.
