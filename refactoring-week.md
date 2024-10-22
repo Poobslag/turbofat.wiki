@@ -29,3 +29,4 @@ Refactoring week occurs every two months. It's good for code to have time to res
 * We've had a few bugs stem from `yield(get_tree(), "idle_frame")` calls. Some of these were resolved by swapping over to `call_deferred`, if it matters, so maybe we should just change all of them.
 * The words "Spanish" and "English" keep hopping around in localizables-extracted.py. Can we sort them?
 * The steam `prepare_level_listeners` and `remove_listener_listeners` would be more intuitively named `connect_level_listeners`/`disconnect_level_listeners`
+* Every steam achievement calls `SteamUtils.is_achievement_achieved(achievement_id)`, this could be streamlined with an `is_achieved()` utility method.
