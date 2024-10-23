@@ -87,11 +87,12 @@ This process is still new, and these instructions will change.
 * In the Export Presets Dialog select Export All -> Release
 * Run the `package.sh` script to assemble the export results into artifacts suitable for uploading to Steam.
 * extract the `<turbofat-dir>\project\export\windows-steam\turbofat-win-v0.1100.zip` file to `<sdk-dir>\tools\ContentBuilder\content\turbofat-win`
-* rename the `.exe` and `.pck` files to `turbofat.exe` and `turbofat.pck`
+* rename the `.exe`, `.pck` and `.bat` files to `turbofat.exe`, `turbofat.pck` and `turbofat-troubleshoot.bat`
+* edit `turbofat-troubleshoot.bat` to point to `turbofat.exe`
 * extract the `<turbofat-dir>\project\export\linux-x11-steam\turbofat-linux-v0.8500.zip` file to `<sdk-dir>\tools\ContentBuilder\content\turbofat-linux`
 * rename the `.pck` and `.x86_64` files to `turbofat.pck` and `turbofat.x86_64`
 * Test the exported game before uploading it:
-  * Run the `<sdk-dir>\tools\ContentBuilder\content\turbofat.pck` file.
+  * Run the `<sdk-dir>\tools\ContentBuilder\content\turbofat-troubleshoot.bat` file.
   * Examine the `<home>\AppData\Roaming\Godot\app_userdata\Turbo Fat\logs\godot.log` file to make sure Steam did not return any errors.
 * Launch SteamPipeGUI and uploading the resulting build to Steam.
 * In SteamWorks, navigate to SteamPipe -> Builds and assign the new builds to a branch.
