@@ -30,3 +30,4 @@ Refactoring week occurs every two months. It's good for code to have time to res
 * The words "Spanish" and "English" keep hopping around in localizables-extracted.py. Can we sort them?
 * The steam `prepare_level_listeners` and `remove_listener_listeners` would be more intuitively named `connect_level_listeners`/`disconnect_level_listeners`
 * Every steam achievement calls `SteamUtils.is_achievement_achieved(achievement_id)`, this could be streamlined with an `is_achieved()` utility method.
+* Simplify the steam delivery process. Currently it involves 4-5 steps. It might be nice if the 'package' process created a 'steam-content' folder with filenames and contents exactly mirroring the `steamworks-sdk\tools\ContentBuilder\content\` folder.
