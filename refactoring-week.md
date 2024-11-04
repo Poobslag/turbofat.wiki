@@ -33,3 +33,4 @@ Refactoring week occurs every two months. It's good for code to have time to res
 * Simplify the steam delivery process. Currently it involves 4-5 steps. It might be nice if the 'package' process created a 'steam-content' folder with filenames and contents exactly mirroring the `steamworks-sdk\tools\ContentBuilder\content\` folder.
 * ResourceCache.substitute_singletons() has some heavily nested logic which could be pulled out until utility methods, like `substitute_singleton` and `initialize_singleton`
 * `settings-keybinds-control.gd` should initialize its child controls as `onready` instead of repeatedly calling get_node
+* Change 'SettingsDialogs.confirm_new_save_slot()` to `SettingsDialogs.show_new_save_slot_confirmation()`. The verb "confirm" is ambiguous, since it could mean the player has already confirmed it, or that we're prompting the player to confirm it.
