@@ -35,3 +35,4 @@ Refactoring week occurs every two months. It's good for code to have time to res
 * `settings-keybinds-control.gd` should initialize its child controls as `onready` instead of repeatedly calling get_node
 * Change 'SettingsDialogs.confirm_new_save_slot()` to `SettingsDialogs.show_new_save_slot_confirmation()`. The verb "confirm" is ambiguous, since it could mean the player has already confirmed it, or that we're prompting the player to confirm it.
 * More places can use the constants such as `SettingsMenu.QUIT_TO_DESKTOP` instead of `SettingsMenu.QuitType.QUIT_TO_DESKTOP`
+* Update `pybabel-extract.sh` automation to preserve `needs-review` flags.
