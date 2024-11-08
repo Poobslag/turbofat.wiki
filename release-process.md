@@ -82,7 +82,7 @@ This process is still new, and these instructions will change.
   * Run the Release Toolkit.
   * Run the Gut tests.
   * Launch and play the game.
-* Quit the Godot editor, and run `./generate-export-presets.sh` to update the version number. Use a round version number like 'v0.1100'.
+* Quit the Godot editor, and run `./generate-export-presets.sh` to update the version number.
 * Add and push the resulting changes to GitHub with a comment like `Update version to 0.1100`.
 * In the Export Presets Dialog select Export All -> Release
 * Run the `package.sh` script to assemble the export results into artifacts suitable for uploading to Steam.
