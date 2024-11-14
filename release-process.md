@@ -58,7 +58,7 @@ Monthly releases are less frequent and involve some extra steps.
 
     * Make the video easier to find:
       * Add the video to the 'Turbo Fat Development Diary' playlist
-      * Post Youtube link to Twitter, Discord, Reddit
+      * Post Youtube link to Bluesky, Twitter, Discord, Reddit
   * Test out the HTML5 release locally; Waterfox works OK (Chrome and FireFox can not run HTML5 games locally.)
   * Perform a 'Weekly Release', as described above.
   * Upload the Windows, Linux, Android and HTML5 releases to itch.io.
@@ -69,7 +69,7 @@ Monthly releases are less frequent and involve some extra steps.
     * Create an 800x450 image
     * Publish
 
-Announce the release on Discord and Twitter.
+Announce the release on Discord, Bluesky and Twitter.
 
 ## Releasing to Steam
 
