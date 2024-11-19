@@ -39,3 +39,4 @@ Refactoring week occurs every two months. It's good for code to have time to res
 * `career-data.reset()` assignments are in a random order; they should be alphabetized like other places
 * alphabetize `show_difficulty_menu`, `show_give_up_confirmation`, `show_adventure_mode_intro` in all contexts. The `reenable-tips.gd` script has them in a different order
 * Warning `...does not define 'M' rank criteria` shows up when giving up on a level. Suppress this warning in some way -- ideally not by squelching the message, but by changing the code's behavior so that the criteria is not calculated, or is calculated based on the level before it's cleared
+* If one of your save slots has an old file, PlayerSave will keep upgrading it every time a new scene is loaded. It should only need to do this upgrade once (and it should save the results)
