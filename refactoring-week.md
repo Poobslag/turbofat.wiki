@@ -37,3 +37,4 @@ Refactoring week occurs every two months. It's good for code to have time to res
 * More places can use the constants such as `SettingsMenu.QUIT_TO_DESKTOP` instead of `SettingsMenu.QuitType.QUIT_TO_DESKTOP`
 * Update `pybabel-extract.sh` automation to preserve `needs-review` flags.
 * `career-data.reset()` assignments are in a random order; they should be alphabetized like other places
+* alphabetize `show_difficulty_menu`, `show_give_up_confirmation`, `show_adventure_mode_intro` in all contexts. The `reenable-tips.gd` script has them in a different order
