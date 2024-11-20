@@ -49,45 +49,46 @@ Scenarios are stored in json files which define things how you win, how you lose
     * **blocks_during.refresh_on_top_out:** If true, the playfield is restored to its initial state when the player tops out. _(Default: false)_
     * **blocks_during.shuffle_filled_lines:** `bag`, `none`, `slice` _(Default: bag)_
     * **blocks_during.shuffle_inserted_lines:** `bag`, `none`, `slice` _(Default: bag)_
-    * **fill_lines 0:** If assigned, blank lines will be filled from the specified tile set. _(Default: '')_
+    * **fill_lines:** If assigned, blank lines will be filled from the specified tile set. `0`, `1`. _(Default: '')_
   * **color_string:** Level button color. This is usually random, but for rank mode we use specific colors. `red`, `blue`. _(Default: '')_
   * **combo_break:** Things that disrupt the player's combo. `veg_row` _(Default: [])_
-    * `pieces 0`, `pieces 1`, `pieces 999999`: Combo breaks if you drop this many pieces without continuing your combo. A value of '0' means you can't build combos. _(Default: pieces 2)_
-    * `veg_row`: Clearing a vegetable row breaks the player's combo.
+    * **pieces 0**, **pieces 1**, **pieces 999999**: Combo breaks if you drop this many pieces without continuing your combo. A value of '0' means you can't build combos. _(Default: pieces 2)_
+    * **veg_row**: Clearing a vegetable row breaks the player's combo.
   * **finish_condition:** How the player finishes. When the player finishes, they can't play anymore, and the level just ends. It should be used for limits such as serving 5 customers or clearing 10 lines.
     * **finish_condition.type:** `customers`, `lines`, `none`, `pieces`, `score`, `time_over`, `time_under`. _(Default: none)_
     * **finish_condition.value:** `5`, `60`, `1000`. _(Default: 0)_
   * **icons:** Icons shown when selecting a level which warn the player about gimmicks. `carrot`, `mole`, `shark`, `onion`, `spear`, `piece_j`, `piece_l`, `piece_o`, `piece_p`, `piece_q`, `piece_t`, `piece_u`, `piece_v`, `piece_s`, `piece_z`, `piece_c`, `piece_k`, `snack_box`, `cake_box`, `veggie`, `basic`, `slow`, `fast`, `dig`, `surprising`, `annoying`, `confusing`, `sneaky`, `narrow`, `blind`, `stop`, `turn`
   * **input_replay:** A set of computer-controlled piece inputs. This is used to steer pieces around during tutorials, and will prevent the player from controlling the piece. _(Default: [])_
   * **lose_condition:** How the player loses. For some levels, the player might lose in the middle of a level if they don't make enough blocks, or don't play quickly enough.
-    * `top_out 1`, `top_out 999999`: Player loses if they top out too many times. _(Default: top_out 3)_
-    * `finish_on_lose`: If the player loses, the 'finish' screen is shown and it is not recorded as a loss. Used for sandbox modes. _(Default: false)_
+    * **top_out**: Player loses if they top out too many times. `1`, `999999`. _(Default: top_out 3)_
+    * **finish_on_lose**: If the player loses, the 'finish' screen is shown and it is not recorded as a loss. Used for sandbox modes. _(Default: false)_
   * **other:** Rules which are unique enough that it doesn't make sense to put them in their own groups.
-    * `after_tutorial`: For levels which follow tutorial levels. Affects UI behavior. _(Default: false)_
-    * `no_clear_on_finish`: When finishing the level, all lines are not automatically cleared. _(Default: clear_on_finish)_
-    * `enhance_combo_fx`: Makes the combo visuals more noticable. Used in combo-centric tutorials so that the player can more easily tell when they need to maintain a combo. _(Default: false)_
-    * `non_interactive`: For non-interactive tutotirla levels which don't let the player do anything. _(Default: false)_
-    * `suppress_piece_rotation`: Prevents the player from rotating pieces. `none`, `rotation`, `rotation_and_signals`. `_(Default: rotation)_
-    * `suppress_piece_initial_rotation`: Prevents the player from rotating pieces, or from performing initial rotation.  `none`, `rotation`, `rotation_and_signals`. _(Default: rotation)_
-    * `start_level ultra_normal`: When the level is restarted, a different level is swapped in instead. Used for tutorials. _(Default: '')_
-    * `tile_set veggie`: Affects the blocks' appearance (and sometimes behavior). `default`, `veggie`, `diagram`. _(Default: default)_
-    * `tutorial`: For tutorial levels. Affects UI behavior. _(Default: false)_
+    * **other.after_tutorial:** For levels which follow tutorial levels. Affects UI behavior. _(Default: false)_
+    * **other.no_clear_on_finish:** When finishing the level, all lines are not automatically cleared. _(Default: clear_on_finish)_
+    * **other.enhance_combo_fx:** Makes the combo visuals more noticable. Used in combo-centric tutorials so that the player can more easily tell when they need to maintain a combo. _(Default: false)_
+    * **other.food_speed:** Food speed factor. Higher speeds make foods disappear faster so the player can see. _(Default: 1.0)_
+    * **other.non_interactive:** For non-interactive tutotirla levels which don't let the player do anything. _(Default: false)_
+    * **other.suppress_piece_rotation:** Prevents the player from rotating pieces. `none`, `rotation`, `rotation_and_signals`. `_(Default: rotation)_
+    * **other.suppress_piece_initial_rotation:** Prevents the player from rotating pieces, or from performing initial rotation.  `none`, `rotation`, `rotation_and_signals`. _(Default: rotation)_
+    * **other.start_level:** When the level is restarted, a different level is swapped in instead. Used for tutorials. `career/ultra_normal`, `tutorial/squish_0`. _(Default: '')_
+    * **other.tile_set:** Affects the blocks' appearance (and sometimes behavior). `default`, `veggie`, `diagram`. _(Default: default)_
+    * **other.tutorial:** For tutorial levels. Affects UI behavior. _(Default: false)_
   * **piece_types:** The selection of pieces provided to the player.
-    * `ordered_start`: If true, the start pieces always appear in the same order instead of being shuffled. _(Default: false)_
-    * `piece_j`: Pieces which show up during a level.  `piece_c`, `piece_d`, `piece_i`, `piece_j`, `piece_k`, `piece_l`, `piece_o`, `piece_p`, `piece_q`, `piece_s`, `piece_t`, `piece_u`, `piece_v`, `piece_z`. _(Default: [])_
-    * `start_piece_j`: Pieces provided at the start of a level. If multiple pieces are specified, they're shuffled. `start_piece_c`, `start_piece_d`, `start_piece_i`, `start_piece_j`, `start_piece_k`, `start_piece_l`, `start_piece_o`, `start_piece_p`, `start_piece_q`, `start_piece_s`, `start_piece_t`, `start_piece_u`, `start_piece_v`, `start_piece_z`. _(Default: [])_
-    * `no_suppress_o_piece`: Disables the behavior where the bag algorithm rerolls the extra piece once if it comes up as an O-Block. _(Default: suppress_o_piece)_
-    * `no_suppress_repeat_piece`: Disables the behavior where the bag algorithm avoids repeat pieces. _(Default: suppress_repeat_piece)_
+    * **ordered_start**: If true, the start pieces always appear in the same order instead of being shuffled. _(Default: false)_
+    * **piece_j**: Pieces which show up during a level.  `piece_c`, `piece_d`, `piece_i`, `piece_j`, `piece_k`, `piece_l`, `piece_o`, `piece_p`, `piece_q`, `piece_s`, `piece_t`, `piece_u`, `piece_v`, `piece_z`. _(Default: [])_
+    * **start_piece_j**: Pieces provided at the start of a level. If multiple pieces are specified, they're shuffled. `start_piece_c`, `start_piece_d`, `start_piece_i`, `start_piece_j`, `start_piece_k`, `start_piece_l`, `start_piece_o`, `start_piece_p`, `start_piece_q`, `start_piece_s`, `start_piece_t`, `start_piece_u`, `start_piece_v`, `start_piece_z`. _(Default: [])_
+    * **no_suppress_o_piece**: Disables the behavior where the bag algorithm rerolls the extra piece once if it comes up as an O-Block. _(Default: suppress_o_piece)_
+    * **no_suppress_repeat_piece**: Disables the behavior where the bag algorithm avoids repeat pieces. _(Default: suppress_repeat_piece)_
   * **rank:** Tweaks to rank calculation.
-    * **rank.box_factor**: Multiplier for the expected box_score_per_line. '3.0' means the player needs 3x the usual box points per line to get a good rank. _(Default: 1.0)_
-    * **rank.rank_criteria**: Thresholds for getting different grades: `rank_criteria m=3350 s-=580`. Criteria can be specified for all grades: `M`, `SSS`, `SS+`. However for consistency, it's recommended to only specify an `M` grade in which case the rest are extrapolated.
-    * **rank.skip_results**: Skip the results screen. Used for tutorials. _(Default: false)_
-    * **rank.success_bonus**: Bonus rank given if the player achieves the level's success condition. Useful when designing levels where achieving a score of 1,000 is an A grade, but failing with a score of 999 is also an A grade. This property gives the player a little bump in rank so achieving the target score will always result in a higher grade. _(Default: 0)_
-    * **rank.unranked**: Player is not given a rank for this level. _(Default: false)_
+    * **rank.box_factor:** Multiplier for the expected box_score_per_line. '3.0' means the player needs 3x the usual box points per line to get a good rank. _(Default: 1.0)_
+    * **rank.rank_criteria:** Thresholds for getting different grades: `rank_criteria m=3350 s-=580`. Criteria can be specified for all grades: `M`, `SSS`, `SS+`. However for consistency, it's recommended to only specify an `M` grade in which case the rest are extrapolated.
+    * **rank.skip_results:** Skip the results screen. Used for tutorials. _(Default: false)_
+    * **rank.success_bonus:** Bonus rank given if the player achieves the level's success condition. Useful when designing levels where achieving a score of 1,000 is an A grade, but failing with a score of 999 is also an A grade. This property gives the player a little bump in rank so achieving the target score will always result in a higher grade. _(Default: 0)_
+    * **rank.unranked:** Player is not given a rank for this level. _(Default: false)_
   * **score:** Rules for scoring points.
-    * **score.veg_points 5**: Bonus points awarded for clearing a row with no boxes. _(Default: 0)_
-    * **score.snack_all 10**: Bonus points awarded for each snack box in a line clear. _(Default: 5)_
-    * **score.cake_all 20**: Bonus points awarded for each cake box in a line clear. _(Default: 10)_
+    * **score.veg_points:** Bonus points awarded for clearing a row with no boxes. `0`, `10`. _(Default: 0)_
+    * **score.snack_all:** Bonus points awarded for each snack box in a line clear. `0`, `10`. _(Default: 5)_
+    * **score.cake_all:** Bonus points awarded for each cake box in a line clear. `0`, `40`. _(Default: 10)_
   * **speed_ups:** Requirements to speed up and make the game harder.
     * **speed_ups.type:** `customers`, `lines`, `none`, `pieces`, `score`, `time_over`, `time_under`. _(Default: none)_
     * **speed_ups.value:** `5`, `60`, `1000`. _(Default: 0)_
@@ -99,7 +100,7 @@ Scenarios are stored in json files which define things how you win, how you lose
     * **success_condition.lenient_value:** A marathon mode might end when the player clears 1,000 lines, but we only grade the player with the expectation of them getting 150 lines. That '150 lines' is the lenient value. `100`, `200`, `500`. _(Default: \<null\>)_
   * **tiles:** Sets of blocks which are shown initially, or appear during the game.
     * **tiles.start:** A set of blocks which is shown initially.
-    * **tiles.0**, **tiles.1:** Alternate set of blocks appear during the game.
+    * **tiles.0** **tiles.1:** Alternate set of blocks appear during the game.
   * **timers:** Timers which cause strange things to happen during a level.
     * **timers.interval:** How frequently the timer should fire, measured in seconds. _(Default: 1.0)_
     * **timers.start:** How long the timer should wait to fire the first time, measured in seconds. _(Default: \<interval\>)_
