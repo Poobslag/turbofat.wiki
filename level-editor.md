@@ -1,6 +1,6 @@
 # Level editor
 
-The level editor can be accessed from the main menu, or by launching the `LevelEditor` scene directly. This editor is still very unstable and omits some very basic UI features. Bad things will happen if you type invalid json. You can lose all of your data if you forget to save; it will not prompt you. Hopefully I'll improve it some day, but my first priority is finishing the game and making it fun.
+The level editor can be accessed through the GodotEditor by launching the `LevelEditor` scene directly. This editor is still very unstable and omits some very basic UI features. Bad things will happen if you type invalid json. You can lose all of your data if you forget to save; it will not prompt you. It would be nice to improve it some day, but it is a low priority next to making the game more fun.
 
 ![Level editor screenshot](https://github.com/user-attachments/assets/5908cf43-5f75-4cad-b856-dfd6e62787b3)
 
