@@ -67,12 +67,13 @@ Scenarios are stored in json files which define things how you win, how you lose
     * **other.no_clear_on_finish:** When finishing the level, all lines are not automatically cleared. _(Default: clear_on_finish)_
     * **other.enhance_combo_fx:** Makes the combo visuals more noticable. Used in combo-centric tutorials so that the player can more easily tell when they need to maintain a combo. _(Default: false)_
     * **other.food_speed:** Food speed factor. Higher speeds make foods disappear faster so the player can see. _(Default: 1.0)_
-    * **other.non_interactive:** For non-interactive tutotirla levels which don't let the player do anything. _(Default: false)_
+    * **other.non_interactive:** For non-interactive tutorial levels which don't let the player do anything. _(Default: false)_
     * **other.suppress_piece_rotation:** Prevents the player from rotating pieces. `none`, `rotation`, `rotation_and_signals`. `_(Default: rotation)_
     * **other.suppress_piece_initial_rotation:** Prevents the player from rotating pieces, or from performing initial rotation.  `none`, `rotation`, `rotation_and_signals`. _(Default: rotation)_
     * **other.start_level:** When the level is restarted, a different level is swapped in instead. Used for tutorials. `career/ultra_normal`, `tutorial/squish_0`. _(Default: '')_
     * **other.tile_set:** Affects the blocks' appearance (and sometimes behavior). `default`, `veggie`, `diagram`. _(Default: default)_
     * **other.tutorial:** For tutorial levels. Affects UI behavior. _(Default: false)_
+    * **other.vertical_line_pieces:** Makes line pieces vertical, for levels where horizontal line pieces will cause a top out. _(Default: false)_
   * **piece_types:** The selection of pieces provided to the player.
     * **ordered_start**: If true, the start pieces always appear in the same order instead of being shuffled. _(Default: false)_
     * **piece_j**: Pieces which show up during a level.  `piece_c`, `piece_d`, `piece_i`, `piece_j`, `piece_k`, `piece_l`, `piece_o`, `piece_p`, `piece_q`, `piece_s`, `piece_t`, `piece_u`, `piece_v`, `piece_z`. _(Default: [])_
