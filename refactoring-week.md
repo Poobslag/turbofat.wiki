@@ -41,3 +41,4 @@ Refactoring week occurs every two months. It's good for code to have time to res
 * Warning `...does not define 'M' rank criteria` shows up when giving up on a level. Suppress this warning in some way -- ideally not by squelching the message, but by changing the code's behavior so that the criteria is not calculated, or is calculated based on the level before it's cleared
 * If one of your save slots has an old file, PlayerSave will keep upgrading it every time a new scene is loaded. It should only need to do this upgrade once (and it should save the results)
 * `PlayerSave.save_scheduled` is out of order (public fields should be before private)
+* Some code depends on the puzzle tile map cell dimensions of (72, 64) and they currently hardcode it. Extract a constant for `72, 64` dimensions that are used by `spear.gd` and `tomato.gd` for example.
