@@ -42,3 +42,4 @@ Refactoring week occurs every two months. It's good for code to have time to res
 * If one of your save slots has an old file, PlayerSave will keep upgrading it every time a new scene is loaded. It should only need to do this upgrade once (and it should save the results)
 * `PlayerSave.save_scheduled` is out of order (public fields should be before private)
 * Some code depends on the puzzle tile map cell dimensions of (72, 64) and they currently hardcode it. Extract a constant for `72, 64` dimensions that are used by `spear.gd` and `tomato.gd` for example.
+* `CellCritterManager`'s class name does not match its filename, `critter-manager.gd`
