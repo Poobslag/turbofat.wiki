@@ -28,13 +28,13 @@ Later milestones represent steps necessary to truly call the game "complete" and
 
 ✅ **(v0.51) Solidify new-player experience, Feb-Nov 2022:** Design the first 30 minutes of the game: additional tutorials, first progression gate, dialog, story. This could be looked at as a demo. This would be a good time to show off the game to people who haven't played before to see if the tutorial stands on its own.
 
-**(v0.74) First Alpha, Nov-Apr 2024:** Finish the remaining "main line" progression gates: opening a restaurant, hiring staff, opening additional restaurants, becoming the ultimate chef. Add a 'tower of trials' where experienced players can climb in rank. Main game should be feature complete from tutorial to credits.
+✅ **(v0.74) First Alpha, Nov-Apr 2024:** Finish the remaining "main line" progression gates: opening a restaurant, hiring staff, opening additional restaurants, becoming the ultimate chef. Add a 'tower of trials' where experienced players can climb in rank. Main game should be feature complete from tutorial to credits.
 
-**(v0.87) First Beta, Apr-Jul 2024:** Implement alternate "expert" progression gates, and very hard levels. Add features for skipping the starting levels, skipping dialog, making the game more appealing for people who've played it before or mastered it. Post-game should be complete from tutorial to alternate ending, through both paths (the newgame+ path and the elite player path).
+✅ **(v0.87) First Beta, Apr-Jul 2024:** Implement very hard levels. Add features for making the game more appealing for people who've played it before or mastered it.
 
-**(v0.89) Publishing, Hype, Jul-Oct 2024:** Porting to different platforms, app stores. Achievements, pricing, licensing. Bugfixes, refactoring, performance improvements, polish, improved assets, improved dialog, additional music. Developing gameplay trailers, building buzz. Building/interacting with community, adding requested 'nice to have' features.
+✅ **(v0.89) Publishing, Hype, Jul-Oct 2024:** Porting to different platforms, app stores. Achievements, pricing, licensing. Bugfixes, refactoring, performance improvements, polish, improved assets, improved dialog, additional music. Developing gameplay trailers, building buzz. Building/interacting with community, adding requested 'nice to have' features.
 
-**(v1.00) 1.0, Oct-Feb 2025:** Additional bugfixes, refactoring, performance improvements, polish, improved assets, improved dialog, additional music. Building/interacting with community, adding requested 'nice to have' features.
+✅ **(v1.00) 1.0, Oct-Feb 2025:** Additional bugfixes, refactoring, performance improvements, polish, improved assets, improved dialog, additional music. Building/interacting with community, adding requested 'nice to have' features.
 
 # Community milestones
 
