@@ -169,3 +169,13 @@ I'm unsure how I fixed this, but I tried the following steps:
   * Opened a problematic `.gd` file, change its class name, save, and change its class name, and save again. Repeat 5-10 times for other .gd files as well
 
 Eventually Godot just snapped out of it. Good luck!
+
+#### Cannot test on Android
+
+To test on Android, your phone must have 'USB Debugging' enabled.
+
+  * Open Settings on your Android device.
+  * Navigate to About Phone (usually at the bottom of the settings menu).
+  * Tap Software Information.
+  * Find the Build Number entry and tap it seven times quickly.
+  * You will see a prompt saying "You are now a developer!" or asking for your device PIN/password to confirm.
