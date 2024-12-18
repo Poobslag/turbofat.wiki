@@ -99,6 +99,8 @@ If you want to upload builds to Steam, you'll need to install the GodotSteam pre
 1. Download the latest Steamworks SDK from [steamgames.com](https://partner.steamgames.com/downloads/list)
 1. Extract the Steamworks SDK into a suitable path (e.g `C:\workspace\steam\steamworks-sdk\`)
 1. Extract the Steamworks SDK (`<sdk-path>\tools\SteamPipeGUI.zip`), it can stay in the same folder (`...\tools\SteamPipeGui`)
+1. Copy the `steam_api64.dll` into the `turbofat/project/export/windows-steam` folder.
+1. Copy the `libsteam_api.so` into the `turbofat/project/export/linux-x11-steam` folder.
 
 ### Installing the GodotSteam pre-compile
 
