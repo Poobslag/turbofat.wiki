@@ -133,9 +133,9 @@ the awkward pieces of Turbo Fat.
 
 # Advanced Techniques
 
-## Piece Kicks
+## Rotation System
 
-See [Rotation System]
+See [Rotation System](RotationSystem)
 
 ## Fast squish
 You can tap <kbd>Down</kbd> when the piece is obstructed to perform a
