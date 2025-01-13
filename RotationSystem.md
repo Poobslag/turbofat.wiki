@@ -4,20 +4,20 @@ Turbo Fat pieces can spawn in 30 different positions based on the player's input
 
 If the player holds "left" or "right" when the piece spawns, the piece will spawn on the edges of the playfield. If the player does not hold "left" or "right", the piece will spawn in the center of the playfield. If the piece is blocked, the game will attempt alternative spawn positions according to the following tables.
 
-**Left Spawn Positions**
+### Left Spawn Positions
 
 | Spawn 1   | Spawn 2   | Spawn 3   | Spawn 4   | Spawn 5   | Spawn 6   |
 |-----------|-----------|-----------|-----------|-----------|-----------|
 |`(-4,  0)` |`(-4, -1)` |`(-3,  0)` |`(-3, -1)` |`(-2,  0)` |`(-2, -1)` |
 |`(-1,  0)` |`(-1, -1)` |`( 0,  0)` |`( 0, -1)` |`( 1,  0)` |`( 1, -1)` |
 
-**Center Spawn Positions**
+### Center Spawn Positions
 
 | Spawn 1   | Spawn 2   | Spawn 3   | Spawn 4   | Spawn 5   | Spawn 6   |
 |-----------|-----------|-----------|-----------|-----------|-----------|
 |`( 0,  0)` |`( 0, -1)` |`(-1,  0)` |`(-1, -1)` |`( 1,  0)` |`( 1, -1)` |
 
-**Right Spawn Positions**
+### Right Spawn Positions
 
 | Spawn 1   | Spawn 2   | Spawn 3   | Spawn 4   | Spawn 5   | Spawn 6   |
 |-----------|-----------|-----------|-----------|-----------|-----------|
@@ -35,7 +35,7 @@ When a piece is blocked from rotation, the game will attempt to move it or "kick
    * L = state resulting from a counter-clockwise ("left") rotation
    * 2 = state resulting from two rotations
 
-**C, K, V Piece Kicks**
+### C, K, V Piece Kicks
 
 |           | **Test 1** | **Test 2** | **Test 3** | **Test 4** | **Test 5** | **Test 6** | **Test 7** |
 |-----------|------------|------------|------------|------------|------------|------------|------------|
@@ -48,7 +48,7 @@ When a piece is blocked from rotation, the game will attempt to move it or "kick
 | **L → 0** | `( 0,  0)` | `( 0,  1)` | `( 1,  0)` | `(-1,  0)` | `( 0, -1)` | `( 1, -1)` | `( 1,  1)` |
 | **0 → L** | `( 0,  0)` | `( 0, -1)` | `(-1,  0)` | `( 1,  0)` | `( 0,  1)` | `(-1,  1)` | `(-1, -1)` |
 
-**I Piece Kicks**
+### I Piece Kicks
 
 |           | **Test 1** | **Test 2** | **Test 3** | **Test 4** | **Test 5** |
 |-----------|------------|------------|------------|------------|------------|
@@ -61,7 +61,7 @@ When a piece is blocked from rotation, the game will attempt to move it or "kick
 | **L → 0** | `( 0,  0)` | `( 1,  0)` | `(-2,  0)` | `( 1,  2)` | `(-2, -1)` |
 | **0 → L** | `( 0,  0)` | `(-1,  0)` | `( 2,  0)` | `(-1, -2)` | `( 2,  1)` |
 
-**J, L, S, Z Piece Kicks**
+### J, L, S, Z Piece Kicks
 
 |           | **Test 1** | **Test 2** | **Test 3** | **Test 4** | **Test 5** | **Test 6** | **Test 7** | **Test 8+**      |
 |-----------|------------|------------|------------|------------|------------|------------|------------|------------------|
@@ -77,7 +77,7 @@ When a piece is blocked from rotation, the game will attempt to move it or "kick
 | **2 → 0** | `( 0,  0)` | `( 0,  1)` |            |            |            |            |            |                  |
 | **R → L** | `( 0,  0)` | `( 1,  0)` |            |            |            |            |            |                  |
 
-**P Piece Kicks**
+### P Piece Kicks
 
 |           | **Test 1** | **Test 2** | **Test 3** | **Test 4** | **Test 5** |
 |-----------|------------|------------|------------|------------|------------|
@@ -94,7 +94,7 @@ When a piece is blocked from rotation, the game will attempt to move it or "kick
 | **R → L** | `( 0,  0)` | `( 1,  0)` | `( 1,  1)` |            |            |
 | **L → R** | `( 0,  0)` | `(-1,  0)` | `(-1, -1)` |            |            |
 
-**Q Piece Kicks**
+### Q Piece Kicks
 
 |           | **Test 1** | **Test 2** | **Test 3** | **Test 4** | **Test 5** |
 |-----------|------------|------------|------------|------------|------------|
@@ -111,7 +111,7 @@ When a piece is blocked from rotation, the game will attempt to move it or "kick
 | **R → L** | `( 0,  0)` | `( 1,  0)` | `( 1, -1)` |            |            |
 | **L → R** | `( 0,  0)` | `(-1,  0)` | `(-1,  1)` |            |            |
 
-**T Piece Kicks**
+### T Piece Kicks
 
 |           | **Test 1** | **Test 2** | **Test 3** | **Test 4** | **Test 5** |
 |-----------|------------|------------|------------|------------|------------|
@@ -128,7 +128,7 @@ When a piece is blocked from rotation, the game will attempt to move it or "kick
 | **R → L** | `( 0,  0)` | `( 1,  0)` |            |            |            |
 | **L → R** | `( 0,  0)` | `(-1,  0)` |            |            |            |
 
-**U Piece Kicks**
+### U Piece Kicks
 
 |           | **Test 1** | **Test 2** | **Test 3** | **Test 4** | **Test 5** | **Test 6** |
 |-----------|------------|------------|------------|------------|------------|------------|
