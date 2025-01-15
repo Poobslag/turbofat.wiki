@@ -2,7 +2,7 @@
 
 If you want to tinker with the project locally, you just need to run Godot and tell it where the game files are. Here is what you need to get started:
 
-1. Install Godot. You'll need the latest stable version of the Godot Engine, available either through [their website](https://godotengine.org/download/) or through [Steam](https://store.steampowered.com/app/404790/Godot_Engine/).
+1. Install Godot. You'll need the latest stable 3.x version, available through [their website](https://godotengine.org/download/3.x/windows/).
 
 1. Download the Turbo Fat source code. You can [download a Zip file](https://github.com/Poobslag/turbofat/archive/refs/heads/main.zip) or clone the repo through Git or SVN: `https://github.com/Poobslag/turbofat.git`
 
