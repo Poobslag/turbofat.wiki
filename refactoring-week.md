@@ -44,3 +44,4 @@ Refactoring week occurs every two months. It's good for code to have time to res
 * Some code depends on the puzzle tile map cell dimensions of (72, 64) and they currently hardcode it. Extract a constant for `72, 64` dimensions that are used by `spear.gd` and `tomato.gd` for example.
 * `CellCritterManager`'s class name does not match its filename, `critter-manager.gd`
 * `allele-buttons.gd` and `fatness-changer.gd` both define a `_find_operation_button` method.
+* Whitespace in `puzzle-trace.gd`: `PieceManager=` should be `PieceManager =`
