@@ -322,14 +322,3 @@ playfield and lock it into place. However, you can cancel it from locking or
 squish the piece further down by quickly pressing <kbd>Down</kbd>. To facilitate
 this, hard drop is bound to two keys. This way, you can press
 <kbd>Shift</kbd> to hard drop a piece, <kbd>Down</kbd> to unlock it, and <kbd>Right</kbd> to slide it over.
-
-# How am I being graded?
-
-After you finish the game, you're graded in a few categories:
-
-  * **Lines:** How many lines you cleared, ignoring bonus points. Surviving longer gets you a better grade.
-  * **Speed:** How many lines you cleared per second, ignoring bonus points. Playing faster gets you a better grade.
-  * **Boxes:** How many bonus points you obtained per line from clearing boxes you made. Making lots of boxes gets you a better grade, especially having multiple boxes side-by-side or going for high-scoring cake boxes.
-  * **Combos:** How many bonus points you obtained per line from combos. Keeping your combo up by clearing lines and making boxes gets you a better grade.
-  * **Time:** Ultra mode grades you on your overall time, faster is better. Your other grades do not affect this overall grade.
-  * **Score:** Sprint and Marathon modes grade you on your overall score, higher is better. Your other grades do not affect this overall grade.
