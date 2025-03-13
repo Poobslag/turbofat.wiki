@@ -197,7 +197,7 @@ VVV        VVV
 ```
 
 ## Vertical Cakes
-If you're at the stage where you're just getting snack cakes, vertical cakes are a convenient way to double your box points. You can get two vertical cakes going side by side for +20 points. However, you can't stack on of incomplete vertical cakes without some advanced techniques.
+If you're at the stage where you're just getting snack cakes, vertical cakes are a convenient way to double your box points. You can get two vertical cakes going side by side for +20 points. However, you can't stack on top of incomplete vertical cakes without some advanced techniques.
 
 To stack on top of a UPV cake, you want to build the UV pieces first, and squish the P piece in:
 
