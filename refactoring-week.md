@@ -45,3 +45,4 @@ Refactoring week occurs every two months. It's good for code to have time to res
 * `CellCritterManager`'s class name does not match its filename, `critter-manager.gd`
 * `allele-buttons.gd` and `fatness-changer.gd` both define a `_find_operation_button` method.
 * Whitespace in `puzzle-trace.gd`: `PieceManager=` should be `PieceManager =`
+* The header comment for `global.gd` is insufficient, it does more than "preserving state when loading different scenes".
