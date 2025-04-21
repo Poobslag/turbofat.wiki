@@ -47,3 +47,4 @@ Refactoring week occurs every two months. It's good for code to have time to res
 * Whitespace in `puzzle-trace.gd`: `PieceManager=` should be `PieceManager =`
 * The header comment for `global.gd` is insufficient, it does more than "preserving state when loading different scenes".
 * Use Godot's built-in "ResourcePreloader" instead of rolling our own.
+* SystemSaveUpgrader methods should be static, so that people don't have to call `SystemSaveUpgrader.new().new_save_item_upgrader()`
