@@ -99,13 +99,13 @@ If you want to upload builds to Steam, you'll need to install the GodotSteam pre
 1. Download the latest Steamworks SDK from [steamgames.com](https://partner.steamgames.com/downloads/list)
 1. Extract the Steamworks SDK into a suitable path (e.g `C:\workspace\steam\steamworks-sdk\`)
 1. Extract the Steamworks SDK (`<sdk-path>\tools\SteamPipeGUI.zip`), it can stay in the same folder (`...\tools\SteamPipeGui`)
-1. Copy the `steam_api64.dll` into the `turbofat/project/export/windows-steam` folder.
-1. Copy the `libsteam_api.so` into the `turbofat/project/export/linux-x11-steam` folder.
 
 ### Installing the GodotSteam pre-compile
 
 1. At the [GodotSteam homepage](https://godotsteam.com/), locate the Godot 3 Precompiled Editor and Templates.
 1. Extract the GodotSteam templates into a suitable path (e.g `C:\workspace\steam\godotsteam-g36-s160-gs327-templates`)
+1. Copy the `steam_api64.dll` from the GodotSteam templates folder into the `turbofat/project/export/windows-steam` folder.
+1. Copy the `libsteam_api.so` from the GodotSteam templates folder into the `turbofat/project/export/linux-x11-steam` folder.
 1. Create a `secrets/steam.properties` file:
     ```properties
     GODOTSTEAM_LINUX_DEBUG_TEMPLATE=<godot-steam-templates-path>/godotsteam.353.debug.template.linux.64
