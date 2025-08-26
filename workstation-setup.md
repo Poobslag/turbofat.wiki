@@ -181,3 +181,9 @@ To test on Android, your phone must have 'USB Debugging' enabled.
   * Tap Software Information.
   * Find the Build Number entry and tap it seven times quickly.
   * You will see a prompt saying "You are now a developer!" or asking for your device PIN/password to confirm.
+
+#### Cannot view log messages on Android
+
+Run adb:
+
+```C:\\Users\\<UserName>\\AppData\\Local\\Android\\Sdk\\platform-tools\\adb.exe logcat godot:I ActivityManager:I *:S```
