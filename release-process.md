@@ -19,6 +19,8 @@ Add and push the resulting changes to GitHub with a comment like `Update version
 
 In the Export Presets Dialog select Export All -> Release
 
+Check out the `html5` branch, and in the Export Presets Dialog select HTML5 (Runnable) -> Release. Disable the debug flag.
+
 Run the `package.sh` script to assemble the export results into artifacts suitable for uploading to GitHub and itch.io.
 
 ## Upload the files to GitHub
